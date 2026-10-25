@@ -14,7 +14,7 @@
 
 </div>
 
-[![Trustworthy RSI: improvement validity, constraint preservation, and effective oversight](assets/overview.png)](assets/overview.pdf)
+[![Toward Trustworthy RSI: improvement validity, constraint preservation, and effective oversight](assets/visual-abstract.png)](assets/abstract-figure.pdf)
 
 > Trustworthy progress requires evidence that gains, safeguards, and human oversight remain effective across successive updates and recursive revisions.
 
@@ -25,9 +25,9 @@ We examine four connected themes: **genuine and sustained improvement**; **behav
 The reading list contains **263 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **413 references** supplied with the survey; 150 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
 
 <details>
-<summary>Visual abstract: toward trustworthy RSI</summary>
+<summary>Explore the survey framework: themes, RSI process, and evidence</summary>
 
-![Toward trustworthy RSI: validity, constraint preservation, and oversight across successive revisions](assets/visual-abstract.png)
+[![Survey framework: four trustworthiness themes, S1–S4, recursive improvement, evaluation, applications, and open problems](assets/overview-cropped.png)](assets/overview.pdf)
 
 </details>
 

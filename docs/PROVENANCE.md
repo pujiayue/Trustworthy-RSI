@@ -16,9 +16,9 @@ The catalog does not add paper-specific experimental results, abstracts, or evid
 
 The survey project source archive was downloaded from the author's open Overleaf project on 22 October 2026. The archive contains `assets/main_figure.pdf` and `assets/abstract_figure.png`.
 
-**Homepage overview:** `assets/overview.pdf` is an unchanged copy of `assets/main_figure.pdf`. Its 1042 × 642 pt page was rendered at 2.5× into `assets/overview.png` for inline GitHub display. It was selected because it explicitly connects the four trustworthiness themes, S1–S4, recursive improvement, evaluation, applications, and open problems to the survey chapters.
+**Repository cover (updated 25 October 2026):** `assets/abstract-figure.pdf` is an unchanged copy of the author-supplied `abstract_figure.pdf` from the local Downloads directory (PDF modified 24 October 2026). Its single 1412 × 626 pt page was rendered with Poppler to the 2600 × 1153 px `assets/visual-abstract.png`. This full-bleed landscape image is the README's first figure and links to the source PDF. It has no external white margin and retains the complete artwork.
 
-**Supplementary visual abstract:** `assets/visual-abstract.png` is an unchanged copy of `assets/abstract_figure.png`. Its landscape illustration provides an accessible visual entry point and is available in a collapsible block below the introduction.
+**Expandable survey framework:** `assets/overview.pdf` is an unchanged copy of `assets/main_figure.pdf` from the project archive. `assets/overview.png` preserves the original 2605 × 1605 px rendering. The inline `assets/overview-cropped.png` trims only its outer white margin to pixel bounds `(259, 62, 2347, 1573)`, retaining the 2088 × 1511 px content. The original PDF remains linked from the expandable figure.
 
 The original image artwork and PDF content were not redesigned or rewritten.
 
