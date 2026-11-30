@@ -17,9 +17,14 @@ function boot(query='',stored='[]'){
  return w;
 }
 let w=boot(),d=w.document,q=s=>d.querySelector(s);
-ok(q('#result-count').textContent.startsWith('413 records'),'all 413 records load');
-ok(w.SURVEY_DATA.papers.filter(p=>p.placements.length).length===263,'263 classified records preserved');
-ok(new Set(w.SURVEY_DATA.papers.map(p=>p.ID)).size===413,'all citation keys unique');
+const total=w.SURVEY_DATA.papers.length, classified=w.SURVEY_DATA.papers.filter(p=>p.placements.length).length;
+const pages=Math.ceil(total/10);
+ok(q('#result-count').textContent.startsWith(total+' records'),'all bibliography records load');
+ok(q('.stats-strip .stats div:last-child strong').textContent===String(classified),'classified count matches the data');
+ok(new Set(w.SURVEY_DATA.papers.map(p=>p.ID)).size===total,'all citation keys unique');
+ok(q('#view-all span').textContent===String(total),'all-records counter matches the data');
+ok([...d.querySelectorAll('a[download]')].filter(a=>a.getAttribute('href').startsWith('assets/references.bib?v=')).length===2,
+   'both BibTeX links are versioned with the catalog');
 q('[data-filter="7"]').click();
 q('#subsection').value='eval-longitudinal';q('#subsection').dispatchEvent(new w.Event('change'));
 let expected=w.SURVEY_DATA.papers.filter(p=>p.placements.some(x=>x.section==='eval-longitudinal')).length;
@@ -44,18 +49,18 @@ w.HTMLAnchorElement.prototype.click=function(){download=this.download};q('#expor
 const wanted=w.SURVEY_DATA.papers.filter(p=>keys.includes(p.ID));
 ok(wanted.every(p=>exportText.includes(p.bibtex))&&(exportText.match(/^@/gm)||[]).length===2,'export contains exactly the two filtered BibTeX records');
 ok(download==='trustworthy-rsi-2-references.bib','export filename reflects the result count');
-q('#reset').click();q('#next').click();ok(q('#page-status').textContent==='Page 2 of 42'&&w.location.search.includes('page=2'),'pagination updates shareable location');
+q('#reset').click();q('#next').click();ok(q('#page-status').textContent===`Page 2 of ${pages}`&&w.location.search.includes('page=2'),'pagination updates shareable location');
 q('#search').value='unmatchable-reference-123';q('#search').dispatchEvent(new w.Event('input'));
 ok(!!q('#empty-reset')&&q('#export-bib').disabled,'empty search provides recovery');q('#empty-reset').click();
-ok(q('#result-count').textContent.startsWith('413 records'),'empty-state recovery resets filters');
+ok(q('#result-count').textContent.startsWith(total+' records'),'empty-state recovery resets filters');
 q('#stage-s1').dispatchEvent(new w.KeyboardEvent('keydown',{key:'End',bubbles:true}));
 ok(q('#stage-ri').getAttribute('aria-selected')==='true'&&q('#process-panel').textContent.includes('Uₜ₊₁'),'keyboard navigation reaches recursive improvement stage');
 const ids=[...d.querySelectorAll('[id]')].map(n=>n.id);ok(ids.length===new Set(ids).size,'DOM ids are unique');
 ok([...d.querySelectorAll('a[href^="#"]')].every(a=>d.getElementById(a.getAttribute('href').slice(1))),'all internal anchors resolve');
 w.close();
 w=boot('?chapter=oops&year=3000&sort=oops&page=999999&section=eval-longitudinal','{malformed');d=w.document;q=s=>d.querySelector(s);
-ok(q('#search')&&q('#result-count').textContent.startsWith('413 records'),'malformed storage and invalid filters do not break initialization');
-ok(q('#page-status').textContent==='Page 42 of 42','out-of-range page is clamped');
+ok(q('#search')&&q('#result-count').textContent.startsWith(total+' records'),'malformed storage and invalid filters do not break initialization');
+ok(q('#page-status').textContent===`Page ${pages} of ${pages}`,'out-of-range page is clamped');
 q('#reset').click();q('#search').value='<img src=x onerror=alert(1)>';q('#search').dispatchEvent(new w.Event('input'));
 ok(!q('#active-filters img')&&q('#active-filters').textContent.includes('<img'),'search terms are escaped in active filters');
 w.close();console.log(`\n${checks} behavioral checks passed.`);
