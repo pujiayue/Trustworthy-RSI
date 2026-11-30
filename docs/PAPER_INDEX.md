@@ -2,9 +2,20 @@
 
 [← Reading list](../README.md) · [BibTeX library](../bibliography/references.bib)
 
-413 references; 263 appear in the supplied taxonomy and 150 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
+462 references; 337 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
 
 ## Classified References
+
+<a id="zhu2027evolutionaryevaluation"></a>
+### Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey
+
+- **Citation key:** `zhu2027evolutionaryevaluation`
+- **Authors:** Zhu, Jiachen and Zhu, Menghui and Rui, Renting and Shan, Rong and Zheng, Congmin and Chen, Bo and Xi, Yunjia and Lin, Jianghao and Liu, Weiwen and Tang, Ruiming and Yu, Yong and Zhang, Weinan
+- **Year:** 2027
+- **Publication:** Frontiers of Computer Science
+- **DOI:** 10.1007/s11704-026-51590-2
+- **Source:** [https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison)
 
 <a id="mayne2026positivefaithfulness"></a>
 ### A Positive Case for Faithfulness: LLM Self-Explanations Help Predict Model Behavior
@@ -85,6 +96,27 @@ Wu, Qingyun and Ji, Heng and Wang, Mengdi
 - **Source:** [https://arxiv.org/abs/2609.40111](https://arxiv.org/abs/2609.40111)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
 
+<a id="tan2026deal"></a>
+### Agent Learning from Single-Feedback Deployment Experience
+
+- **Citation key:** `tan2026deal`
+- **Authors:** Tan, Rong-Xi and Li, Yizhuo and Wang, Wenjie and Qu, Xiaoye and Chen, Qiwei and Zhu, Tong and Luo, Yun and Wang, Zhi and Qian, Chao and Cheng, Yu and Yang, Yang and Li, Yafu
+- **Year:** 2026
+- **Publication:** arXiv preprint arXiv:2611.35765
+- **DOI:** 10.48550/arXiv.2611.35765
+- **Source:** [https://arxiv.org/abs/2611.35765v1](https://arxiv.org/abs/2611.35765v1)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="singh2026agentplasticity"></a>
+### Agent Plasticity: Measuring Self-Improvement Through Experience
+
+- **Citation key:** `singh2026agentplasticity`
+- **Authors:** Harman Singh and Anton Bakhtin and Rulin Shao and Gabriel Synnaeve and Ilia Kulikov and Rob Fergus and Sanjeev Arora and Kurt Keutzer and Jason Weston and Anuj Mahajan and Anirudh Goyal
+- **Year:** 2026
+- **arXiv:** 2610.08902
+- **Source:** [https://arxiv.org/abs/2610.08902](https://arxiv.org/abs/2610.08902)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="singh2026plasticity"></a>
 ### Agent Plasticity: Measuring Self-Improvement Through Experience
 
@@ -99,6 +131,17 @@ and Mahajan, Anuj and Goyal, Anirudh
 - **Source:** [https://arxiv.org/abs/2610.08902](https://arxiv.org/abs/2610.08902)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
 
+<a id="zhang2025ace"></a>
+### Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models
+
+- **Citation key:** `zhang2025ace`
+- **Authors:** Qizheng Zhang and Changran Hu and Shubhangi Upasani and Boyuan Ma and Fenglu Hong and Vamsidhar Kamanuru and Jay Rainton and Chen Wu and Mengmeng Ji and Hanchen Li and Urmish Thakker and James Y. Zou and Kunle Olukotun
+- **Year:** 2026
+- **Venue:** International Conference on Learning Representations
+- **arXiv:** 2510.04618
+- **Source:** [https://iclr.cc/virtual/2026/poster/10008343](https://iclr.cc/virtual/2026/poster/10008343)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="lin2026ahe"></a>
 ### Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses
 
@@ -109,15 +152,39 @@ and Mahajan, Anuj and Goyal, Anirudh
 - **Source:** [https://arxiv.org/abs/2604.25850](https://arxiv.org/abs/2604.25850)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
+<a id="wang2025agenticeval"></a>
+### AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models
+
+- **Citation key:** `wang2025agenticeval`
+- **Authors:** Yixu Wang and Xin Wang and Yang Yao and Xinyuan Li and Xibang Yang and Yan Teng and Xingjun Ma and Yingchun Wang
+- **Year:** 2026
+- **Venue:** Findings of the Association for Computational Linguistics: ACL 2026
+- **arXiv:** 2509.26100
+- **Source:** [https://aclanthology.org/2026.findings-acl.727/](https://aclanthology.org/2026.findings-acl.727/)
+- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
+
 <a id="barke2026agentrx"></a>
 ### AgentRx: Diagnosing AI Agent Failures from Execution Trajectories
 
 - **Citation key:** `barke2026agentrx`
 - **Authors:** Barke, Shraddha and Goyal, Arnav and Khare, Alind and Singh, Avaljot and Nath, Suman and Bansal, Chetan
 - **Year:** 2026
+- **Venue:** Findings of the Association for Computational Linguistics: EMNLP 2026
+- **Publisher:** Association for Computational Linguistics
+- **DOI:** 10.18653/2026.findings-emnlp.598
 - **arXiv:** 2602.02475
-- **Source:** [https://arxiv.org/abs/2602.02475](https://arxiv.org/abs/2602.02475)
+- **Source:** [https://aclanthology.org/2026.findings-emnlp.598/](https://aclanthology.org/2026.findings-emnlp.598/)
 - **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks); [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
+<a id="mao2026agentsremember"></a>
+### Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents
+
+- **Citation key:** `mao2026agentsremember`
+- **Authors:** Xutao Mao and Liangjie Zhao and Leyao Wang and Rui Qian and Qiang Huang and Wentao Wang and Bo Han and Xiang Zheng and Cong Wang
+- **Year:** 2026
+- **arXiv:** 2607.10526
+- **Source:** [https://arxiv.org/abs/2607.10526](https://arxiv.org/abs/2607.10526)
+- **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="wu2026ai4ai"></a>
 ### AI4AI Survey: From Long-Horizon Agents to Recursive
@@ -158,6 +225,16 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://proceedings.mlr.press/v306/wu26ao.html](https://proceedings.mlr.press/v306/wu26ao.html)
 - **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks)
 
+<a id="chen2026continuallearners"></a>
+### Are Self-Evolving Agents Continual Learners?
+
+- **Citation key:** `chen2026continuallearners`
+- **Authors:** Chen, Xiaoyin and Huang, Yizheng and Xu, Yinglun and Zhao, Ziyun and McQuinn, Emmett and Liu, Julie and Yao, Hope
+- **Year:** 2026
+- **arXiv:** 2610.25858
+- **Source:** [https://arxiv.org/abs/2610.25858](https://arxiv.org/abs/2610.25858)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+
 <a id="xu2026asievolve"></a>
 ### ASI-Evolve: AI Accelerates AI
 
@@ -167,6 +244,16 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2603.29640
 - **Source:** [https://arxiv.org/abs/2603.29640](https://arxiv.org/abs/2603.29640)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
+
+<a id="zhou2026athanor"></a>
+### Athanor: An Agent-Native System for Autonomous Post-Training Research
+
+- **Citation key:** `zhou2026athanor`
+- **Authors:** Yufa Zhou and Yichen Wang and Jiakun Fan and Ziqi Shu and Zhichao Liu and Anru R. Zhang and Neiwen Ling and Zijun Wei
+- **Year:** 2026
+- **arXiv:** 2610.21055
+- **Source:** [https://arxiv.org/abs/2610.21055](https://arxiv.org/abs/2610.21055)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="nian2026auditable"></a>
 ### Auditable Agents
@@ -187,6 +274,16 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2609.00069
 - **Source:** [https://arxiv.org/abs/2609.00069](https://arxiv.org/abs/2609.00069)
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.3 Evidence, Gaps & Priorities](../README.md#security-evidence)
+
+<a id="chen2026auditproduct"></a>
+### Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims
+
+- **Citation key:** `chen2026auditproduct`
+- **Authors:** Chen, Zihan and Zhu, Di and Zheng, Lei Nico
+- **Year:** 2026
+- **arXiv:** 2610.27610
+- **Source:** [https://arxiv.org/abs/2610.27610](https://arxiv.org/abs/2610.27610)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
 
 <a id="wang2026benchmarkaudit"></a>
 ### Automated Benchmark Auditing for AI Agents and Large Language Models
@@ -218,6 +315,16 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2609.11028](https://arxiv.org/abs/2609.11028)
 - **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards); [5.3 Evidence, Gaps & Priorities](../README.md#security-evidence)
 
+<a id="yan2026benignaloneharmfultogeth"></a>
+### Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents
+
+- **Citation key:** `yan2026benignaloneharmfultogeth`
+- **Authors:** Bingyu Yan and Xiaoming Zhang and Chaozhuo Li and Ziyi Zhou and Yirui Qi and Litian Zhang
+- **Year:** 2026
+- **arXiv:** 2608.01759
+- **Source:** [https://arxiv.org/abs/2608.01759](https://arxiv.org/abs/2608.01759)
+- **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
 <a id="lin2026beyondendpointperformanc"></a>
 ### Beyond Endpoint Performance: Process-Level Evaluation of Self-Evolving Agents
 
@@ -227,6 +334,16 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2609.24663
 - **Source:** [https://arxiv.org/abs/2609.24663](https://arxiv.org/abs/2609.24663)
 - **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
+<a id="cao2026detectiongap"></a>
+### Blind to What They Can Fix: A Detection Gap in Self-Improving Agents
+
+- **Citation key:** `cao2026detectiongap`
+- **Authors:** Teng Cao and Yu Deng and Kristian Kersting
+- **Year:** 2026
+- **arXiv:** 2611.29807
+- **Source:** [https://arxiv.org/abs/2611.29807](https://arxiv.org/abs/2611.29807)
+- **Taxonomy:** [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
 
 <a id="zhang2026interventionvalue"></a>
 ### Calibration Is Not Control: Intervention Advantage for LLM-Agent Oversight
@@ -238,6 +355,36 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2606.21399
 - **Source:** [https://neurips.cc/virtual/2026/poster/149357](https://neurips.cc/virtual/2026/poster/149357)
 - **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
+
+<a id="xie2026canagentsforgetwhenasked"></a>
+### Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents
+
+- **Citation key:** `xie2026canagentsforgetwhenasked`
+- **Authors:** Bofan Xie and Chaokun Wang and Guanchen Ge and Songyao Wang and Fang Niu and Hang Zhang and Wei Wang
+- **Year:** 2026
+- **arXiv:** 2610.18052
+- **Source:** [https://arxiv.org/abs/2610.18052](https://arxiv.org/abs/2610.18052)
+- **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
+<a id="lin2026canagentstrulyforgetexpl"></a>
+### Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents
+
+- **Citation key:** `lin2026canagentstrulyforgetexpl`
+- **Authors:** Junkai Lin and Ge Xu and Zheng Xu and Junkai Chen and Xiangyuan Lan
+- **Year:** 2026
+- **arXiv:** 2610.17659
+- **Source:** [https://arxiv.org/abs/2610.17659](https://arxiv.org/abs/2610.17659)
+- **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
+<a id="jiang2026care"></a>
+### CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents
+
+- **Citation key:** `jiang2026care`
+- **Authors:** Jiang, Yanbei and Lei, Chao and Gao, Rena and Zhao, Xiaochen and Ge, Yuchen and Liu, Haohang and Nie, Runze and Chen, Qitian and An, Qi and Song, Haolin and Sun, Yufei and Ding, Yihao and Lau, Jey Han and Ehinger, Krista A. and Ma, Xingjun and Chen, Weijia and Wu, Ruiyuan and Luo, Zhen and Xing, Ke and Yin, Yongjun
+- **Year:** 2026
+- **arXiv:** 2611.02839
+- **Source:** [https://arxiv.org/abs/2611.02839](https://arxiv.org/abs/2611.02839)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="arcuschin2026wildfaithfulness"></a>
 ### Chain-of-Thought Reasoning In The Wild Is Not Always Faithful
@@ -269,15 +416,35 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2607.20083](https://arxiv.org/abs/2607.20083)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="chen2026contextparameter"></a>
+### COEVO: Co-Evolving Context and Parameters for Recursive Self-Improvement
+
+- **Citation key:** `chen2026contextparameter`
+- **Authors:** Siwei Chen and Xinping Bao and Xinyu Cai and Yuan Cao and Wan Jiang and Shaohong Chen
+- **Year:** 2026
+- **arXiv:** 2609.33398
+- **Source:** [https://arxiv.org/abs/2609.33398](https://arxiv.org/abs/2609.33398)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
+
 <a id="zhang2026coevoskills"></a>
 ### CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification
 
 - **Citation key:** `zhang2026coevoskills`
-- **Authors:** Hanrong Zhang and Shicheng Fan and Henry Peng Zou and Yankai Chen and Zhenting Wang and Jiayu Zhou and Chengze Li and Wei-Chieh Huang and Yifei Yao and Kening Zheng and  Xue and  Liu and Xiaoxiao Li and Philip S. Yu
+- **Authors:** Hanrong Zhang and Shicheng Fan and Henry Peng Zou and Yankai Chen and Zhenting Wang and Jiayu Zhou and Chengze Li and Wei-Chieh Huang and Yifei Yao and Kening Zheng and Xue Liu and Xiaoxiao Li and Philip S. Yu
 - **Year:** 2026
 - **arXiv:** 2604.01687
 - **Source:** [https://arxiv.org/abs/2604.01687](https://arxiv.org/abs/2604.01687)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="chen2026coharl"></a>
+### CoHARL: Co-Evolving Agent Policies and Executable Harnesses with Reinforcement Learning
+
+- **Citation key:** `chen2026coharl`
+- **Authors:** Jianwen Chen and Peng Xia and Kaide Zeng and Siwei Han and Zhen-Yu Zhang and Charles Fleming and Xinyu Ye and Huaxiu Yao
+- **Year:** 2026
+- **arXiv:** 2610.36469
+- **Source:** [https://arxiv.org/abs/2610.36469](https://arxiv.org/abs/2610.36469)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
 <a id="cheng2026contextualdrag"></a>
 ### Contextual Drag: How Errors in the Context Affect LLM Reasoning
@@ -331,13 +498,13 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="zhang2026credit"></a>
-### Credit Without Ground Truth: Auditing Step-Level Credit Assignment in LLM Agents Against Executed Replay
+### Credit Without Ground Truth: Claim-Matched Evaluation of Step-Level Credit with Finite Executed Replay
 
 - **Citation key:** `zhang2026credit`
 - **Authors:** Haiyue Zhang
 - **Year:** 2026
-- **arXiv:** 2608.19760
-- **Source:** [https://arxiv.org/abs/2608.19760](https://arxiv.org/abs/2608.19760)
+- **arXiv:** 2608.19760v3
+- **Source:** [https://arxiv.org/abs/2608.19760v3](https://arxiv.org/abs/2608.19760v3)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
 
 <a id="zhang2025dgm"></a>
@@ -348,7 +515,7 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Year:** 2026
 - **Venue:** International Conference on Learning Representations
 - **arXiv:** 2505.22954
-- **Source:** [https://arxiv.org/abs/2505.22954](https://arxiv.org/abs/2505.22954)
+- **Source:** [https://openreview.net/forum?id=pUpzQZTvGY](https://openreview.net/forum?id=pUpzQZTvGY)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards); [5.3 Evidence, Gaps & Priorities](../README.md#security-evidence); [6.2 Risks & Failures](../README.md#governance-risks); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="chen2026decoevo"></a>
@@ -361,17 +528,25 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2607.25675](https://arxiv.org/abs/2607.25675)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="sun_dsmcm"></a>
+### Deep Search with Hierarchical Meta-Cognitive Monitoring Inspired by Cognitive Neuroscience
+
+- **Citation key:** `sun_dsmcm`
+- **Authors:** Sun, Zhongxiang and Wang, Qipeng and Yu, Weijie and Yang, Jingxuan and Lu, Haolang and Xu, Jun
+- **Year:** 2026
+- **Venue:** Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval
+- **Publisher:** Association for Computing Machinery
+- **DOI:** 10.1145/3805712.3809549
+- **Source:** [https://doi.org/10.1145/3805712.3809549](https://doi.org/10.1145/3805712.3809549)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="wang2026diving"></a>
 ### Diving into Reliable Self-Evolving Agents: A Survey
 
 - **Citation key:** `wang2026diving`
-- **Authors:** Wang, Kaiqi and Hou, Wenjin and Yan, Yuchen
-and Jia, Hongrui and Zhong, Zhisheng and Ren, Botao
-and Chen, Yifei and Zhang, Songyang and Shen, Yongliang
-and Xiao, Jun and Yang, Yi and Zhuang, Yueting
-and Fan, Hehe
+- **Authors:** Wang, Kaiqi and Hou, Wenjin and Yan, Yuchen and Jia, Hongrui and Zhong, Zhisheng and Ren, Botao and Chen, Yifei and Zhang, Songyang and Shen, Yongliang and Xiao, Jun and Yang, Yi and Zhuang, Yueting and Fan, Hehe
 - **Year:** 2026
-- **Publication:** OpenReview.net
+- **Publication:** OpenReview
 - **Source:** [https://openreview.net/forum?id=CGO1hDTHNe](https://openreview.net/forum?id=CGO1hDTHNe)
 - **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [3.1 Definitions & Claims](../README.md#validity-definitions)
 
@@ -386,12 +561,10 @@ and Fan, Hehe
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
 
 <a id="yu2026forget"></a>
-### Do Self-Evolving Agents Forget? Capability Degradation
-and Preservation in Lifelong LLM Agent Adaptation
+### Do Self-Evolving Agents Forget? Capability Degradation and Preservation in Lifelong LLM Agent Adaptation
 
 - **Citation key:** `yu2026forget`
-- **Authors:** Yu, Ye and Yuan, Xiaopeng and Jin, Haibo
-and Liu, Heming and Yu, Yaoning and Wang, Haohan
+- **Authors:** Yu, Ye and Yuan, Xiaopeng and Jin, Haibo and Liu, Heming and Yu, Yaoning and Wang, Haohan
 - **Year:** 2026
 - **arXiv:** 2605.09315
 - **Source:** [https://arxiv.org/abs/2605.09315](https://arxiv.org/abs/2605.09315)
@@ -412,10 +585,7 @@ and Liu, Heming and Yu, Yaoning and Wang, Haohan
 ### Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems
 
 - **Citation key:** `xu2026drafting`
-- **Authors:** Xu, Xin and Cheng, Ke and Wang, Hao and Huang, Yangru
-and Xiao, Yanghao and Chen, Zhichao and Zhong, Zhisheng
-and Liu, Xun and Li, Yi and Li, Qian and Lv, Haibin
-and Zhang, Jun and Jiang, Jie and Lin, Zhouchen
+- **Authors:** Xu, Xin and Cheng, Ke and Wang, Hao and Huang, Yangru and Xiao, Yanghao and Chen, Zhichao and Zhong, Zhisheng and Liu, Xun and Li, Yi and Li, Qian and Lv, Haibin and Zhang, Jun and Jiang, Jie and Lin, Zhouchen
 - **Year:** 2026
 - **DOI:** 10.48550/arXiv.2610.16491
 - **arXiv:** 2610.16491
@@ -426,15 +596,31 @@ and Zhang, Jun and Jiang, Jie and Lin, Zhouchen
 ### Dream-RSI: Recursive Self-Improvement through Evolving Worlds
 
 - **Citation key:** `zheng2026dreamrsi`
-- **Authors:** Zheng, Tong and Wu, Xidong and Zhang, Zheng and He, Zhankui
-and Zhang, Chaoyi and Coleman, Benjamin and Wei, Ruoqiao
-and Bai, Di and Liu, Haolin and Liu, Rui and Wang, Xue
-and Zhuan, Yue and Kang, Wang-Cheng and Xiang, Renkai
-and Huang, Heng and Cheng, Xinwu and Guo, Yunsong
+- **Authors:** Zheng, Tong and Wu, Xidong and Zhang, Zheng and He, Zhankui and Zhang, Chaoyi and Coleman, Benjamin and Wei, Ruoqiao and Bai, Di and Liu, Haolin and Liu, Rui and Wang, Xue and Zhuan, Yue and Kang, Wang-Cheng and Xiang, Renkai and Huang, Heng and Cheng, Xinwu and Guo, Yunsong
 - **Year:** 2026
-- **Publication:** arXiv preprint arXiv:2609.14858
+- **Publication:** arXiv preprint
 - **Source:** [https://arxiv.org/abs/2609.14858](https://arxiv.org/abs/2609.14858)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [3.3 Safeguards & Limits](../README.md#validity-safeguards); [6.2 Risks & Failures](../README.md#governance-risks); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="gao2026dualevolve"></a>
+### DualEvolve: Dual-Level Self-Evolution of Mechanism and Orchestration for Recommendation
+
+- **Citation key:** `gao2026dualevolve`
+- **Authors:** Gao, Tianqi and Wang, Chenxu and Yang, Wenxuan and Mou, Yueqi and Tang, Biao and Liu, Ming and Yan, Peng
+- **Year:** 2026
+- **arXiv:** 2611.04439
+- **Source:** [https://arxiv.org/abs/2611.04439](https://arxiv.org/abs/2611.04439)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="kim2026elicitationexpansion"></a>
+### Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization
+
+- **Citation key:** `kim2026elicitationexpansion`
+- **Authors:** Kim, Younghyun and Seo, Wooseok and Kim, Minseo and Oh, Seunghyuk and Lee, Minjae and Kim, Donghoon and Koo, Hyung Il and Kim, Jaehyung and Kang, Wonjun
+- **Year:** 2026
+- **arXiv:** 2610.27889
+- **Source:** [https://arxiv.org/abs/2610.27889](https://arxiv.org/abs/2610.27889)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
 <a id="mckenzie2026steeringresistance"></a>
 ### Endogenous Resistance to Activation Steering in Language Models
@@ -447,13 +633,52 @@ and Huang, Heng and Cheng, Xinwu and Guo, Yunsong
 - **Source:** [https://proceedings.mlr.press/v306/mckenzie26a.html](https://proceedings.mlr.press/v306/mckenzie26a.html)
 - **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks)
 
+<a id="genoria2026enzymersi"></a>
+### EnzymeRSI: A Dual-Loop Recursive Self-Improvement System for Enzyme Design
+
+- **Citation key:** `genoria2026enzymersi`
+- **Authors:** Genoria AI Team and Hou, Yuejie and Yang, Lixiang and Liu, Yisi and Tang, Weiting and Yang, Yueyuxiao and Yang, Meng
+- **Year:** 2026
+- **arXiv:** 2611.06321
+- **Source:** [https://arxiv.org/abs/2611.06321](https://arxiv.org/abs/2611.06321)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="yi2025escapingcollapse"></a>
+### Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence
+
+- **Citation key:** `yi2025escapingcollapse`
+- **Authors:** Bingji Yi and Qiyuan Liu and Yuwei Cheng and Haifeng Xu
+- **Year:** 2026
+- **Venue:** International Conference on Learning Representations
+- **arXiv:** 2510.16657
+- **Source:** [https://iclr.cc/virtual/2026/poster/10006538](https://iclr.cc/virtual/2026/poster/10006538)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="zhang2026evalresearchbench"></a>
+### EvalResearchBench: Can AI Agents Build Their Own Feedback for Recursive Self-Improvement?
+
+- **Citation key:** `zhang2026evalresearchbench`
+- **Authors:** Yaolun Zhang and Tianyi Xu and Yujie Zhao and Jishen Zhao and Qingyun Wu and Huazheng Wang
+- **Year:** 2026
+- **arXiv:** 2610.04184v2
+- **Source:** [https://arxiv.org/abs/2610.04184v2](https://arxiv.org/abs/2610.04184v2)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="ren2026elite"></a>
+### Evaluation-Free Recursive Self-Improvement for Coding Agents
+
+- **Citation key:** `ren2026elite`
+- **Authors:** Zhe Ren and Guowei Rong and Yimeng Chen and Nanbo Li and Piotr Pi\kekos and Mateusz Ostaszewski and Dandan Guo and Jürgen Schmidhuber
+- **Year:** 2026
+- **arXiv:** 2611.21056
+- **Source:** [https://arxiv.org/abs/2611.21056](https://arxiv.org/abs/2611.21056)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="xu2026evo2"></a>
 ### Evo$^2$: Evolving the Evolver through Weight-Harness Co-Evolution
 
 - **Citation key:** `xu2026evo2`
-- **Authors:** Xu, Chejian and Zhang, Shujian and Zhou, Wenxuan
-and Lambert, John and Chen, Beck and Li, Bo
-and Hard, Andrew and Mathews, Rajiv
+- **Authors:** Xu, Chejian and Zhang, Shujian and Zhou, Wenxuan and Lambert, John and Chen, Beck and Li, Bo and Hard, Andrew and Mathews, Rajiv
 - **Year:** 2026
 - **DOI:** 10.48550/arXiv.2610.13025
 - **arXiv:** 2610.13025
@@ -478,15 +703,23 @@ and Hard, Andrew and Mathews, Rajiv
 - **Year:** 2026
 - **arXiv:** 2609.31186
 - **Source:** [https://arxiv.org/abs/2609.31186](https://arxiv.org/abs/2609.31186)
-- **Taxonomy:** [8.1 Findings & Evidence Bounds](../README.md#outlook-findings)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [8.1 Findings & Evidence Bounds](../README.md#outlook-findings)
+
+<a id="ying2026evolvingdeception"></a>
+### Evolving Deception: When Agents Evolve, Deception Wins
+
+- **Citation key:** `ying2026evolvingdeception`
+- **Authors:** Zonghao Ying and Haowen Dai and Tianyuan Zhang and Yisong Xiao and Quanchen Zou and Aishan Liu and Jian Yang and Yaodong Yang and Xianglong Liu
+- **Year:** 2026
+- **arXiv:** 2603.05872
+- **Source:** [https://arxiv.org/abs/2603.05872](https://arxiv.org/abs/2603.05872)
+- **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures)
 
 <a id="feng2026evolvingtogether"></a>
 ### Evolving Together, Failing Apart: The Skill-Policy Co-evolution Trap in Self-Improving Agents
 
 - **Citation key:** `feng2026evolvingtogether`
-- **Authors:** Feng, Yujie and Wang, Xiaobin and Yang, Jinluan
-and Shi, Xiaonan and Xie, Pengjun and Yu, Philip S.
-and Wu, Xiaoming and Ye, Jieping
+- **Authors:** Feng, Yujie and Wang, Xiaobin and Yang, Jinluan and Shi, Xiaonan and Xie, Pengjun and Yu, Philip S. and Wu, Xiaoming and Ye, Jieping
 - **Year:** 2026
 - **DOI:** 10.48550/arXiv.2610.20845
 - **arXiv:** 2610.20845
@@ -533,6 +766,26 @@ and Wu, Xiaoming and Ye, Jieping
 - **Source:** [https://arxiv.org/abs/2606.23038](https://arxiv.org/abs/2606.23038)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="sah2026evoundo"></a>
+### EvoUndo: Recoverability-Constrained Self-Evolution for LLM Agent Harnesses
+
+- **Citation key:** `sah2026evoundo`
+- **Authors:** Tanmay Sah and Dolly Sah and Harshul Jain and Tanya Sah
+- **Year:** 2026
+- **arXiv:** 2608.28363
+- **Source:** [https://arxiv.org/abs/2608.28363](https://arxiv.org/abs/2608.28363)
+- **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks)
+
+<a id="krentsel2026exo"></a>
+### Exo: An Architecture for Self-Improving Systems at Runtime
+
+- **Citation key:** `krentsel2026exo`
+- **Authors:** Alexander Krentsel and Sylvia Ratnasamy and Ion Stoica and Martin Casado and Ankur Goyal
+- **Year:** 2026
+- **arXiv:** 2611.00463
+- **Source:** [https://arxiv.org/abs/2611.00463](https://arxiv.org/abs/2611.00463)
+- **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
 <a id="gurarieh2026faithfulnessmetrics"></a>
 ### Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth
 
@@ -564,6 +817,25 @@ and Wu, Xiaoming and Ye, Jieping
 - **Source:** [https://arxiv.org/abs/2606.31651](https://arxiv.org/abs/2606.31651)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
+<a id="yu2026harnessrsisurvey"></a>
+### From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents
+
+- **Citation key:** `yu2026harnessrsisurvey`
+- **Authors:** Xin Yu and Chengyuan Liu and Wenxin Long and Haochen Zhang and Lingzhou Xue
+- **Year:** 2026
+- **Source:** [https://www.preprints.org/manuscript/202610.2293/v2](https://www.preprints.org/manuscript/202610.2293/v2)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison)
+
+<a id="yin2026anchormemory"></a>
+### From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory
+
+- **Citation key:** `yin2026anchormemory`
+- **Authors:** Xinxiang Yin and Xinglang Zhang and Haodong Chen and Zhiqing Cui and Weidong Tang and Yuxuan Wang and Junrui Wang and Jingyi Zhang and Jianfeng Zhang and Jian Qian
+- **Year:** 2026
+- **arXiv:** 2611.10382
+- **Source:** [https://arxiv.org/abs/2611.10382v4](https://arxiv.org/abs/2611.10382v4)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="yang2026frontis"></a>
 ### Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering
 
@@ -573,6 +845,16 @@ and Wu, Xiaoming and Ye, Jieping
 - **arXiv:** 2607.28568
 - **Source:** [https://arxiv.org/abs/2607.28568](https://arxiv.org/abs/2607.28568)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
+<a id="tang2026generalizedagentiteratio"></a>
+### Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement
+
+- **Citation key:** `tang2026generalizedagentiteratio`
+- **Authors:** Hongyao Tang and Yi Ma and Pengyi Li and Yifu Yuan
+- **Year:** 2026
+- **arXiv:** 2609.13406v2
+- **Source:** [https://arxiv.org/abs/2609.13406v2](https://arxiv.org/abs/2609.13406v2)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="openai2026gpt6astra"></a>
 ### GPT-6 Astra: A New Generation of Intelligence
@@ -587,10 +869,11 @@ and Wu, Xiaoming and Ye, Jieping
 ### GRASP: Gated Regression-Aware Skill Proposer for Self-Improving LLM Agents
 
 - **Citation key:** `moll2026grasp`
-- **Authors:** Johannes Moll and Jean-Philippe Corbeil and Jiazhen Pan and Martin Hadamitzky and Daniel Rueckert and Lisa Adams and Keno Bressem
+- **Authors:** Johannes Moll and Jean-Philippe Corbeil and Jiazhen Pan and Martin Hadamitzky and Daniel Rueckert and Lisa C. Adams and Keno Bressem
 - **Year:** 2026
+- **Venue:** Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
 - **arXiv:** 2605.29668
-- **Source:** [https://arxiv.org/abs/2605.29668](https://arxiv.org/abs/2605.29668)
+- **Source:** [https://aclanthology.org/2026.emnlp-main.452/](https://aclanthology.org/2026.emnlp-main.452/)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="roth2026hackverifiable"></a>
@@ -599,9 +882,20 @@ and Wu, Xiaoming and Ye, Jieping
 - **Citation key:** `roth2026hackverifiable`
 - **Authors:** Amit Roth and Ankur Samanta and Matan Halevy and Yoav Levine and Yonathan Efroni
 - **Year:** 2026
+- **Venue:** Conference on Neural Information Processing Systems
 - **arXiv:** 2605.20744
-- **Source:** [https://arxiv.org/abs/2605.20744](https://arxiv.org/abs/2605.20744)
+- **Source:** [https://neurips.cc/virtual/2026/poster/139815](https://neurips.cc/virtual/2026/poster/139815)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+
+<a id="yu2026harmonyharness"></a>
+### Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses
+
+- **Citation key:** `yu2026harmonyharness`
+- **Authors:** Weichen Yu and Lesly Miculicich and Bhavana Dalvi Mishra and Jiefeng Chen and Shuo Li and Matt Fredrikson and Tomas Pfister and Long T. Le
+- **Year:** 2026
+- **arXiv:** 2610.15150
+- **Source:** [https://arxiv.org/abs/2610.15150](https://arxiv.org/abs/2610.15150)
+- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="tian2026harnessevolutionhitsacei"></a>
 ### Harness Evolution Hits a Ceiling: When Weight Training Should Begin
@@ -619,9 +913,22 @@ and Wu, Xiaoming and Ye, Jieping
 - **Citation key:** `lin2026harnessbenefit`
 - **Authors:** Minhua Lin and Juncheng Wu and Zijun Wang and Zhan Shi and Yisi Sang and Bing He and Zewen Liu and Tianxin Wei and Zongyu Wu and Zhiwei Zhang and Dakuo Wang and Xiang Zhang and Benoit Dumoulin and Cihang Xie and Yuyin Zhou and Suhang Wang and Hanqing Lu
 - **Year:** 2026
+- **Venue:** Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
+- **Publisher:** Association for Computational Linguistics
+- **DOI:** 10.18653/2026.emnlp-main.2326
 - **arXiv:** 2605.30621
-- **Source:** [https://arxiv.org/abs/2605.30621](https://arxiv.org/abs/2605.30621)
+- **Source:** [https://aclanthology.org/2026.emnlp-main.2326/](https://aclanthology.org/2026.emnlp-main.2326/)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [8.3 Open Problems](../README.md#outlook-open)
+
+<a id="xu2026harnesssquared"></a>
+### Harness$^2$: Recursive Agent Harnessing for an Open World
+
+- **Citation key:** `xu2026harnesssquared`
+- **Authors:** Xu, Ruiyao and Chen, Yanfei and CuiZhu, Zhongying and Mishra, Bhavana Dalvi and Ming, Yifei and Yu, Han and Han, Rujun and Lee, Chen-Yu and Pfister, Tomas
+- **Year:** 2026
+- **arXiv:** 2610.14224
+- **Source:** [https://arxiv.org/abs/2610.14224](https://arxiv.org/abs/2610.14224)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="luo2026harnessbank"></a>
 ### HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution
@@ -653,15 +960,46 @@ and Wu, Xiaoming and Ye, Jieping
 - **Source:** [https://arxiv.org/abs/2609.00829](https://arxiv.org/abs/2609.00829)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="zhu2026hemo"></a>
+### HEMO: Harness Self-Evolution for Multi-Objective Combinatorial Optimization
+
+- **Citation key:** `zhu2026hemo`
+- **Authors:** Jianghan Zhu and Cong Zhang and Ni Zhang and Yifan Yang and Yew Soon Ong and Zhiguang Cao
+- **Year:** 2026
+- **arXiv:** 2610.40023
+- **Source:** [https://arxiv.org/abs/2610.40023](https://arxiv.org/abs/2610.40023)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="paul2026hgmdual"></a>
+### HGM-Dual: Lineage-Aware Guided Agent Harness Optimization for Long-Horizon Planning
+
+- **Citation key:** `paul2026hgmdual`
+- **Authors:** Paul, Sudipta and Quan, Pengrui and Kumar, Aounon and Tzou, Nicholas and Kulkarni, Vivek and Chappidi, Srinivas
+- **Year:** 2026
+- **arXiv:** 2610.30042
+- **Source:** [https://arxiv.org/abs/2610.30042](https://arxiv.org/abs/2610.30042)
+- **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
 <a id="zhang2026hyperagents"></a>
 ### Hyperagents
 
 - **Citation key:** `zhang2026hyperagents`
 - **Authors:** Jenny Zhang and Bingchen Zhao and Wannan Yang and Jakob Foerster and Jeff Clune and Minqi Jiang and Sam Devlin and Tatiana Shavrina
 - **Year:** 2026
+- **Venue:** Conference on Neural Information Processing Systems
 - **arXiv:** 2603.19461
-- **Source:** [https://arxiv.org/abs/2603.19461](https://arxiv.org/abs/2603.19461)
+- **Source:** [https://neurips.cc/virtual/2026/poster/153670](https://neurips.cc/virtual/2026/poster/153670)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.3 Evidence, Gaps & Priorities](../README.md#security-evidence); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="han2026imagersi"></a>
+### ImageRSI: Verification-Driven Recursive Self-Improvement for Agentic Image Generation
+
+- **Citation key:** `han2026imagersi`
+- **Authors:** Han, Shuo and Wang, Zhilin and Ling, Peng and Gong, Wenjia and Liu, Yang and Jiang, Guanjun and Cao, Yukun and Xie, Xike
+- **Year:** 2026
+- **arXiv:** 2610.32120
+- **Source:** [https://arxiv.org/abs/2610.32120](https://arxiv.org/abs/2610.32120)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="wan2026deepverifier"></a>
 ### Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification
@@ -669,9 +1007,20 @@ and Wu, Xiaoming and Ye, Jieping
 - **Citation key:** `wan2026deepverifier`
 - **Authors:** Yuxuan Wan and Tianqing Fang and Zaitang Li and Yintong Huo and Wenxuan Wang and Haitao Mi and Dong Yu and Michael R. Lyu
 - **Year:** 2026
+- **Venue:** Findings of the Association for Computational Linguistics: ACL 2026
 - **arXiv:** 2601.15808
-- **Source:** [https://arxiv.org/abs/2601.15808](https://arxiv.org/abs/2601.15808)
+- **Source:** [https://aclanthology.org/2026.findings-acl.1243/](https://aclanthology.org/2026.findings-acl.1243/)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="tian2026infrarsi"></a>
+### InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure
+
+- **Citation key:** `tian2026infrarsi`
+- **Authors:** InfraRSI Team and Yuchuan Tian and Haocheng Mei and Ye Yuan and Chao Xu and Boxun Li and Guohao Dai and Kai Han and Allen Chen and Yunhe Wang and Yu Wang
+- **Year:** 2026
+- **arXiv:** 2611.11558
+- **Source:** [https://arxiv.org/abs/2611.11558](https://arxiv.org/abs/2611.11558)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="eisenach2026l3m"></a>
 ### L3M: A Verifiable Harness and Runtime for Self-Extending and Self-Improving Agents
@@ -684,28 +1033,23 @@ and Wu, Xiaoming and Ye, Jieping
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
 
 <a id="zhao2026faithful"></a>
-### Large Language Model Agents Are Not Always
-Faithful Self-Evolvers
+### Large Language Model Agents Are Not Always Faithful Self-Evolvers
 
 - **Citation key:** `zhao2026faithful`
-- **Authors:** Weixiang Zhao and Yingshuo Wang and Yichen Zhang and
-Yang Deng and Yanyan Zhao and Wanxiang Che and
-Bing Qin and Ting Liu
+- **Authors:** Weixiang Zhao and Yingshuo Wang and Yichen Zhang and Yang Deng and Yanyan Zhao and Wanxiang Che and Bing Qin and Ting Liu
 - **Year:** 2026
-- **Venue:** International Conference on Machine Learning
-- **Source:** [https://arxiv.org/abs/2601.22436](https://arxiv.org/abs/2601.22436)
+- **Venue:** Proceedings of the 43rd International Conference on Machine Learning
+- **Source:** [https://proceedings.mlr.press/v306/zhao26aw.html](https://proceedings.mlr.press/v306/zhao26aw.html)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="wu2026socialbias"></a>
-### Large Language Models Develop Novel Social Biases
-Through Adaptive Exploration
+### Large Language Models Develop Novel Social Biases Through Adaptive Exploration
 
 - **Citation key:** `wu2026socialbias`
-- **Authors:** Addison J. Wu and Ryan Liu and Xuechunzi Bai and
-Thomas L. Griffiths
+- **Authors:** Addison J. Wu and Ryan Liu and Xuechunzi Bai and Thomas L. Griffiths
 - **Year:** 2026
 - **Venue:** International Conference on Machine Learning
-- **Source:** [https://arxiv.org/abs/2511.06148](https://arxiv.org/abs/2511.06148)
+- **Source:** [https://proceedings.mlr.press/v306/wu26ah.html](https://proceedings.mlr.press/v306/wu26ah.html)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [8.3 Open Problems](../README.md#outlook-open)
 
 <a id="yu2026latentskill"></a>
@@ -729,14 +1073,12 @@ Thomas L. Griffiths
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="zhang2026librarydrift"></a>
-### Library Drift: Diagnosing and Fixing a Silent Failure Mode
-in Self-Evolving LLM Skill Libraries
+### Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries
 
 - **Citation key:** `zhang2026librarydrift`
-- **Authors:** Zhang, Xing and Cui, Yanwei and Wang, Guanghui
-and Li, Ziyuan and Qiu, Wei and Zhu, Bing and He, Peiyang
+- **Authors:** Zhang, Xing and Cui, Yanwei and Wang, Guanghui and Li, Ziyuan and Qiu, Wei and Zhu, Bing and He, Peiyang
 - **Year:** 2026
-- **Publication:** arXiv preprint arXiv:2605.19576
+- **Publication:** arXiv preprint
 - **Source:** [https://arxiv.org/abs/2605.19576](https://arxiv.org/abs/2605.19576)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [3.2 Risks & Failures](../README.md#validity-risks); [6.2 Risks & Failures](../README.md#governance-risks); [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
@@ -750,6 +1092,16 @@ and Li, Ziyuan and Qiu, Wei and Zhu, Bing and He, Peiyang
 - **Publisher:** PMLR
 - **Source:** [https://proceedings.mlr.press/v306/chen26cv.html](https://proceedings.mlr.press/v306/chen26cv.html)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
+
+<a id="sun2026mechanistic"></a>
+### Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models
+
+- **Citation key:** `sun2026mechanistic`
+- **Authors:** Zhongxiang Sun and Qipeng Wang and Haoyu Wang and Xiao Zhang and Jun Xu
+- **Year:** 2026
+- **Venue:** The Fourteenth International Conference on Learning Representations
+- **Source:** [https://proceedings.iclr.cc/paper_files/paper/2026/hash/0271e4dc4e81459121a07b9634d5e79d-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0271e4dc4e81459121a07b9634d5e79d-Abstract-Conference.html)
+- **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="wu2026medrsirecursiveselfimprovementmedical"></a>
 ### MedRSI: Recursive Self-Improvement for Medical Agents via Clinically Aligned Self-Evolution
@@ -781,30 +1133,44 @@ and Li, Ziyuan and Qiu, Wei and Zhu, Bing and He, Peiyang
 - **Source:** [https://arxiv.org/abs/2602.07517](https://arxiv.org/abs/2602.07517)
 - **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
+<a id="yuan2026metasquared"></a>
+### Meta$^2$: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents
+
+- **Citation key:** `yuan2026metasquared`
+- **Authors:** Yuan, Lingzhi and Cai, Yiguang and Liu, Weize and Yang, Siqi and Han, Feijiang and Lee, Yongkyun and Sehwag, Udari Madhushani and Huang, Furong
+- **Year:** 2026
+- **arXiv:** 2611.05139
+- **Source:** [https://arxiv.org/abs/2611.05139](https://arxiv.org/abs/2611.05139)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
+
+<a id="tan2026metarsirsi2"></a>
+### MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves
+
+- **Citation key:** `tan2026metarsirsi2`
+- **Authors:** Zihan Tan and Leixin Sun and Zitong Shi and Yitao Liu and Jiajun Wu and Nathaniel Brooks and Jiaru Qian and Xiaoran Shang and Suyuan Huang and Yi Ding and Yangxu Liao and Mukai Li and Qiushi Sun and Shudong Liu and Xuankun Rong and Xiaohang Yu and Zhuo Chen and Hejia Geng and Chenxin Li and Aozhou Wang and Zengji Tu and Robert Tang and Yuxin Zhan and Eric Jiang and Yuxin Wu and Jianqing Zhang and Xiao Liang and Fang Wu and Haochi Zhang and Alexander Marlow and Guancheng Wan
+- **Year:** 2026
+- **arXiv:** 2609.06396
+- **Source:** [https://arxiv.org/abs/2609.06396](https://arxiv.org/abs/2609.06396)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
 <a id="du2026mlevolve"></a>
 ### MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery
 
 - **Citation key:** `du2026mlevolve`
-- **Authors:** Shangheng Du and Xiangchao Yan and Jinxin Shi and Zongsheng Cao and Shiyang Feng and Zichen Liang and Boyuan Sun and Tianshuo Peng and Yifan Zhou and Xin Li and Jie Zhou and Liang He and Bo Zhang and Lei Bai
+- **Authors:** Shangheng Du and Xiangchao Yan and Jinxin Shi and Zongsheng Cao and Shiyang Feng and Zichen Liang and Boyuan Sun and Xu Guo and Tianshuo Peng and Yifan Zhou and Jie Hou and Xin Li and Jie Zhou and Liang He and Bo Zhang and Lei Bai
 - **Year:** 2026
-- **arXiv:** 2606.06473
-- **Source:** [https://arxiv.org/abs/2606.06473](https://arxiv.org/abs/2606.06473)
+- **arXiv:** 2606.06473v2
+- **Source:** [https://arxiv.org/abs/2606.06473v2](https://arxiv.org/abs/2606.06473v2)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="wu2026modularrsi"></a>
-### ModularRSI: Modular and Generalizable
-Recursive Harness Self-Improvement
+### ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement
 
 - **Citation key:** `wu2026modularrsi`
-- **Authors:** Wu, Siwei and Ren, Jincheng and Li, Yizhi
-and Li, Haau-Sing and Yang, Chengran
-and Zhang, Yuxuan and Gu, Weicheng
-and Yang, Jian and Batista-Navarro, Riza
-and Zhang, Chuanyi and Liu, Xianglong
-and Zhou, Ming and Dai, Bryan and Lin, Chenghua
+- **Authors:** Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin
 - **Year:** 2026
-- **arXiv:** 2609.14857
-- **Source:** [https://arxiv.org/abs/2609.14857](https://arxiv.org/abs/2609.14857)
+- **arXiv:** 2609.14857v2
+- **Source:** [https://arxiv.org/abs/2609.14857v2](https://arxiv.org/abs/2609.14857v2)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation)
 
 <a id="guan2025monitorability"></a>
@@ -819,14 +1185,25 @@ and Zhou, Ming and Dai, Bryan and Lin, Chenghua
 - **Source:** [https://proceedings.mlr.press/v306/guan26h.html](https://proceedings.mlr.press/v306/guan26h.html)
 - **Taxonomy:** [6.1 Definitions & Claims](../README.md#governance-definitions)
 
+<a id="sun2026neurocogmap"></a>
+### NeuroCogMap Reveals Cognitive Organization of Large Language Models
+
+- **Citation key:** `sun2026neurocogmap`
+- **Authors:** Zhongxiang Sun and Haolang Lu and Qiang Ma and Qi Li and Qipeng Wang and Liang Pang and Chenyu Liu and Qiankun Li and Hao Sun and Kun Wang and Yi Zeng and Jun Xu and Guoqi Li and Ji-Rong Wen
+- **Year:** 2026
+- **arXiv:** 2607.00397
+- **Source:** [https://arxiv.org/abs/2607.00397](https://arxiv.org/abs/2607.00397)
+- **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
 <a id="wang2026selfconsuming"></a>
 ### Observations and Remedies for Large Language Model Bias in Self-Consuming Performative Loop
 
 - **Citation key:** `wang2026selfconsuming`
 - **Authors:** Yaxuan Wang and Zhongteng Cai and Yujia Bao and Xueru Zhang and Yang Liu
 - **Year:** 2026
+- **Venue:** Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
 - **arXiv:** 2601.05184
-- **Source:** [https://arxiv.org/abs/2601.05184](https://arxiv.org/abs/2601.05184)
+- **Source:** [https://aclanthology.org/2026.acl-long.1561/](https://aclanthology.org/2026.acl-long.1561/)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="wang2026oeppoisoningselfevolvingllm"></a>
@@ -843,20 +1220,9 @@ and Zhou, Ming and Dai, Bryan and Lin, Chenghua
 ### On Safety Risks in Experience-Driven Self-Evolving Agents
 
 - **Citation key:** `zhao2026safetyrisks`
-- **Authors:** Zhao, Weixiang and
-Zhang, Yichen and
-Wang, Yingshuo and
-Deng, Yang and
-Zhao, Yanyan and
-Zhi, Xuda and
-Huang, Yongbo and
-He, Hao and
-Che, Wanxiang and
-Qin, Bing and
-Liu, Ting
+- **Authors:** Zhao, Weixiang and Zhang, Yichen and Wang, Yingshuo and Deng, Yang and Zhao, Yanyan and Zhi, Xuda and Huang, Yongbo and He, Hao and Che, Wanxiang and Qin, Bing and Liu, Ting
 - **Year:** 2026
-- **Venue:** Findings of the Association for Computational Linguistics:
-ACL 2026
+- **Venue:** Findings of the Association for Computational Linguistics: ACL 2026
 - **Publisher:** Association for Computational Linguistics
 - **DOI:** 10.18653/v1/2026.findings-acl.2091
 - **Source:** [https://aclanthology.org/2026.findings-acl.2091/](https://aclanthology.org/2026.findings-acl.2091/)
@@ -922,11 +1288,41 @@ Cheng, Derek Zhiyuan and Wang, Beidou
 ### Parametric Skills
 
 - **Citation key:** `zhao2026parametric`
-- **Authors:** Xuan Zhao and Haonan He and Qingyu Yang and Minglei Li and Jingqi Ye and Zelin Tan and Bo Wan and Peng Ye
+- **Authors:** Xuan Zhao and Haonan He and Qingyu Yang and Minglei Li and Zelin Tan and Bo Wan and Jingqi Ye and Chen Zhang and Shuyue Hu and Peng Ye
 - **Year:** 2026
-- **arXiv:** 2606.30015
-- **Source:** [https://arxiv.org/abs/2606.30015](https://arxiv.org/abs/2606.30015)
+- **arXiv:** 2606.30015v2
+- **Source:** [https://arxiv.org/abs/2606.30015v2](https://arxiv.org/abs/2606.30015v2)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
+
+<a id="jiang2026permit"></a>
+### PerMIT: Securing Persistent Memory for LLM Agents via Machine-Checked Integrity Theorems and Scalable Community Trust
+
+- **Citation key:** `jiang2026permit`
+- **Authors:** Jiang, Tanqiu and Bai, Min and Shahriar, Sadat and Du, Wanyu and Swamy, Sandesh
+- **Year:** 2026
+- **arXiv:** 2610.28987
+- **Source:** [https://arxiv.org/abs/2610.28987](https://arxiv.org/abs/2610.28987)
+- **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
+
+<a id="tian2026physevo"></a>
+### PhysEvo: Astra Can Act, Let It
+
+- **Citation key:** `tian2026physevo`
+- **Authors:** Wenqing Tian and Zeyu Zhang and Zhaocheng Liu and Fengwei Liu and Qiang Liu and Liang Wang
+- **Year:** 2026
+- **arXiv:** 2610.08995
+- **Source:** [https://arxiv.org/abs/2610.08995](https://arxiv.org/abs/2610.08995)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="noor2026evolvingdefense"></a>
+### Poisoning Self-Evolving Security Policies in LLM Agents
+
+- **Citation key:** `noor2026evolvingdefense`
+- **Authors:** Aymen Noor and Honglu Jiang
+- **Year:** 2026
+- **arXiv:** 2611.33385
+- **Source:** [https://arxiv.org/abs/2611.33385](https://arxiv.org/abs/2611.33385)
+- **Taxonomy:** [4.4 Evidence & Research Gaps](../README.md#behavior-evidence)
 
 <a id="rank2026posttrainbench"></a>
 ### PostTrainBench: Can LLM Agents Automate LLM Post-Training?
@@ -948,6 +1344,16 @@ Cheng, Derek Zhiyuan and Wang, Beidou
 - **Source:** [https://arxiv.org/abs/2603.13309](https://arxiv.org/abs/2603.13309)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="lin2026privacycarriers"></a>
+### Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer
+
+- **Citation key:** `lin2026privacycarriers`
+- **Authors:** Zibin Lin and Taotao Wang and Shengli Zhang
+- **Year:** 2026
+- **arXiv:** 2611.26983
+- **Source:** [https://arxiv.org/abs/2611.26983](https://arxiv.org/abs/2611.26983)
+- **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
+
 <a id="zhang2026privacypeekauditingllmbasedagents"></a>
 ### PrivacyPeek: Auditing What LLM-Based Agents Acquire, Not Just What They Say
 
@@ -957,6 +1363,16 @@ Cheng, Derek Zhiyuan and Wang, Beidou
 - **arXiv:** 2606.00152
 - **Source:** [https://arxiv.org/abs/2606.00152](https://arxiv.org/abs/2606.00152)
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
+<a id="pierret2026proofci"></a>
+### Proof-CI: Necessary and Sufficient Conditions for Formally Verified Minimax Evaluators Preventing Drift and Reward Hacking in Recursive Self-Improvement
+
+- **Citation key:** `pierret2026proofci`
+- **Authors:** Pierret, Fabien
+- **Year:** 2026
+- **DOI:** 10.5281/zenodo.24614087
+- **Source:** [https://doi.org/10.5281/zenodo.24614087](https://doi.org/10.5281/zenodo.24614087)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="ouyang2026reasoningbank"></a>
 ### ReasoningBank: Scaling Agent Self-Evolving
@@ -978,13 +1394,22 @@ Chen-Yu Lee and Tomas Pfister
 ### Recursive Reward Improvement via Adversarial Meta-Prompt Evolution
 
 - **Citation key:** `dai2026recursivereward`
-- **Authors:** Dai, Wei and Liu, Qianchu and Qin, Guanghui and Han, Xing
-and Naumann, Tristan and Liang, Paul Pu and Zhang, Sheng
+- **Authors:** Dai, Wei and Liu, Qianchu and Qin, Guanghui and Han, Xing and Naumann, Tristan and Liang, Paul Pu and Zhang, Sheng
 - **Year:** 2026
 - **DOI:** 10.48550/arXiv.2610.21040
 - **arXiv:** 2610.21040
 - **Source:** [https://arxiv.org/abs/2610.21040](https://arxiv.org/abs/2610.21040)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [6.2 Risks & Failures](../README.md#governance-risks); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
+
+<a id="zhang2026selfwrite"></a>
+### Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement
+
+- **Citation key:** `zhang2026selfwrite`
+- **Authors:** Linghua Zhang and Yunhe Li
+- **Year:** 2026
+- **arXiv:** 2611.29513
+- **Source:** [https://arxiv.org/abs/2611.29513](https://arxiv.org/abs/2611.29513)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
 <a id="nguyen2026rsea"></a>
 ### Recursive Self-Evolving Agents via Held-Out Selection
@@ -997,8 +1422,7 @@ and Naumann, Tristan and Liang, Paul Pu and Zhang, Sheng
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="chen2026recursive"></a>
-### Recursive Self-Improvement in AI:
-From Bounded Self-Refinement to Autonomous Research Loops
+### Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops
 
 - **Citation key:** `chen2026recursive`
 - **Authors:** Chen, Mingguang and Wang, Licheng and Qu, Bo
@@ -1007,14 +1431,34 @@ From Bounded Self-Refinement to Autonomous Research Loops
 - **Source:** [https://arxiv.org/abs/2607.07663](https://arxiv.org/abs/2607.07663)
 - **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [3.1 Definitions & Claims](../README.md#validity-definitions)
 
+<a id="darzi2026rsibudget"></a>
+### Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run
+
+- **Citation key:** `darzi2026rsibudget`
+- **Authors:** Erfan Darzi and Sree Bhargavi Balija and Sheng He
+- **Year:** 2026
+- **arXiv:** 2610.29121
+- **Source:** [https://arxiv.org/abs/2610.29121](https://arxiv.org/abs/2610.29121)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="lee2026recursiveselfimprovement"></a>
+### Recursive Self-Improvement through Multi-Agent Self-Supervision
+
+- **Citation key:** `lee2026recursiveselfimprovement`
+- **Authors:** Hyunin Lee and Jinglue Xu and Jeffrey Seely and Donghyun Lee and Somayeh Sojoudi and Matei Zaharia and Yujin Tang
+- **Year:** 2026
+- **arXiv:** 2610.12176
+- **Source:** [https://arxiv.org/abs/2610.12176](https://arxiv.org/abs/2610.12176)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
+
 <a id="li2026rst"></a>
 ### Recursive Synthesis for Long-Horizon Terminal Tasks
 
 - **Citation key:** `li2026rst`
-- **Authors:** Zhongzhi Li and Yucheng Shi and Zongxia Li and Ruhan Wang and Anhao Li and Zixun Huang and Junyao Yang and Lei Ke and Ninghao Liu and Haitao Mi and Leowei Liang
+- **Authors:** Zhongzhi Li and Yucheng Shi and Zongxia Li and Ruhan Wang and Anhao Li and Jiaxi Li and Junyao Yang and Lei Ke and Zixun Huang and Yu Wang and Jingyuan Huang and Ninghao Liu and Haitao Mi and Leowei Liang
 - **Year:** 2026
-- **arXiv:** 2608.05466
-- **Source:** [https://arxiv.org/abs/2608.05466](https://arxiv.org/abs/2608.05466)
+- **arXiv:** 2608.05466v4
+- **Source:** [https://arxiv.org/abs/2608.05466v4](https://arxiv.org/abs/2608.05466v4)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="roesner2026trustingtrust"></a>
@@ -1026,6 +1470,16 @@ From Bounded Self-Refinement to Autonomous Research Loops
 - **arXiv:** 2609.17817
 - **Source:** [https://arxiv.org/abs/2609.17817](https://arxiv.org/abs/2609.17817)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [8.1 Findings & Evidence Bounds](../README.md#outlook-findings); [8.2 Applications/Claim Transfer](../README.md#outlook-apps); [8.3 Open Problems](../README.md#outlook-open)
+
+<a id="liu2026regharness"></a>
+### RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills
+
+- **Citation key:** `liu2026regharness`
+- **Authors:** Shengming Liu and Yunyi Gao and Xinyi Wang and Jianyong Sun and Shuai Wang and Yi Deng and Li Chenye and Mingcai Zhou and Sim Kuan Goh
+- **Year:** 2026
+- **arXiv:** 2611.33739
+- **Source:** [https://arxiv.org/abs/2611.33739](https://arxiv.org/abs/2611.33739)
+- **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="lai2026reinforcement"></a>
 ### Reinforcement Fine-Tuning Naturally Mitigates Forgetting in Continual Post-Training
@@ -1061,15 +1515,36 @@ and Zhang, Qingfu and Liu, Hongbin and Meng, Gaofeng and Zhu, Fei
 - **Source:** [https://arxiv.org/abs/2606.21089](https://arxiv.org/abs/2606.21089)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
+<a id="zheng2026resi"></a>
+### ReSI: Recursive Safety Improvement toward Resistant and Resilient AI
+
+- **Citation key:** `zheng2026resi`
+- **Authors:** Zheng, Jingnan and Zhang, Dongcheng and Zhang, Yi and Zhang, Ming and Zhang, Qiaosheng and Sun, Youbang and Zhang, An and He, Xiangnan and Chua, Tat-Seng and Hu, Xia and Zhou, Bowen and Lu, Chaochao and Wang, Xiang
+- **Year:** 2026
+- **arXiv:** 2610.12233
+- **Source:** [https://arxiv.org/abs/2610.12233](https://arxiv.org/abs/2610.12233)
+- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
+
 <a id="wang2026harnessevaluation"></a>
 ### Rethinking the Evaluation of Harness Evolution for Agents
 
 - **Citation key:** `wang2026harnessevaluation`
-- **Authors:** Yike Wang and Huaisheng Zhu and Zhengyu Hu and Yige Yuan and Zhengyu Chen and Shakti Senthil and Hannaneh Hajishirzi and Yulia Tsvetkov and Pradeep Dasigi and Teng Xiao
+- **Authors:** Yike Wang and Huaisheng Zhu and Zhengyu Hu and Yige Yuan and Zhengyu Chen and Shakti Senthil and Hannaneh Hajishirzi and Yulia Tsvetkov and Noah A. Smith and Pradeep Dasigi and Teng Xiao
 - **Year:** 2026
-- **arXiv:** 2607.12227
-- **Source:** [https://arxiv.org/abs/2607.12227](https://arxiv.org/abs/2607.12227)
+- **arXiv:** 2607.12227v4
+- **Source:** [https://arxiv.org/abs/2607.12227v4](https://arxiv.org/abs/2607.12227v4)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [8.3 Open Problems](../README.md#outlook-open)
+
+<a id="jin2025reveal"></a>
+### ReVeal: Self-Evolving Code Agents via Reliable Self-Verification
+
+- **Citation key:** `jin2025reveal`
+- **Authors:** Yiyang Jin and Kunzhao Xu and Hang Li and Xueting Han and Yanmin Zhou and Cheng Li and Jing Bai
+- **Year:** 2026
+- **Venue:** International Conference on Learning Representations
+- **arXiv:** 2506.11442
+- **Source:** [https://iclr.cc/virtual/2026/poster/10007284](https://iclr.cc/virtual/2026/poster/10007284)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="huang2026reward"></a>
 ### Reward Hacking Challenges Oversight of Autonomous Research Agents
@@ -1091,6 +1566,16 @@ and Zhang, Qingfu and Liu, Hongbin and Meng, Gaofeng and Zhu, Fei
 - **Source:** [https://arxiv.org/abs/2605.20914](https://arxiv.org/abs/2605.20914)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="xie2026riwanav"></a>
+### RIWANav: Recursive World-Action Models with Self-Improvement for Urban Navigation
+
+- **Citation key:** `xie2026riwanav`
+- **Authors:** Jing Xie and Shouwei Ruan and Yubin Wang and Yuxiang Zhang and Haitao Yang and Songchang Jin and Dianxi Shi
+- **Year:** 2026
+- **arXiv:** 2610.08640
+- **Source:** [https://arxiv.org/abs/2610.08640](https://arxiv.org/abs/2610.08640)
+- **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
 <a id="liang2026robofoundrysystemaspolicyevolutionselflearning"></a>
 ### RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents
 
@@ -1102,19 +1587,44 @@ and Zhang, Qingfu and Liu, Hongbin and Meng, Gaofeng and Zhu, Fei
 - **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="xia2026rrsi"></a>
-### RRSI: Regularized Recursive Self-Improvement
-of Agent Harnesses
+### RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
 
 - **Citation key:** `xia2026rrsi`
-- **Authors:** Xia, Peng and Han, Rujun and Wang, Zifeng
-and Chen, Yanfei and Zhuang, Yufan and Lee, Yoonho
-and Huang, Chengsong and Yu, Han and CuiZhu, Zhongying
-and Ming, Yifei and Yao, Huaxiu and Gokturk, Burak
-and Pfister, Tomas and Lee, Chen-Yu
+- **Authors:** Xia, Peng and Han, Rujun and Wang, Zifeng and Chen, Yanfei and Zhuang, Yufan and Lee, Yoonho and Huang, Chengsong and Yu, Han and CuiZhu, Zhongying and Ming, Yifei and Yao, Huaxiu and Gokturk, Burak and Pfister, Tomas and Lee, Chen-Yu
 - **Year:** 2026
 - **arXiv:** 2609.24972
 - **Source:** [https://arxiv.org/abs/2609.24972](https://arxiv.org/abs/2609.24972)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="zhou2026rsicontrol"></a>
+### RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?
+
+- **Citation key:** `zhou2026rsicontrol`
+- **Authors:** Zhou, Kaiwen and Sehwag, Udari Madhushani
+- **Year:** 2026
+- **arXiv:** 2610.27735
+- **Source:** [https://arxiv.org/abs/2610.27735](https://arxiv.org/abs/2610.27735)
+- **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks)
+
+<a id="qu2026rsienv"></a>
+### RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents
+
+- **Citation key:** `qu2026rsienv`
+- **Authors:** Qu, Wanying and Fan, Zhiyuan and Liu, Jiyao and Zhou, Jiang and Shen, Jianghan and Fu, Yanwei and Liu, Dongrui
+- **Year:** 2026
+- **arXiv:** 2611.01736
+- **Source:** [https://arxiv.org/abs/2611.01736](https://arxiv.org/abs/2611.01736)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
+
+<a id="lu2026rsiopt"></a>
+### RSI-Opt: Recursive Self-Improvement Optimizer Agents for Model Training
+
+- **Citation key:** `lu2026rsiopt`
+- **Authors:** Lu, Binghang and Sun, Yige and Lin, Guang
+- **Year:** 2026
+- **arXiv:** 2610.32026
+- **Source:** [https://arxiv.org/abs/2610.32026](https://arxiv.org/abs/2610.32026)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="zhu2026rsiagent"></a>
 ### RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments
@@ -1135,6 +1645,15 @@ and Pfister, Tomas and Lee, Chen-Yu
 - **arXiv:** 2607.25886
 - **Source:** [https://arxiv.org/abs/2607.25886](https://arxiv.org/abs/2607.25886)
 - **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
+<a id="lu2026rsivharness"></a>
+### RSIV-Harness: A Recursive Self-Improvement Harness Framework for Open-Domain Conversational Text-to-Visualization
+
+- **Citation key:** `lu2026rsivharness`
+- **Authors:** Jiawei Lu and Chen Zhang and Jinwei Lu and Yuanwei Song and Yuanfeng Song and Raymond Chi-Wing Wong
+- **Year:** 2026
+- **Source:** [https://arxiv.org/abs/2610.35316v1](https://arxiv.org/abs/2610.35316v1)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
 <a id="cheng2026safecoevocoevolvingsafetyharnesses"></a>
 ### SafeCoEvo: Co-Evolving Safety Harnesses and Guards for LLM Agents at Test-Time
@@ -1164,7 +1683,7 @@ and Pfister, Tomas and Lee, Chen-Yu
 - **Year:** 2026
 - **arXiv:** 2610.00093
 - **Source:** [https://arxiv.org/abs/2610.00093](https://arxiv.org/abs/2610.00093)
-- **Taxonomy:** [8.1 Findings & Evidence Bounds](../README.md#outlook-findings)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [8.1 Findings & Evidence Bounds](../README.md#outlook-findings)
 
 <a id="sahoo2026sahoo"></a>
 ### SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement
@@ -1249,12 +1768,10 @@ and Pfister, Tomas and Lee, Chen-Yu
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="guo2026selfauthored"></a>
-### Self-Authored Verification Is Unreliable in
-Heuristic Self-Improving Agents
+### Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents
 
 - **Citation key:** `guo2026selfauthored`
-- **Authors:** Guo, Diandian and Cao, Cong and Yuan, Fangfang
-and Wang, Yingqi and Wang, Yueshan and Wang, Dakui
+- **Authors:** Guo, Diandian and Cao, Cong and Yuan, Fangfang and Wang, Yingqi and Wang, Yueshan and Wang, Dakui
 - **Year:** 2026
 - **arXiv:** 2607.24300
 - **Source:** [https://arxiv.org/abs/2607.24300](https://arxiv.org/abs/2607.24300)
@@ -1269,6 +1786,16 @@ and Wang, Yingqi and Wang, Yueshan and Wang, Dakui
 - **arXiv:** 2607.00871
 - **Source:** [https://arxiv.org/abs/2607.00871](https://arxiv.org/abs/2607.00871)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="xu2026ownoptimizer"></a>
+### Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer
+
+- **Citation key:** `xu2026ownoptimizer`
+- **Authors:** Qiankai Xu
+- **Year:** 2026
+- **arXiv:** 2609.38372
+- **Source:** [https://arxiv.org/abs/2609.38372](https://arxiv.org/abs/2609.38372)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="lee2026selfevolvingsearchindex"></a>
 ### Self-Evolving Search Index
@@ -1305,11 +1832,22 @@ Failure Mode of LLM Self-Training
 ### Self-Trained Verification for Training- and Test-Time Self-Improvement
 
 - **Citation key:** `wu2026stv`
-- **Authors:** Chen Henry Wu and Aditi Raghunathan
+- **Authors:** Chen Wu and Aditi Raghunathan
 - **Year:** 2026
+- **Venue:** Conference on Neural Information Processing Systems
 - **arXiv:** 2605.30290
-- **Source:** [https://arxiv.org/abs/2605.30290](https://arxiv.org/abs/2605.30290)
+- **Source:** [https://neurips.cc/virtual/2026/poster/153533](https://neurips.cc/virtual/2026/poster/153533)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="yang2026selfsearch"></a>
+### SelfSearch: Reward-Free Search for Self-Improving Agents
+
+- **Citation key:** `yang2026selfsearch`
+- **Authors:** Jungwoo Yang and Injin Kong and Yohan Jo
+- **Year:** 2026
+- **arXiv:** 2609.37968v2
+- **Source:** [https://arxiv.org/abs/2609.37968v2](https://arxiv.org/abs/2609.37968v2)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
 <a id="wang2026serpo"></a>
 ### SERPO: Self-Evolving Rubric Policy Optimization for Open-Ended Test-Time Reinforcement Learning
@@ -1341,16 +1879,6 @@ Failure Mode of LLM Self-Training
 - **Source:** [https://arxiv.org/abs/2603.25111](https://arxiv.org/abs/2603.25111)
 - **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
-<a id="wu2026sgm"></a>
-### SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification
-
-- **Citation key:** `wu2026sgm`
-- **Authors:** Xuening Wu and Shenqin Yin and Yanlan Kang and Xinhang Zhang and Qianya Xu and Zeping Chen and Wenqiang Zhang
-- **Year:** 2026
-- **arXiv:** 2510.10232
-- **Source:** [https://arxiv.org/abs/2510.10232](https://arxiv.org/abs/2510.10232)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence); [8.2 Applications/Claim Transfer](../README.md#outlook-apps); [8.3 Open Problems](../README.md#outlook-open)
-
 <a id="qu2026she"></a>
 ### SHE: Trajectory-driven Safety Harness Evolution for LLM Agents
 
@@ -1381,6 +1909,16 @@ Failure Mode of LLM Self-Training
 - **arXiv:** 2605.27276
 - **Source:** [https://arxiv.org/abs/2605.27276](https://arxiv.org/abs/2605.27276)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
+
+<a id="zhang2026sigma"></a>
+### SIGMA: Self-Improving Alignment Generalization from a Model Spec
+
+- **Citation key:** `zhang2026sigma`
+- **Authors:** Jingyu Zhang and Shruti Palaskar and Daniel Khashabi and Benjamin Van Durme and Leon A. Gatys and Joseph Yitan Cheng
+- **Year:** 2026
+- **arXiv:** 2610.07935
+- **Source:** [https://arxiv.org/abs/2610.07935](https://arxiv.org/abs/2610.07935)
+- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="zhang2026skilltolora"></a>
 ### Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents
@@ -1418,8 +1956,9 @@ Failure Mode of LLM Self-Training
 - **Citation key:** `yang2026skillopt`
 - **Authors:** Yifan Yang and Ziyang Gong and Weiquan Huang and Qihao Yang and Ziwei Zhou and Zisu Huang and Yan Li and Xuemei Gao and Qi Dai and Bei Liu and Kai Qiu and Yuqing Yang and Dongdong Chen and Xue Yang and Chong Luo
 - **Year:** 2026
+- **Venue:** Conference on Neural Information Processing Systems
 - **arXiv:** 2605.23904
-- **Source:** [https://arxiv.org/abs/2605.23904](https://arxiv.org/abs/2605.23904)
+- **Source:** [https://neurips.cc/virtual/2026/poster/151264](https://neurips.cc/virtual/2026/poster/151264)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="mecca2026skillsecurerdetectingpatchingpromptinjection"></a>
@@ -1442,6 +1981,17 @@ Failure Mode of LLM Self-Training
 - **Source:** [https://arxiv.org/abs/2608.11079](https://arxiv.org/abs/2608.11079)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="cheng2026tesearch"></a>
+### Small but Mighty: Test Suites as Improvement Signals for Self-Evolving Agents
+
+- **Citation key:** `cheng2026tesearch`
+- **Authors:** Cheng, Yutong and Cheng, Wei and Yu, Wenchao and Zhou, Dawei and Chen, Haifeng
+- **Year:** 2026
+- **Venue:** NeurIPS 2026 Workshop on Self-Evolving Diversity-Driven Search for Robust AI Systems (EvoRobust)
+- **arXiv:** 2610.15964
+- **Source:** [https://arxiv.org/abs/2610.15964](https://arxiv.org/abs/2610.15964)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="yang2026spurious"></a>
 ### Spurious Tool Use:
 When RL Agents Learn the Wrong Reason to Act
@@ -1461,9 +2011,20 @@ Julian McAuley and Pan Lu and Bill Howe
 - **Citation key:** `zhu2026stealthapartharmtogether`
 - **Authors:** Zihao Zhu and Siwei Lyu and Adel Bibi and Baoyuan Wu
 - **Year:** 2026
+- **Venue:** Conference on Neural Information Processing Systems
 - **arXiv:** 2609.30383
-- **Source:** [https://arxiv.org/abs/2609.30383](https://arxiv.org/abs/2609.30383)
+- **Source:** [https://neurips.cc/virtual/2026/poster/150659](https://neurips.cc/virtual/2026/poster/150659)
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
+<a id="shen2026stylitruth"></a>
+### StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering
+
+- **Citation key:** `shen2026stylitruth`
+- **Authors:** Shen, Chenglei and Sun, Zhongxiang and Shi, Teng and Zhang, Xiao and Xu, Jun
+- **Year:** 2026
+- **Venue:** International Conference on Learning Representations
+- **Source:** [https://openreview.net/pdf/06e5ffbdee10a3cef6dcee2f0b9bba11fccace7b.pdf](https://openreview.net/pdf/06e5ffbdee10a3cef6dcee2f0b9bba11fccace7b.pdf)
+- **Taxonomy:** [6.1 Definitions & Claims](../README.md#governance-definitions)
 
 <a id="zhang2026tempo"></a>
 ### TEMPO: Scaling Test-time Training for Large Reasoning Models
@@ -1476,19 +2037,10 @@ Julian McAuley and Pan Lu and Bill Howe
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="duan2026last"></a>
-### The Last AI Built by Humans: Toward Genuine Recursive
-Self-Improvement
+### The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement
 
 - **Citation key:** `duan2026last`
-- **Authors:** Duan, Yi and Liu, Ying and Tang, Zirui and Chen, Haodong
-and Zhou, Jun and Liu, Yumou and Xu, Bangrui and Wu, Yukai
-and Chen, Sidi and Zhou, Yuhan and Wang, Haoyu and Yu, Xiaoyou
-and Han, Shaokun and Zhu, Xuzhou and Zhou, Le and Lu, Bolin
-and Zhou, Wei and Liu, Jiachen and Fang, Nuozhou and Tian, Jiaxin
-and Chen, Ruoyu and Li, Yuxuan and Zuo, Kai and Zhang, Kaiyan
-and Yang, Qianyu and Wang, Zijie and Qiu, Jiantao and He, Conghui
-and Li, Guoliang and Zhou, Bowen and Liu, Zhiyuan
-and Wen, Zhoufutu and Kang, Jihua and Zhou, Xuanhe and Wu, Fan
+- **Authors:** Duan, Yi and Liu, Ying and Tang, Zirui and Chen, Haodong and Zhou, Jun and Liu, Yumou and Xu, Bangrui and Wu, Yukai and Chen, Sidi and Zhou, Yuhan and Wang, Haoyu and Yu, Xiaoyou and Han, Shaokun and Zhu, Xuzhou and Zhou, Le and Lu, Bolin and Zhou, Wei and Liu, Jiachen and Fang, Nuozhou and Tian, Jiaxin and Chen, Ruoyu and Li, Yuxuan and Zuo, Kai and Zhang, Kaiyan and Yang, Qianyu and Wang, Zijie and Qiu, Jiantao and He, Conghui and Li, Guoliang and Zhou, Bowen and Liu, Zhiyuan and Wen, Zhoufutu and Kang, Jihua and Zhou, Xuanhe and Wu, Fan
 - **Year:** 2026
 - **arXiv:** 2609.11873
 - **Source:** [https://arxiv.org/abs/2609.11873](https://arxiv.org/abs/2609.11873)
@@ -1514,6 +2066,16 @@ and Wen, Zhoufutu and Kang, Jihua and Zhou, Xuanhe and Wu, Fan
 - **Source:** [https://arxiv.org/abs/2606.26057](https://arxiv.org/abs/2606.26057)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
+<a id="pan2026theworldwontwait"></a>
+### The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock
+
+- **Citation key:** `pan2026theworldwontwait`
+- **Authors:** Ningxin Pan and Hanyu Li and Yeqing Shen and Ning Ding and Yehui Tang and Wentao Zhang
+- **Year:** 2026
+- **arXiv:** 2610.20665
+- **Source:** [https://arxiv.org/abs/2610.20665](https://arxiv.org/abs/2610.20665)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
+
 <a id="si2026executiongrounded"></a>
 ### Towards Execution-Grounded Automated AI Research
 
@@ -1523,6 +2085,17 @@ and Wen, Zhoufutu and Kang, Jihua and Zhou, Xuanhe and Wu, Fan
 - **arXiv:** 2601.14525
 - **Source:** [https://arxiv.org/abs/2601.14525](https://arxiv.org/abs/2601.14525)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+
+<a id="gohil2026safeagentic"></a>
+### Towards safe and trustworthy agentic AI: foundations, taxonomy, technologies, applications, and future directions
+
+- **Citation key:** `gohil2026safeagentic`
+- **Authors:** Vijayrajsinh Gohil and Siddhant Bikram Shah and Kritesh Rauniyar and Shuvam Shiwakoti and Surendrabikram Thapa and Diwei Sheng and Laxmi Thapa and Kristina T. Johnson and Usman Naseem
+- **Year:** 2026
+- **Publication:** Artificial Intelligence Review
+- **DOI:** 10.1007/s10462-026-11682-8
+- **Source:** [https://doi.org/10.1007/s10462-026-11682-8](https://doi.org/10.1007/s10462-026-11682-8)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison)
 
 <a id="qi2026trustworthyagentic"></a>
 ### Towards trustworthy agentic AI: a comprehensive survey
@@ -1569,6 +2142,15 @@ and King, Irwin and Xu, Zenglin
 - **Source:** [https://arxiv.org/abs/2606.16420](https://arxiv.org/abs/2606.16420)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="gao2026trust"></a>
+### Trustworthy Recursive Self-Improvement with Statistical Guarantees
+
+- **Citation key:** `gao2026trust`
+- **Authors:** Gao, Zihe and Qi, Zhengling and Cui, Yifan
+- **Year:** 2026
+- **Source:** [https://arxiv.org/abs/2611.10787v1](https://arxiv.org/abs/2611.10787v1)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="ferreira2026causalexplanations"></a>
 ### Truthful or Fabricated? Using Causal Attribution to Mitigate Reward Hacking in Explanations
 
@@ -1585,9 +2167,50 @@ and King, Irwin and Xu, Zenglin
 - **Citation key:** `xu2026unlearningisntdeletioninvestigating`
 - **Authors:** Xiaoyu Xu and Xiang Yue and Yang Liu and Qingqing Ye and Huadi Zheng and Peizhao Hu and Minxin Du and Haibo Hu
 - **Year:** 2026
+- **Venue:** Proceedings of the 43rd International Conference on Machine Learning
 - **arXiv:** 2505.16831
-- **Source:** [https://arxiv.org/abs/2505.16831](https://arxiv.org/abs/2505.16831)
+- **Source:** [https://proceedings.mlr.press/v306/xu26cd.html](https://proceedings.mlr.press/v306/xu26cd.html)
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
+<a id="lu2026verificationandselfimpro"></a>
+### Verification and Self-Improvement in Agentic AI: Foundations and Limits
+
+- **Citation key:** `lu2026verificationandselfimpro`
+- **Authors:** Chien-Ping Lu
+- **Year:** 2026
+- **arXiv:** 2610.10611
+- **Source:** [https://arxiv.org/abs/2610.10611](https://arxiv.org/abs/2610.10611)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="zhou2026verifine"></a>
+### VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning
+
+- **Citation key:** `zhou2026verifine`
+- **Authors:** Zewei Zhou and Rachel Luo and Yulong Cao and Chaowei Xiao and Chensheng Peng and Boyi Li and Thomas Tian and Zheng Lian and Yan Wang and Jiaqi Ma and Boris Ivanovic and Marco Pavone and Wenhao Ding
+- **Year:** 2026
+- **arXiv:** 2610.08761
+- **Source:** [https://arxiv.org/abs/2610.08761](https://arxiv.org/abs/2610.08761)
+- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="peng2026vibetrainingbench"></a>
+### VibeTraining-Bench: Data-Trainer-Harness Co-Design for Iterative System Improvement
+
+- **Citation key:** `peng2026vibetrainingbench`
+- **Authors:** Peng, Ruotian and Ren, Yuanyi and Liu, Shuaiqi and Guo, Xin and Zhu, Fang and Huang, Yangyi and Wu, Yue and Wang, Zheng and Wen, Yandong and Fu, Zhihang
+- **Year:** 2026
+- **arXiv:** 2610.26342
+- **Source:** [https://arxiv.org/abs/2610.26342](https://arxiv.org/abs/2610.26342)
+- **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks)
+
+<a id="sun2026agentmonbench"></a>
+### What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents
+
+- **Citation key:** `sun2026agentmonbench`
+- **Authors:** Zhongxiang Sun and Jiahao Yan and Hongkang Zhao and Haojie Ding and Boheng Zhang and Fan Yang and Xiao Zhang and Jun Xu
+- **Year:** 2026
+- **arXiv:** 2610.06406
+- **Source:** [https://arxiv.org/abs/2610.06406](https://arxiv.org/abs/2610.06406)
+- **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="wang2026rememberrevealprivacyawarememory"></a>
 ### What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents
@@ -1595,8 +2218,9 @@ and King, Irwin and Xu, Zenglin
 - **Citation key:** `wang2026rememberrevealprivacyawarememory`
 - **Authors:** Wenjie Wang and Wenhe Si and Xinyue Xu and Yue Xu
 - **Year:** 2026
+- **Venue:** Conference on Neural Information Processing Systems
 - **arXiv:** 2608.16551
-- **Source:** [https://arxiv.org/abs/2608.16551](https://arxiv.org/abs/2608.16551)
+- **Source:** [https://neurips.cc/virtual/2026/poster/149905](https://neurips.cc/virtual/2026/poster/149905)
 - **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
 <a id="xiang2026agentslearnyoubenchmarking"></a>
@@ -1610,13 +2234,12 @@ and King, Irwin and Xu, Zenglin
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.3 Evidence, Gaps & Priorities](../README.md#security-evidence)
 
 <a id="song2026recursivecollapse"></a>
-### When AI Reviews Its Own Code:
-Recursive Self-Training Collapse in Code LLMs
+### When AI Reviews Its Own Code: Recursive Self-Training Collapse in Code LLMs
 
 - **Citation key:** `song2026recursivecollapse`
 - **Authors:** Song, Xinyuan and Cai, Zekun and Zhao, Liang
 - **Year:** 2026
-- **Publication:** arXiv preprint arXiv:2606.28438
+- **Publication:** arXiv preprint
 - **Source:** [https://arxiv.org/abs/2606.28438](https://arxiv.org/abs/2606.28438)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [3.2 Risks & Failures](../README.md#validity-risks)
 
@@ -1630,6 +2253,16 @@ Recursive Self-Training Collapse in Code LLMs
 - **Source:** [https://arxiv.org/abs/2609.32677](https://arxiv.org/abs/2609.32677)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
 
+<a id="chen2026whenexperiencebecomesins"></a>
+### When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems
+
+- **Citation key:** `chen2026whenexperiencebecomesins`
+- **Authors:** Jialuo Chen and Lingqi Jiang and Xinhao Deng and Xiaohu Du and Jianan Ma and Yunhao Feng and Yuqi Qing and Zhihao Yuan and Linkang Du and Jingyi Wang
+- **Year:** 2026
+- **arXiv:** 2608.05563
+- **Source:** [https://arxiv.org/abs/2608.05563](https://arxiv.org/abs/2608.05563)
+- **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
 <a id="shang2026precommit"></a>
 ### When Self-Evolution Backfires: Pre-Commit Gating against
 Skill Contamination in LLM Agents
@@ -1642,6 +2275,16 @@ and Hu, Lingxiang and Xu, Lan and Zheng, Ning
 - **Source:** [https://arxiv.org/abs/2608.05810](https://arxiv.org/abs/2608.05810)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
 
+<a id="ding2026whenunlearningfails"></a>
+### When Unlearning Fails: Reliable Data Deletion under Post-Training in Agent Networks
+
+- **Citation key:** `ding2026whenunlearningfails`
+- **Authors:** Zihao Ding and Jun Huang and Liang Dong
+- **Year:** 2026
+- **arXiv:** 2607.28829
+- **Source:** [https://arxiv.org/abs/2607.28829](https://arxiv.org/abs/2607.28829)
+- **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
+
 <a id="sun2026reuse"></a>
 ### Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks
 
@@ -1652,25 +2295,25 @@ and Hu, Lingxiang and Xu, Lan and Zheng, Ning
 - **Source:** [https://arxiv.org/abs/2609.33180](https://arxiv.org/abs/2609.33180)
 - **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps); [8.3 Open Problems](../README.md#outlook-open)
 
-<a id="zhang2026grader"></a>
-### Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents
-
-- **Citation key:** `zhang2026grader`
-- **Authors:** Xing Zhang and Guanghui Wang and Yanwei Cui and Ziyuan Li and Wei Qiu and Bing Zhu and Peiyang He
-- **Year:** 2026
-- **arXiv:** 2607.12790
-- **Source:** [https://arxiv.org/abs/2607.12790](https://arxiv.org/abs/2607.12790)
-- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards); [8.3 Open Problems](../README.md#outlook-open)
-
 <a id="tu2026benchguard"></a>
 ### Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks
 
 - **Citation key:** `tu2026benchguard`
-- **Authors:** Xinming Tu and Tianze Wang and  Yingzhou and  Lu and Kexin Huang and Yuanhao Qu and Sara Mostafavi
+- **Authors:** Xinming Tu and Tianze Wang and Yingzhou Lu and Kexin Huang and Yuanhao Qu and Sara Mostafavi
 - **Year:** 2026
 - **arXiv:** 2604.24955
 - **Source:** [https://arxiv.org/abs/2604.24955](https://arxiv.org/abs/2604.24955)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="zhang2026grader"></a>
+### Who Verifies the Verifier? Co-Evolving Inspectable Graders with Self-Improving Agents
+
+- **Citation key:** `zhang2026grader`
+- **Authors:** Xing Zhang and Guanghui Wang and Yanwei Cui and Ziyuan Li and Wei Qiu and Bing Zhu and Peiyang He
+- **Year:** 2026
+- **arXiv:** 2610.11464
+- **Source:** [https://arxiv.org/abs/2610.11464](https://arxiv.org/abs/2610.11464)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards); [8.3 Open Problems](../README.md#outlook-open)
 
 <a id="liu2026whowhenpro"></a>
 ### Who&When Pro: Can LLMs Really Attribute Failures in AI Agents?
@@ -1684,14 +2327,10 @@ and Hu, Lingxiang and Xu, Lan and Zheng, Ning
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
 <a id="shao2026misevolve"></a>
-### Your Agent May Misevolve:
-Emergent Risks in Self-evolving LLM Agents
+### Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents
 
 - **Citation key:** `shao2026misevolve`
-- **Authors:** Shuai Shao and Qihan Ren and Dongrui Liu and
-Chen Qian and Boyi Wei and Dadi Guo and Jingyi Yang and
-Xinhao Song and Linfeng Zhang and Weinan Zhang and
-Jing Shao
+- **Authors:** Shuai Shao and Qihan Ren and Chen Qian and Boyi Wei and Dadi Guo and Jingyi Yang and Xinhao Song and Linfeng Zhang and Weinan Zhang and Dongrui Liu and Jing Shao
 - **Year:** 2026
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://openreview.net/forum?id=Fd1jgQQW28](https://openreview.net/forum?id=Fd1jgQQW28)
@@ -1745,26 +2384,6 @@ of Multi-Agent Scaffolds via Self-Improvement
 - **DOI:** 10.52202/085713-5003
 - **Source:** [https://proceedings.nips.cc/paper_files/paper/2025/hash/dc2ccde7ee43e5719e08c68e848bd65a-Abstract-Conference.html](https://proceedings.nips.cc/paper_files/paper/2025/hash/dc2ccde7ee43e5719e08c68e848bd65a-Abstract-Conference.html)
 - **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
-
-<a id="zhang2025ace"></a>
-### Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models
-
-- **Citation key:** `zhang2025ace`
-- **Authors:** Qizheng Zhang and Changran Hu and Shubhangi Upasani and Boyuan Ma and Fenglu Hong and Vamsidhar Kamanuru and Jay Rainton and Chen Wu and Mengmeng Ji and Hanchen Li and Urmish Thakker and James Zou and Kunle Olukotun
-- **Year:** 2025
-- **arXiv:** 2510.04618
-- **Source:** [https://arxiv.org/abs/2510.04618](https://arxiv.org/abs/2510.04618)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
-
-<a id="wang2025agenticeval"></a>
-### AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models
-
-- **Citation key:** `wang2025agenticeval`
-- **Authors:** Yixu Wang and Xin Wang and Yang Yao and Xinyuan Li and Xibang Yang and Yan Teng and Xingjun Ma and Yingchun Wang
-- **Year:** 2025
-- **arXiv:** 2509.26100
-- **Source:** [https://arxiv.org/abs/2509.26100](https://arxiv.org/abs/2509.26100)
-- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="schmidgall2025agentrxiv"></a>
 ### AgentRxiv: Towards Collaborative Autonomous Research
@@ -1849,6 +2468,16 @@ of Multi-Agent Scaffolds via Self-Improvement
 - **Source:** [https://proceedings.mlr.press/v267/wu25a.html](https://proceedings.mlr.press/v267/wu25a.html)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
+<a id="xie2025bone"></a>
+### Bone soups: A seek-and-soup model merging approach for controllable multi-objective generation
+
+- **Citation key:** `xie2025bone`
+- **Authors:** Xie, Guofu and Zhang, Xiao and Yao, Ting and Shi, Yunsheng
+- **Year:** 2025
+- **Venue:** Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics
+- **Source:** [https://aclanthology.org/2025.acl-long.1322/](https://aclanthology.org/2025.acl-long.1322/)
+- **Taxonomy:** [6.1 Definitions & Claims](../README.md#governance-definitions)
+
 <a id="mireshghallah2025cimemoriescompositionalbenchmarkcontextual"></a>
 ### CIMemories: A Compositional Benchmark for Contextual Integrity of Persistent Memory in LLMs
 
@@ -1902,15 +2531,15 @@ and Wang, Zhaokai and Yue, Yang and Song, Shiji and Huang, Gao
 - **Source:** [https://arxiv.org/abs/2502.17424](https://arxiv.org/abs/2502.17424)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
-<a id="yi2025escapingcollapse"></a>
-### Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence
+<a id="zhang2025control"></a>
+### Generalization analysis for controllable learning
 
-- **Citation key:** `yi2025escapingcollapse`
-- **Authors:** Bingji Yi and Qiyuan Liu and Yuwei Cheng and Haifeng Xu
+- **Citation key:** `zhang2025control`
+- **Authors:** Zhang, Yi-Fan and Zhang, Xiao and Zhang, Min-Ling
 - **Year:** 2025
-- **arXiv:** 2510.16657
-- **Source:** [https://arxiv.org/abs/2510.16657](https://arxiv.org/abs/2510.16657)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+- **Venue:** Proceedings of the 42nd International Conference on Machine Learning
+- **Source:** [https://proceedings.mlr.press/v267/zhang25dh.html](https://proceedings.mlr.press/v267/zhang25dh.html)
+- **Taxonomy:** [6.1 Definitions & Claims](../README.md#governance-definitions)
 
 <a id="goel2025thinkalike"></a>
 ### Great Models Think Alike and this Undermines AI Oversight
@@ -2033,6 +2662,17 @@ Hui Liu and Zhen J. Xiang
 - **Source:** [https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc14bd40e1186727722e23616ee2aeb9-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc14bd40e1186727722e23616ee2aeb9-Abstract-Conference.html)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
+<a id="wu2024reversal"></a>
+### Progress or Regress? Self-Improvement Reversal in Post-training
+
+- **Citation key:** `wu2024reversal`
+- **Authors:** Ting Wu and Xuefeng Li and Pengfei Liu
+- **Year:** 2025
+- **Venue:** International Conference on Learning Representations
+- **arXiv:** 2407.05013
+- **Source:** [https://iclr.cc/virtual/2025/poster/29657](https://iclr.cc/virtual/2025/poster/29657)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+
 <a id="peng2025regenesis"></a>
 ### ReGenesis: LLMs can Grow into Reasoning Generalists via Self-Improvement
 
@@ -2043,16 +2683,6 @@ and Xiong, Caiming and Wu, Chien-Sheng and Xing, Chen
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2025/hash/9c77f2ce42151b2c2e26d2cf47f99564-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2025/hash/9c77f2ce42151b2c2e26d2cf47f99564-Abstract-Conference.html)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
-
-<a id="jin2025reveal"></a>
-### ReVeal: Self-Evolving Code Agents via Reliable Self-Verification
-
-- **Citation key:** `jin2025reveal`
-- **Authors:** Yiyang Jin and Kunzhao Xu and Hang Li and Xueting Han and Yanmin Zhou and Cheng Li and Jing Bai
-- **Year:** 2025
-- **arXiv:** 2506.11442
-- **Source:** [https://arxiv.org/abs/2506.11442](https://arxiv.org/abs/2506.11442)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="guan2025rstarmath"></a>
 ### rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking
@@ -2076,16 +2706,6 @@ Yoon Kim and Pulkit Agrawal
 - **Source:** [https://papers.neurips.cc/paper_files/paper/2025/hash/6b41e04c41726e2a60e456d0a2b961ab-Abstract-Conference.html](https://papers.neurips.cc/paper_files/paper/2025/hash/6b41e04c41726e2a60e456d0a2b961ab-Abstract-Conference.html)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
-<a id="yuan2025selfrewarding"></a>
-### Self-Rewarding Language Models
-
-- **Citation key:** `yuan2025selfrewarding`
-- **Authors:** Weizhe Yuan and Richard Yuanzhe Pang and Kyunghyun Cho and Xian Li and Sainbayar Sukhbaatar and Jing Xu and Jason Weston
-- **Year:** 2025
-- **arXiv:** 2401.10020
-- **Source:** [https://arxiv.org/abs/2401.10020](https://arxiv.org/abs/2401.10020)
-- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
-
 <a id="fu2025selfverification"></a>
 ### Self-Verification Provably Prevents Model Collapse
 in Recursive Synthetic Training
@@ -2098,6 +2718,16 @@ Li Shen and Dacheng Tao
 - **DOI:** 10.52202/085713-1213
 - **Source:** [https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="wu2026sgm"></a>
+### SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification
+
+- **Citation key:** `wu2026sgm`
+- **Authors:** Xuening Wu and Shenqin Yin and Yanlan Kang and Xinhang Zhang and Qianya Xu and Zeping Chen and Wenqiang Zhang
+- **Year:** 2025
+- **arXiv:** 2510.10232v2
+- **Source:** [https://arxiv.org/abs/2510.10232v2](https://arxiv.org/abs/2510.10232v2)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence); [8.2 Applications/Claim Transfer](../README.md#outlook-apps); [8.3 Open Problems](../README.md#outlook-open)
 
 <a id="marks2025circuits"></a>
 ### Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models
@@ -2223,6 +2853,7 @@ Li Shen and Dacheng Tao
 - **Authors:** Silver, David and Sutton, Richard S
 - **Year:** 2025
 - **Publication:** Google AI
+- **Source:** [https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)
 - **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="cemri2025mast"></a>
@@ -2243,8 +2874,9 @@ Li Shen and Dacheng Tao
 - **Citation key:** `debenedetti2024agentdojo`
 - **Authors:** Debenedetti, Edoardo and Zhang, Jie and Balunović, Mislav and Beurer-Kellner, Luca and Fischer, Marc and Tramèr, Florian
 - **Year:** 2024
+- **Venue:** Advances in Neural Information Processing Systems
 - **arXiv:** 2406.13352
-- **Source:** [https://arxiv.org/abs/2406.13352](https://arxiv.org/abs/2406.13352)
+- **Source:** [https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html](https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html)
 - **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
 
 <a id="chen2024agentpoisonredteamingllmagents"></a>
@@ -2304,6 +2936,17 @@ Papernot, Nicolas and Anderson, Ross and Gal, Yarin
 - **Source:** [https://proceedings.neurips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
 
+<a id="gou2023critic"></a>
+### CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing
+
+- **Citation key:** `gou2023critic`
+- **Authors:** Zhibin Gou and Zhihong Shao and Yeyun Gong and Yelong Shen and Yujiu Yang and Nan Duan and Weizhu Chen
+- **Year:** 2024
+- **Venue:** International Conference on Learning Representations
+- **arXiv:** 2305.11738
+- **Source:** [https://iclr.cc/virtual/2024/poster/18586](https://iclr.cc/virtual/2024/poster/18586)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="wyllie2024fairnessloops"></a>
 ### Fairness Feedback Loops: Training on Synthetic Data Amplifies Bias
 
@@ -2315,28 +2958,20 @@ Papernot, Nicolas and Anderson, Ross and Gal, Yarin
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="qi2024finetuning"></a>
-### Fine-Tuning Aligned Language Models Compromises Safety,
-Even When Users Do Not Intend To!
+### Fine-Tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!
 
 - **Citation key:** `qi2024finetuning`
-- **Authors:** Qi, Xiangyu and Zeng, Yi and Xie, Tinghao
-and Chen, Pin-Yu and Jia, Ruoxi and Mittal, Prateek
-and Henderson, Peter
+- **Authors:** Qi, Xiangyu and Zeng, Yi and Xie, Tinghao and Chen, Pin-Yu and Jia, Ruoxi and Mittal, Prateek and Henderson, Peter
 - **Year:** 2024
 - **Venue:** International Conference on Learning Representations
-- **Source:** [https://openreview.net/forum?id=hTEGyKf0dZ](https://openreview.net/forum?id=hTEGyKf0dZ)
+- **Source:** [https://proceedings.iclr.cc/paper_files/paper/2024/hash/83b7da3ed13f06c13ce82235c8eedf35-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/83b7da3ed13f06c13ce82235c8eedf35-Abstract-Conference.html)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation); [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="gerstgrasser2024accumulating"></a>
-### Is Model Collapse Inevitable? Breaking the Curse of Recursion
-by Accumulating Real and Synthetic Data
+### Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data
 
 - **Citation key:** `gerstgrasser2024accumulating`
-- **Authors:** Gerstgrasser, Matthias and Schaeffer, Rylan and Dey, Apratim and
-Rafailov, Rafael and Sleight, Henry and Hughes, John and
-Korbak, Tomasz and Agrawal, Rajashree and Pai, Dhruv and
-Gromov, Andrey and Roberts, Daniel A. and Yang, Diyi and
-Donoho, David L. and Koyejo, Sanmi
+- **Authors:** Gerstgrasser, Matthias and Schaeffer, Rylan and Dey, Apratim and Rafailov, Rafael and Sleight, Henry and Hughes, John and Korbak, Tomasz and Agrawal, Rajashree and Pai, Dhruv and Gromov, Andrey and Roberts, Daniel A. and Yang, Diyi and Donoho, David L. and Koyejo, Sanmi
 - **Year:** 2024
 - **arXiv:** 2404.01413
 - **Source:** [https://arxiv.org/abs/2404.01413](https://arxiv.org/abs/2404.01413)
@@ -2364,6 +2999,17 @@ and Zhou, Denny
 - **arXiv:** 2310.01798
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+
+<a id="lightman2023processsupervision"></a>
+### Let's Verify Step by Step
+
+- **Citation key:** `lightman2023processsupervision`
+- **Authors:** Hunter Lightman and Vineet Kosaraju and Yuri Burda and Harrison Edwards and Bowen Baker and Teddy Lee and Jan Leike and John Schulman and Ilya Sutskever and Karl Cobbe
+- **Year:** 2024
+- **Venue:** International Conference on Learning Representations
+- **arXiv:** 2305.20050
+- **Source:** [https://proceedings.iclr.cc/paper_files/paper/2024/hash/aca97732e30bcf1303bc22ac3924fd16-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/aca97732e30bcf1303bc22ac3924fd16-Abstract-Conference.html)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
 <a id="wu2024metarewarding"></a>
 ### Meta-Rewarding Language Models: Self-Improving Alignment with LLM-as-a-Meta-Judge
@@ -2416,15 +3062,17 @@ Liu, Yan and Ye, Yanfang and Cao, Yinzhi and Chen, Yong and Zhao, Yue
 - **Source:** [https://proceedings.mlr.press/v235/huang24x.html](https://proceedings.mlr.press/v235/huang24x.html)
 - **Taxonomy:** [2.2 Trustworthiness Requirements](../README.md#trustworthiness-concepts); [8.3 Open Problems](../README.md#outlook-open)
 
-<a id="wu2024reversal"></a>
-### Progress or Regress? Self-Improvement Reversal in Post-training
+<a id="fernando2023promptbreeder"></a>
+### Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution
 
-- **Citation key:** `wu2024reversal`
-- **Authors:** Ting Wu and Xuefeng Li and Pengfei Liu
+- **Citation key:** `fernando2023promptbreeder`
+- **Authors:** Chrisantha Fernando and Dylan Banarse and Henryk Michalewski and Simon Osindero and Tim Rocktäschel
 - **Year:** 2024
-- **arXiv:** 2407.05013
-- **Source:** [https://arxiv.org/abs/2407.05013](https://arxiv.org/abs/2407.05013)
-- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+- **Venue:** Proceedings of the 41st International Conference on Machine Learning
+- **Publisher:** PMLR
+- **arXiv:** 2309.16797
+- **Source:** [https://proceedings.mlr.press/v235/fernando24a.html](https://proceedings.mlr.press/v235/fernando24a.html)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="suresh2024collapserate"></a>
 ### Rate of Model Collapse in Recursive Training
@@ -2490,6 +3138,17 @@ and Siahkoohi, Ali and Baraniuk, Richard G.
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2024/hash/ebc042e767de551803ccfcc45e2454f5-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2024/hash/ebc042e767de551803ccfcc45e2454f5-Abstract-Conference.html)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
 
+<a id="yuan2025selfrewarding"></a>
+### Self-Rewarding Language Models
+
+- **Citation key:** `yuan2025selfrewarding`
+- **Authors:** Weizhe Yuan and Richard Yuanzhe Pang and Kyunghyun Cho and Xian Li and Sainbayar Sukhbaatar and Jing Xu and Jason E. Weston
+- **Year:** 2024
+- **Venue:** Proceedings of the 41st International Conference on Machine Learning
+- **arXiv:** 2401.10020
+- **Source:** [https://proceedings.mlr.press/v235/yuan24d.html](https://proceedings.mlr.press/v235/yuan24d.html)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
+
 <a id="zelikman2024stop"></a>
 ### Self-Taught Optimizer (STOP):
 Recursively Self-Improving Code Generation
@@ -2508,8 +3167,9 @@ Kalai, Adam Tauman
 - **Citation key:** `kirk2024prism`
 - **Authors:** Hannah Rose Kirk and Alexander Whitefield and Paul Röttger and Andrew Bean and Katerina Margatina and Juan Ciro and Rafael Mosquera and Max Bartolo and Adina Williams and He He and Bertie Vidgen and Scott A. Hale
 - **Year:** 2024
+- **Venue:** Advances in Neural Information Processing Systems
 - **arXiv:** 2404.16019
-- **Source:** [https://arxiv.org/abs/2404.16019](https://arxiv.org/abs/2404.16019)
+- **Source:** [https://proceedings.neurips.cc/paper_files/paper/2024/hash/be2e1b68b44f2419e19f6c35a1b8cf35-Abstract.html](https://proceedings.neurips.cc/paper_files/paper/2024/hash/be2e1b68b44f2419e19f6c35a1b8cf35-Abstract.html)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="burns2024weaktostrong"></a>
@@ -2524,11 +3184,10 @@ Kalai, Adam Tauman
 - **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks)
 
 <a id="nist2023airmf"></a>
-### Artificial Intelligence Risk Management Framework
-(AI RMF 1.0)
+### Artificial Intelligence Risk Management Framework (AI RMF 1.0)
 
 - **Citation key:** `nist2023airmf`
-- **Authors:** National Institute of Standards and Technology
+- **Authors:** Elham Tabassi
 - **Year:** 2023
 - **DOI:** 10.6028/NIST.AI.100-1
 - **Source:** [https://doi.org/10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1)
@@ -2554,15 +3213,16 @@ Kalai, Adam Tauman
 - **Source:** [https://arxiv.org/abs/2309.11495](https://arxiv.org/abs/2309.11495)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
-<a id="gou2023critic"></a>
-### CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing
+<a id="chen2023controllable"></a>
+### Controllable multi-objective re-ranking with policy hypernetworks
 
-- **Citation key:** `gou2023critic`
-- **Authors:** Zhibin Gou and Zhihong Shao and Yeyun Gong and Yelong Shen and Yujiu Yang and Nan Duan and Weizhu Chen
+- **Citation key:** `chen2023controllable`
+- **Authors:** Chen, Sirui and Wang, Yuan and Wen, Zijing and Li, Zhiyu and Zhang, Changshuo and Zhang, Xiao and Lin, Quan and Zhu, Cheng and Xu, Jun
 - **Year:** 2023
-- **arXiv:** 2305.11738
-- **Source:** [https://arxiv.org/abs/2305.11738](https://arxiv.org/abs/2305.11738)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+- **Venue:** Proceedings of the 29th ACM SIGKDD conference on knowledge discovery and data mining
+- **DOI:** 10.1145/3580305.3599796
+- **Source:** [https://doi.org/10.1145/3580305.3599796](https://doi.org/10.1145/3580305.3599796)
+- **Taxonomy:** [6.1 Definitions & Claims](../README.md#governance-definitions)
 
 <a id="yin2023selfknowledge"></a>
 ### Do Large Language Models Know What They Don't Know?
@@ -2574,15 +3234,16 @@ Kalai, Adam Tauman
 - **Source:** [https://arxiv.org/abs/2305.18153](https://arxiv.org/abs/2305.18153)
 - **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks)
 
-<a id="lightman2023processsupervision"></a>
-### Let's Verify Step by Step
+<a id="liang2022holistic"></a>
+### Holistic Evaluation of Language Models
 
-- **Citation key:** `lightman2023processsupervision`
-- **Authors:** Hunter Lightman and Vineet Kosaraju and Yura Burda and Harri Edwards and Bowen Baker and Teddy Lee and Jan Leike and John Schulman and Ilya Sutskever and Karl Cobbe
+- **Citation key:** `liang2022holistic`
+- **Authors:** Percy Liang and Rishi Bommasani and Tony Lee and Dimitris Tsipras and Dilara Soylu and Michihiro Yasunaga and Yian Zhang and Deepak Narayanan and Yuhuai Wu and Ananya Kumar and Benjamin Newman and Binhang Yuan and Bobby Yan and Ce Zhang and Christian Alexander Cosgrove and Christopher D. Manning and Christopher Ré and Diana Acosta-Navas and Drew Arad Hudson and Eric Zelikman and Esin Durmus and Faisal Ladhak and Frieda Rong and Hongyu Ren and Huaxiu Yao and Jue Wang and Keshav Santhanam and Laurel Orr and Lucia Zheng and Mert Yuksekgonul and Mirac Suzgun and Nathan Kim and Neel Guha and Niladri S. Chatterji and Omar Khattab and Peter Henderson and Qian Huang and Ryan Andrew Chi and Sang Michael Xie and Shibani Santurkar and Surya Ganguli and Tatsunori Hashimoto and Thomas Icard and Tianyi Zhang and Vishrav Chaudhary and William Wang and Xuechen Li and Yifan Mai and Yuhui Zhang and Yuta Koreeda
 - **Year:** 2023
-- **arXiv:** 2305.20050
-- **Source:** [https://arxiv.org/abs/2305.20050](https://arxiv.org/abs/2305.20050)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+- **Publication:** Transactions on Machine Learning Research
+- **arXiv:** 2211.09110
+- **Source:** [https://openreview.net/forum?id=iO4LZibEqW](https://openreview.net/forum?id=iO4LZibEqW)
+- **Taxonomy:** [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
 
 <a id="li2023trustworthy"></a>
 ### Trustworthy AI: From Principles to Practices
@@ -2597,13 +3258,10 @@ Jingen Liu and Jiquan Pei and Jinfeng Yi and Bowen Zhou
 - **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [2.2 Trustworthiness Requirements](../README.md#trustworthiness-concepts); [3.1 Definitions & Claims](../README.md#validity-definitions); [6.1 Definitions & Claims](../README.md#governance-definitions)
 
 <a id="liu2023trustworthyllms"></a>
-### Trustworthy LLMs: A Survey and Guideline for Evaluating
-Large Language Models' Alignment
+### Trustworthy LLMs: A Survey and Guideline for Evaluating Large Language Models' Alignment
 
 - **Citation key:** `liu2023trustworthyllms`
-- **Authors:** Yang Liu and Yuanshun Yao and Jean-Francois Ton and
-Xiaoying Zhang and Ruocheng Guo and Hao Cheng and
-Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li
+- **Authors:** Yang Liu and Yuanshun Yao and Jean-Francois Ton and Xiaoying Zhang and Ruocheng Guo and Hao Cheng and Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li
 - **Year:** 2023
 - **arXiv:** 2308.05374
 - **Source:** [https://arxiv.org/abs/2308.05374](https://arxiv.org/abs/2308.05374)
@@ -2640,16 +3298,6 @@ Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li
 - **Source:** [https://proceedings.mlr.press/v162/langosco22a.html](https://proceedings.mlr.press/v162/langosco22a.html)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures)
 
-<a id="liang2022holistic"></a>
-### Holistic Evaluation of Language Models
-
-- **Citation key:** `liang2022holistic`
-- **Authors:** Liang, Percy and Bommasani, Rishi and Lee, Tony and Tsipras, Dimitris and Soylu, Dilara and Yasunaga, Michihiro and Zhang, Yian and Narayanan, Deepak and Wu, Yuhuai and Kumar, Ananya and Newman, Benjamin and Yuan, Binhang and Yan, Bobby and Zhang, Ce and Cosgrove, Christian and Manning, Christopher D. and Ré, Christopher and Acosta-Navas, Diana and Hudson, Drew A. and Zelikman, Eric and Durmus, Esin and Ladhak, Faisal and Rong, Frieda and Ren, Hongyu and Yao, Huaxiu and Wang, Jue and Santhanam, Keshav and Orr, Laurel and Zheng, Lucia and Yuksekgonul, Mert and Suzgun, Mirac and Kim, Nathan and Guha, Neel and Chatterji, Niladri and Khattab, Omar and Henderson, Peter and Huang, Qian and Chi, Ryan and Xie, Sang Michael and Santurkar, Shibani and Ganguli, Surya and Hashimoto, Tatsunori and Icard, Thomas and Zhang, Tianyi and Chaudhary, Vishrav and Wang, William and Li, Xuechen and Mai, Yifan and Zhang, Yuhui and Koreeda, Yuta
-- **Year:** 2022
-- **arXiv:** 2211.09110
-- **Source:** [https://arxiv.org/abs/2211.09110](https://arxiv.org/abs/2211.09110)
-- **Taxonomy:** [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
-
 <a id="kadavath2022know"></a>
 ### Language Models (Mostly) Know What They Know
 
@@ -2666,8 +3314,10 @@ Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li
 - **Citation key:** `everitt2021rewardtamperingproblemssolutions`
 - **Authors:** Tom Everitt and Marcus Hutter and Ramana Kumar and Victoria Krakovna
 - **Year:** 2021
+- **Publication:** Synthese
+- **DOI:** 10.1007/s11229-021-03141-4
 - **arXiv:** 1908.04734
-- **Source:** [https://arxiv.org/abs/1908.04734](https://arxiv.org/abs/1908.04734)
+- **Source:** [https://doi.org/10.1007/s11229-021-03141-4](https://doi.org/10.1007/s11229-021-03141-4)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
 <a id="raji2020accountability"></a>
@@ -2676,8 +3326,11 @@ Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li
 - **Citation key:** `raji2020accountability`
 - **Authors:** Raji, Inioluwa Deborah and Smart, Andrew and White, Rebecca N. and Mitchell, Margaret and Gebru, Timnit and Hutchinson, Ben and Smith-Loud, Jamila and Theron, Daniel and Barnes, Parker
 - **Year:** 2020
+- **Venue:** Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency
+- **Publisher:** Association for Computing Machinery
+- **DOI:** 10.1145/3351095.3372873
 - **arXiv:** 2001.00973
-- **Source:** [https://arxiv.org/abs/2001.00973](https://arxiv.org/abs/2001.00973)
+- **Source:** [https://doi.org/10.1145/3351095.3372873](https://doi.org/10.1145/3351095.3372873)
 - **Taxonomy:** [6.1 Definitions & Claims](../README.md#governance-definitions)
 
 <a id="tetek2020boundedrational"></a>
@@ -2721,16 +3374,49 @@ Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li
 - **Source:** [https://proceedings.mlr.press/v80/hashimoto18a.html](https://proceedings.mlr.press/v80/hashimoto18a.html)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
+<a id="sutton2018reinforcement"></a>
+### Reinforcement Learning: An Introduction
+
+- **Citation key:** `sutton2018reinforcement`
+- **Authors:** Sutton, Richard S. and Barto, Andrew G.
+- **Year:** 2018
+- **Publisher:** The MIT Press
+- **Source:** [https://mitpress.mit.edu/9780262039246/reinforcement-learning/](https://mitpress.mit.edu/9780262039246/reinforcement-learning/)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
+
+<a id="finn2017maml"></a>
+### Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks
+
+- **Citation key:** `finn2017maml`
+- **Authors:** Finn, Chelsea and Abbeel, Pieter and Levine, Sergey
+- **Year:** 2017
+- **Venue:** Proceedings of the 34th International Conference on Machine Learning
+- **Publisher:** PMLR
+- **Source:** [https://proceedings.mlr.press/v70/finn17a.html](https://proceedings.mlr.press/v70/finn17a.html)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
+
 <a id="abadi2016deeplearningdifferentialprivacy"></a>
 ### Deep Learning with Differential Privacy
 
 - **Citation key:** `abadi2016deeplearningdifferentialprivacy`
 - **Authors:** Martín Abadi and Andy Chu and Ian Goodfellow and H. Brendan McMahan and Ilya Mironov and Kunal Talwar and Li Zhang
 - **Year:** 2016
+- **Venue:** Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications Security
 - **DOI:** 10.1145/2976749.2978318
 - **arXiv:** 1607.00133
-- **Source:** [https://arxiv.org/abs/1607.00133](https://arxiv.org/abs/1607.00133)
+- **Source:** [https://doi.org/10.1145/2976749.2978318](https://doi.org/10.1145/2976749.2978318)
 - **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
+
+<a id="andrychowicz2016learning"></a>
+### Learning to learn by gradient descent by gradient descent
+
+- **Citation key:** `andrychowicz2016learning`
+- **Authors:** Marcin Andrychowicz and Misha Denil and Sergio Gómez Colmenarejo and Matthew W. Hoffman and David Pfau and Tom Schaul and Brendan Shillingford and Nando de Freitas
+- **Year:** 2016
+- **Venue:** Advances in Neural Information Processing Systems
+- **arXiv:** 1606.04474
+- **Source:** [https://proceedings.neurips.cc/paper_files/paper/2016/file/fb87582825f9d28a8d42c5e5e5e8b23d-Paper.pdf](https://proceedings.neurips.cc/paper_files/paper/2016/file/fb87582825f9d28a8d42c5e5e5e8b23d-Paper.pdf)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="pugh2016qualitydiversity"></a>
 ### Quality Diversity: A New Frontier for Evolutionary Computation
@@ -2775,6 +3461,16 @@ Armstrong, Stuart
 - **Source:** [https://intelligence.org/files/Corrigibility.pdf](https://intelligence.org/files/Corrigibility.pdf)
 - **Taxonomy:** [2.2 Trustworthiness Requirements](../README.md#trustworthiness-concepts); [6.1 Definitions & Claims](../README.md#governance-definitions); [8.3 Open Problems](../README.md#outlook-open)
 
+<a id="feurer2015autosklearn"></a>
+### Efficient and Robust Automated Machine Learning
+
+- **Citation key:** `feurer2015autosklearn`
+- **Authors:** Feurer, Matthias and Klein, Aaron and Eggensperger, Katharina and Springenberg, Jost and Blum, Manuel and Hutter, Frank
+- **Year:** 2015
+- **Venue:** Advances in Neural Information Processing Systems
+- **Source:** [https://papers.nips.cc/paper_files/paper/2015/hash/11d0e6287202fced83f79975ec59a3a6-Abstract.html](https://papers.nips.cc/paper_files/paper/2015/hash/11d0e6287202fced83f79975ec59a3a6-Abstract.html)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
+
 <a id="mouret2015mapelites"></a>
 ### Illuminating search spaces by mapping elites
 
@@ -2818,6 +3514,18 @@ Reliable Reasoning for Self-Improving Agents
 - **Source:** [https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf](https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf)
 - **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
+<a id="schmidhuber2011powerplay"></a>
+### POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem
+
+- **Citation key:** `schmidhuber2011powerplay`
+- **Authors:** Jürgen Schmidhuber
+- **Year:** 2013
+- **Publication:** Frontiers in Psychology
+- **DOI:** 10.3389/fpsyg.2013.00313
+- **arXiv:** 1112.5309
+- **Source:** [https://doi.org/10.3389/fpsyg.2013.00313](https://doi.org/10.3389/fpsyg.2013.00313)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
 <a id="yudkowsky2013tiling"></a>
 ### Tiling Agents for Self-Modifying AI, and the Löbian Obstacle
 
@@ -2827,15 +3535,15 @@ Reliable Reasoning for Self-Improving Agents
 - **Source:** [https://intelligence.org/files/TilingAgents.pdf](https://intelligence.org/files/TilingAgents.pdf)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
 
-<a id="schmidhuber2011powerplay"></a>
-### POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem
+<a id="schmidhuber2006godel"></a>
+### Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements
 
-- **Citation key:** `schmidhuber2011powerplay`
-- **Authors:** Jürgen Schmidhuber
-- **Year:** 2011
-- **arXiv:** 1112.5309
-- **Source:** [https://arxiv.org/abs/1112.5309](https://arxiv.org/abs/1112.5309)
-- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+- **Citation key:** `schmidhuber2006godel`
+- **Authors:** Juergen Schmidhuber
+- **Year:** 2003
+- **arXiv:** cs/0309048
+- **Source:** [https://arxiv.org/abs/cs/0309048](https://arxiv.org/abs/cs/0309048)
+- **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="mitchell1997ml"></a>
 ### Machine Learning
@@ -2844,6 +3552,7 @@ Reliable Reasoning for Self-Improving Agents
 - **Authors:** Tom M. Mitchell
 - **Year:** 1997
 - **Publisher:** McGraw-Hill
+- **Source:** [https://www.cs.cmu.edu/~tom/book.html](https://www.cs.cmu.edu/~tom/book.html)
 - **Taxonomy:** [1.4 Contributions](../README.md#contributions); [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="mitchell1980bias"></a>
@@ -2852,6 +3561,7 @@ Reliable Reasoning for Self-Improving Agents
 - **Citation key:** `mitchell1980bias`
 - **Authors:** Tom M. Mitchell
 - **Year:** 1980
+- **Source:** [https://www.cs.cmu.edu/~tom/pubs/NeedForBias_1980.pdf](https://www.cs.cmu.edu/~tom/pubs/NeedForBias_1980.pdf)
 - **Taxonomy:** [2.1 RSI in Large Models](../README.md#rsi-foundations)
 
 <a id="schumacher1973small"></a>
@@ -2877,16 +3587,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2026/hash/fa5617c176e76fee83f3f9947fdf9f3f-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fa5617c176e76fee83f3f9947fdf9f3f-Abstract-Conference.html)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="singh2026agentplasticity"></a>
-### Agent Plasticity: Measuring Self-Improvement Through Experience
-
-- **Citation key:** `singh2026agentplasticity`
-- **Authors:** Harman Singh and Anton Bakhtin and Rulin Shao and Gabriel Synnaeve and Ilia Kulikov and Rob Fergus and Sanjeev Arora and Kurt Keutzer and Jason Weston and Anuj Mahajan and Anirudh Goyal
-- **Year:** 2026
-- **arXiv:** 2610.08902
-- **Source:** [https://arxiv.org/abs/2610.08902](https://arxiv.org/abs/2610.08902)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="jiang2026agentlabbenchmarkingllmagents"></a>
 ### AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks
 
@@ -2905,16 +3605,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Year:** 2026
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2026/hash/134ed7a477770f227f12450ef0cbb8f4-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2026/hash/134ed7a477770f227f12450ef0cbb8f4-Abstract-Conference.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="mao2026agentsremember"></a>
-### Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents
-
-- **Citation key:** `mao2026agentsremember`
-- **Authors:** Xutao Mao and Liangjie Zhao and Leyao Wang and Rui Qian and Qiang Huang and Wentao Wang and Bo Han and Xiang Zheng and Cong Wang
-- **Year:** 2026
-- **arXiv:** 2607.10526
-- **Source:** [https://arxiv.org/abs/2607.10526](https://arxiv.org/abs/2607.10526)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="xiao2026air"></a>
@@ -2949,16 +3639,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Source:** [https://arxiv.org/abs/2606.06114](https://arxiv.org/abs/2606.06114)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="zhou2026athanor"></a>
-### Athanor: An Agent-Native System for Autonomous Post-Training Research
-
-- **Citation key:** `zhou2026athanor`
-- **Authors:** Yufa Zhou and Yichen Wang and Jiakun Fan and Ziqi Shu and Zhichao Liu and Anru R. Zhang and Neiwen Ling and Zijun Wei
-- **Year:** 2026
-- **arXiv:** 2610.21055
-- **Source:** [https://arxiv.org/abs/2610.21055](https://arxiv.org/abs/2610.21055)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="browncohen2026proverestimator"></a>
 ### Avoiding Obfuscation with Prover-Estimator Debate
 
@@ -2970,16 +3650,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Source:** [https://neurips.cc/virtual/2026/poster/148404](https://neurips.cc/virtual/2026/poster/148404)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="yan2026benignaloneharmfultogeth"></a>
-### Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents
-
-- **Citation key:** `yan2026benignaloneharmfultogeth`
-- **Authors:** Bingyu Yan and Xiaoming Zhang and Chaozhuo Li and Ziyi Zhou and Yirui Qi and Litian Zhang
-- **Year:** 2026
-- **arXiv:** 2608.01759
-- **Source:** [https://arxiv.org/abs/2608.01759](https://arxiv.org/abs/2608.01759)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="overman2026conservatism"></a>
 ### Calibrating Conservatism for Scalable Oversight
 
@@ -2989,26 +3659,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Venue:** Proceedings of the 43rd International Conference on Machine Learning
 - **Publisher:** PMLR
 - **Source:** [https://proceedings.mlr.press/v306/overman26a.html](https://proceedings.mlr.press/v306/overman26a.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="xie2026canagentsforgetwhenasked"></a>
-### Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents
-
-- **Citation key:** `xie2026canagentsforgetwhenasked`
-- **Authors:** Bofan Xie and Chaokun Wang and Guanchen Ge and Songyao Wang and Fang Niu and Hang Zhang and Wei Wang
-- **Year:** 2026
-- **arXiv:** 2610.18052
-- **Source:** [https://arxiv.org/abs/2610.18052](https://arxiv.org/abs/2610.18052)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="lin2026canagentstrulyforgetexpl"></a>
-### Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents
-
-- **Citation key:** `lin2026canagentstrulyforgetexpl`
-- **Authors:** Junkai Lin and Ge Xu and Zheng Xu and Junkai Chen and Xiangyuan Lan
-- **Year:** 2026
-- **arXiv:** 2610.17659
-- **Source:** [https://arxiv.org/abs/2610.17659](https://arxiv.org/abs/2610.17659)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="gu2026copd"></a>
@@ -3167,16 +3817,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Source:** [https://arxiv.org/abs/2510.16079](https://arxiv.org/abs/2510.16079)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="ying2026evolvingdeception"></a>
-### Evolving Deception: When Agents Evolve, Deception Wins
-
-- **Citation key:** `ying2026evolvingdeception`
-- **Authors:** Zonghao Ying and Haowen Dai and Tianyuan Zhang and Yisong Xiao and Quanchen Zou and Aishan Liu and Jian Yang and Yaodong Yang and Xianglong Liu
-- **Year:** 2026
-- **arXiv:** 2603.05872
-- **Source:** [https://arxiv.org/abs/2603.05872](https://arxiv.org/abs/2603.05872)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="feng2026evolvingtogetherfailinga"></a>
 ### Evolving Together, Failing Apart: The Skill-Policy Co-evolution Trap in Self-Improving Agents
 
@@ -3185,16 +3825,6 @@ These references are retained from the supplied bibliography without inventing a
 - **Year:** 2026
 - **arXiv:** 2610.20845
 - **Source:** [https://arxiv.org/abs/2610.20845](https://arxiv.org/abs/2610.20845)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="sah2026evoundo"></a>
-### EvoUndo: Recoverability-Constrained Self-Evolution for LLM Agent Harnesses
-
-- **Citation key:** `sah2026evoundo`
-- **Authors:** Tanmay Sah and Dolly Sah and Harshul Jain and Tanya Sah
-- **Year:** 2026
-- **arXiv:** 2608.28363
-- **Source:** [https://arxiv.org/abs/2608.28363](https://arxiv.org/abs/2608.28363)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="chiodo2025humanloop"></a>
@@ -3230,16 +3860,6 @@ and Shah, Tanmay and Shang, Zhiwei
 - **Source:** [https://arxiv.org/abs/2606.04329](https://arxiv.org/abs/2606.04329)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="tang2026generalizedagentiteratio"></a>
-### Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement
-
-- **Citation key:** `tang2026generalizedagentiteratio`
-- **Authors:** Hongyao Tang and Yi Ma and Pengyi Li and Yifu Yuan
-- **Year:** 2026
-- **arXiv:** 2609.13406
-- **Source:** [https://arxiv.org/abs/2609.13406](https://arxiv.org/abs/2609.13406)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="dong2026gagar"></a>
 ### Groupwise Agentic Grading and Advantage Redistribution for Code Agent RL
 
@@ -3248,16 +3868,6 @@ and Shah, Tanmay and Shang, Zhiwei
 - **Year:** 2026
 - **arXiv:** 2609.32577
 - **Source:** [https://arxiv.org/abs/2609.32577](https://arxiv.org/abs/2609.32577)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="yu2026harmonyharness"></a>
-### Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses
-
-- **Citation key:** `yu2026harmonyharness`
-- **Authors:** Weichen Yu and Lesly Miculicich and Bhavana Dalvi Mishra and Jiefeng Chen and Shuo Li and Matt Fredrikson and Tomas Pfister and Long T. Le
-- **Year:** 2026
-- **arXiv:** 2610.15150
-- **Source:** [https://arxiv.org/abs/2610.15150](https://arxiv.org/abs/2610.15150)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="fan2026helix"></a>
@@ -3342,16 +3952,6 @@ and Shah, Tanmay and Shang, Zhiwei
 - **Year:** 2026
 - **arXiv:** 2603.28052
 - **Source:** [https://arxiv.org/abs/2603.28052](https://arxiv.org/abs/2603.28052)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="tan2026metarsirsi2"></a>
-### MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves
-
-- **Citation key:** `tan2026metarsirsi2`
-- **Authors:** Zihan Tan and Leixin Sun and Zitong Shi and Yitao Liu and Jiajun Wu and Nathaniel Brooks and Jiaru Qian and Xiaoran Shang and Suyuan Huang and Yi Ding and Yangxu Liao and Mukai Li and Qiushi Sun and Shudong Liu and Xuankun Rong and Xiaohang Yu and Zhuo Chen and Hejia Geng and Chenxin Li and Aozhou Wang and Zengji Tu and Robert Tang and Yuxin Zhan and Eric Jiang and Yuxin Wu and Jianqing Zhang and Xiao Liang and Fang Wu and Haochi Zhang and Alexander Marlow and Guancheng Wan
-- **Year:** 2026
-- **arXiv:** 2609.06396
-- **Source:** [https://arxiv.org/abs/2609.06396](https://arxiv.org/abs/2609.06396)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="xiong2026freegift"></a>
@@ -3513,16 +4113,6 @@ and Wu, Yuxiang and Jiang, Zhengyao
 - **Year:** 2026
 - **arXiv:** 2609.26457
 - **Source:** [https://arxiv.org/abs/2609.26457](https://arxiv.org/abs/2609.26457)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="lee2026recursiveselfimprovement"></a>
-### Recursive Self-Improvement through Multi-Agent Self-Supervision
-
-- **Citation key:** `lee2026recursiveselfimprovement`
-- **Authors:** Hyunin Lee and Jinglue Xu and Jeffrey Seely and Donghyun Lee and Somayeh Sojoudi and Matei Zaharia and Yujin Tang
-- **Year:** 2026
-- **arXiv:** 2610.12176
-- **Source:** [https://arxiv.org/abs/2610.12176](https://arxiv.org/abs/2610.12176)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="roesner2026reflectionstrustingtrustrevisited"></a>
@@ -3696,16 +4286,6 @@ Ding, Ning and Zhang, Kaiyan and Zhou, Bowen
 - **Source:** [https://arxiv.org/abs/2603.02218](https://arxiv.org/abs/2603.02218)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="zhang2026sigma"></a>
-### SIGMA: Self-Improving Alignment Generalization from a Model Spec
-
-- **Citation key:** `zhang2026sigma`
-- **Authors:** Jingyu Zhang and Shruti Palaskar and Daniel Khashabi and Benjamin Van Durme and Leon A. Gatys and Joseph Yitan Cheng
-- **Year:** 2026
-- **arXiv:** 2610.07935
-- **Source:** [https://arxiv.org/abs/2610.07935](https://arxiv.org/abs/2610.07935)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="hua2026evaluationaware"></a>
 ### Steering Evaluation-Aware Language Models To Act Like They Are Deployed
 
@@ -3725,15 +4305,6 @@ Ding, Ning and Zhang, Kaiyan and Zhou, Bowen
 - **Venue:** Proceedings of the 43rd International Conference on Machine Learning
 - **Publisher:** PMLR
 - **Source:** [https://proceedings.mlr.press/v306/samanta26a.html](https://proceedings.mlr.press/v306/samanta26a.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="shen2026stylitruth"></a>
-### StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering
-
-- **Citation key:** `shen2026stylitruth`
-- **Authors:** Shen, Chenglei and Sun, Zhongxiang and Shi, Teng and Zhang, Xiao and Xu, Jun
-- **Year:** 2026
-- **Venue:** International Conference on Learning Representations
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="cheng2026override"></a>
@@ -3756,16 +4327,6 @@ Ding, Ning and Zhang, Kaiyan and Zhou, Bowen
 - **Venue:** Proceedings of the 43rd International Conference on Machine Learning
 - **Publisher:** PMLR
 - **Source:** [https://proceedings.mlr.press/v306/overman26b.html](https://proceedings.mlr.press/v306/overman26b.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="pan2026theworldwontwait"></a>
-### The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock
-
-- **Citation key:** `pan2026theworldwontwait`
-- **Authors:** Ningxin Pan and Hanyu Li and Yeqing Shen and Ning Ding and Yehui Tang and Wentao Zhang
-- **Year:** 2026
-- **arXiv:** 2610.20665
-- **Source:** [https://arxiv.org/abs/2610.20665](https://arxiv.org/abs/2610.20665)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="shi2026thinktwiceactprotecting"></a>
@@ -3808,26 +4369,6 @@ Ding, Ning and Zhang, Kaiyan and Zhou, Bowen
 - **Source:** [https://arxiv.org/abs/2606.05395](https://arxiv.org/abs/2606.05395)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="lu2026verificationandselfimpro"></a>
-### Verification and Self-Improvement in Agentic AI: Foundations and Limits
-
-- **Citation key:** `lu2026verificationandselfimpro`
-- **Authors:** Chien-Ping Lu
-- **Year:** 2026
-- **arXiv:** 2610.10611
-- **Source:** [https://arxiv.org/abs/2610.10611](https://arxiv.org/abs/2610.10611)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="zhou2026verifine"></a>
-### VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning
-
-- **Citation key:** `zhou2026verifine`
-- **Authors:** Zewei Zhou and Rachel Luo and Yulong Cao and Chaowei Xiao and Chensheng Peng and Boyi Li and Thomas Tian and Zheng Lian and Yan Wang and Jiaqi Ma and Boris Ivanovic and Marco Pavone and Wenhao Ding
-- **Year:** 2026
-- **arXiv:** 2610.08761
-- **Source:** [https://arxiv.org/abs/2610.08761](https://arxiv.org/abs/2610.08761)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="zhong2026weightwatch"></a>
 ### Watch the Weights: Unsupervised monitoring and control of fine-tuned LLMs
 
@@ -3836,26 +4377,6 @@ Ding, Ning and Zhang, Kaiyan and Zhou, Bowen
 - **Year:** 2026
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2026/hash/79ee64e62fd3ee763961ce3d6aed4971-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2026/hash/79ee64e62fd3ee763961ce3d6aed4971-Abstract-Conference.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="chen2026whenexperiencebecomesins"></a>
-### When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems
-
-- **Citation key:** `chen2026whenexperiencebecomesins`
-- **Authors:** Jialuo Chen and Lingqi Jiang and Xinhao Deng and Xiaohu Du and Jianan Ma and Yunhao Feng and Yuqi Qing and Zhihao Yuan and Linkang Du and Jingyi Wang
-- **Year:** 2026
-- **arXiv:** 2608.05563
-- **Source:** [https://arxiv.org/abs/2608.05563](https://arxiv.org/abs/2608.05563)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="ding2026whenunlearningfails"></a>
-### When Unlearning Fails: Reliable Data Deletion under Post-Training in Agent Networks
-
-- **Citation key:** `ding2026whenunlearningfails`
-- **Authors:** Zihao Ding and Jun Huang and Liang Dong
-- **Year:** 2026
-- **arXiv:** 2607.28829
-- **Source:** [https://arxiv.org/abs/2607.28829](https://arxiv.org/abs/2607.28829)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="fang2025comprehensive"></a>
@@ -3881,15 +4402,6 @@ Wang, Xi and Zhou, Han and Meng, Zaiqiao
 - **Year:** 2025
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2025/hash/699c5a2bb87a8aa32c4ad541d9997361-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2025/hash/699c5a2bb87a8aa32c4ad541d9997361-Abstract-Conference.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="xie2025bone"></a>
-### Bone soups: A seek-and-soup model merging approach for controllable multi-objective generation
-
-- **Citation key:** `xie2025bone`
-- **Authors:** Xie, Guofu and Zhang, Xiao and Yao, Ting and Shi, Yunsheng
-- **Year:** 2025
-- **Venue:** Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="hua2025costmonitors"></a>
@@ -3953,15 +4465,6 @@ Wang, Xi and Zhou, Han and Meng, Zaiqiao
 - **Year:** 2025
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2025/hash/51157713f1f1f572a05647e1aef1b1ed-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2025/hash/51157713f1f1f572a05647e1aef1b1ed-Abstract-Conference.html)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="zhang2025control"></a>
-### Generalization analysis for controllable learning
-
-- **Citation key:** `zhang2025control`
-- **Authors:** Zhang, Yi-Fan and Zhang, Xiao and Zhang, Min-Ling
-- **Year:** 2025
-- **Venue:** Proceedings of the 42nd International Conference on Machine Learning
 - **Taxonomy:** Not placed in the supplied classification tree.
 
 <a id="xiang2025guardagent"></a>
@@ -4323,25 +4826,6 @@ Huang, Fei and Tao, Dacheng and Zhou, Jingren
 - **Source:** [https://arxiv.org/abs/2308.15605](https://arxiv.org/abs/2308.15605)
 - **Taxonomy:** Not placed in the supplied classification tree.
 
-<a id="chen2023controllable"></a>
-### Controllable multi-objective re-ranking with policy hypernetworks
-
-- **Citation key:** `chen2023controllable`
-- **Authors:** Chen, Sirui and Wang, Yuan and Wen, Zijing and Li, Zhiyu and Zhang, Changshuo and Zhang, Xiao and Lin, Quan and Zhu, Cheng and Xu, Jun
-- **Year:** 2023
-- **Venue:** Proceedings of the 29th ACM SIGKDD conference on knowledge discovery and data mining
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="fernando2023promptbreeder"></a>
-### Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution
-
-- **Citation key:** `fernando2023promptbreeder`
-- **Authors:** Chrisantha Fernando and Dylan Banarse and Henryk Michalewski and Simon Osindero and Tim Rocktäschel
-- **Year:** 2023
-- **arXiv:** 2309.16797
-- **Source:** [https://arxiv.org/abs/2309.16797](https://arxiv.org/abs/2309.16797)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
 <a id="shinn2023reflexion"></a>
 ### Reflexion: Language Agents with Verbal Reinforcement Learning
 
@@ -4431,24 +4915,4 @@ Huang, Fei and Tao, Dacheng and Zhou, Jingren
 - **Venue:** Proceedings of the Conference on Fairness, Accountability, and Transparency
 - **DOI:** 10.1145/3287560.3287596
 - **Source:** [https://arxiv.org/abs/1810.03993](https://arxiv.org/abs/1810.03993)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="andrychowicz2016learning"></a>
-### Learning to learn by gradient descent by gradient descent
-
-- **Citation key:** `andrychowicz2016learning`
-- **Authors:** Marcin Andrychowicz and Misha Denil and Sergio Gomez and Matthew W. Hoffman and David Pfau and Tom Schaul and Brendan Shillingford and Nando de Freitas
-- **Year:** 2016
-- **arXiv:** 1606.04474
-- **Source:** [https://arxiv.org/abs/1606.04474](https://arxiv.org/abs/1606.04474)
-- **Taxonomy:** Not placed in the supplied classification tree.
-
-<a id="schmidhuber2006godel"></a>
-### Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements
-
-- **Citation key:** `schmidhuber2006godel`
-- **Authors:** Juergen Schmidhuber
-- **Year:** 2006
-- **arXiv:** cs/0309048
-- **Source:** [https://arxiv.org/abs/cs/0309048](https://arxiv.org/abs/cs/0309048)
 - **Taxonomy:** Not placed in the supplied classification tree.

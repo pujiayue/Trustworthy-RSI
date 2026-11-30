@@ -12,6 +12,12 @@ The initial catalog was prepared from the survey's author-supplied BibTeX biblio
 
 The catalog does not add paper-specific experimental results, abstracts, or evidence ratings. Source metadata remains in `data/papers.json`; `data/taxonomy.json` preserves the supplied hierarchy. Both the reading list and complete index can be regenerated with the standard-library-only script.
 
+## Manuscript citation sync and weekly updates
+
+The November 30, 2026 refresh reconciled the existing reading list with the 334 citation keys emitted by the manuscript build. The catalog keeps older records not cited in that version. [The citation map](../data/survey_citations.json) records all 334 mappings; [Literature Updates](LITERATURE_UPDATES.md) distinguishes subsequent catalog additions from the manuscript bibliography.
+
+The canonical catalog lives on `main`. After editing its JSON metadata, taxonomy and matching BibTeX, run `python3 scripts/build_readme.py` and `python3 scripts/validate.py`. Then run `python3 scripts/sync_pages.py PATH_TO_GH_PAGES_CHECKOUT` and repeat with `--check`. Publish the generated `data.js`, `index.html` and `assets/references.bib` on `gh-pages`; the site and its BibTeX download share the repository inventory.
+
 ## Figure selection
 
 The survey project source archive was downloaded from the author's open Overleaf project on 22 October 2026. The archive contains `assets/main_figure.pdf` and `assets/abstract_figure.png`.

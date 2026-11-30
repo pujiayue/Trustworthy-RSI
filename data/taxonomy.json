@@ -131,6 +131,30 @@
           {
             "id": "duan2026last",
             "label": "The Last AI Built by Humans"
+          },
+          {
+            "id": "chen2026safetyselfevolvingagentssurvey",
+            "label": "Safety in Self-Evolving Agents: A Survey"
+          },
+          {
+            "id": "chen2026auditproduct",
+            "label": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims"
+          },
+          {
+            "id": "gohil2026safeagentic",
+            "label": "Towards safe and trustworthy agentic {AI}: foundations, taxonomy, technologies, applications, and future directions"
+          },
+          {
+            "id": "gong2026evolutionarysafetyrecursiveselfimproving",
+            "label": "Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation"
+          },
+          {
+            "id": "yu2026harnessrsisurvey",
+            "label": "From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents"
+          },
+          {
+            "id": "zhu2027evolutionaryevaluation",
+            "label": "Evolutionary perspectives on the evaluation of {LLM}-based {AI} agents: a comprehensive survey"
           }
         ]
       },
@@ -171,6 +195,54 @@
           {
             "id": "mitchell1980bias",
             "label": "Biases in Learning Generalizations"
+          },
+          {
+            "id": "andrychowicz2016learning",
+            "label": "{Learning to learn by gradient descent by gradient descent}"
+          },
+          {
+            "id": "fernando2023promptbreeder",
+            "label": "{Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution}"
+          },
+          {
+            "id": "feurer2015autosklearn",
+            "label": "Efficient and Robust Automated Machine Learning"
+          },
+          {
+            "id": "finn2017maml",
+            "label": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks"
+          },
+          {
+            "id": "lu2026rsiopt",
+            "label": "{RSI-Opt}: Recursive Self-Improvement Optimizer Agents for Model Training"
+          },
+          {
+            "id": "qu2026rsienv",
+            "label": "{RSI-Env}: An Open-Ended Environment for Recursive Self-Improvement of Agents"
+          },
+          {
+            "id": "schmidhuber2006godel",
+            "label": "{Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements}"
+          },
+          {
+            "id": "sutton2018reinforcement",
+            "label": "Reinforcement Learning: An Introduction"
+          },
+          {
+            "id": "tang2026generalizedagentiteratio",
+            "label": "{Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement}"
+          },
+          {
+            "id": "xu2026ownoptimizer",
+            "label": "Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer"
+          },
+          {
+            "id": "xu2026harnesssquared",
+            "label": "{Harness$^2$}: Recursive Agent Harnessing for an Open World"
+          },
+          {
+            "id": "yuan2026metasquared",
+            "label": "{Meta$^2$}: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents"
           }
         ]
       },
@@ -369,6 +441,18 @@
           {
             "id": "shi2026aevolvetraining",
             "label": "A-Evolve-Training"
+          },
+          {
+            "id": "chen2026continuallearners",
+            "label": "Are Self-Evolving Agents Continual Learners?"
+          },
+          {
+            "id": "lee2026recursiveselfimprovement",
+            "label": "{Recursive Self-Improvement through Multi-Agent Self-Supervision}"
+          },
+          {
+            "id": "tan2026metarsirsi2",
+            "label": "{MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves}"
           }
         ]
       },
@@ -619,6 +703,46 @@
           {
             "id": "sengupta2026certificates",
             "label": "SEA"
+          },
+          {
+            "id": "cheng2026tesearch",
+            "label": "Small but Mighty: Test Suites as Improvement Signals for Self-Evolving Agents"
+          },
+          {
+            "id": "darzi2026rsibudget",
+            "label": "Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run"
+          },
+          {
+            "id": "gao2026trust",
+            "label": "Trustworthy Recursive Self-Improvement with Statistical Guarantees"
+          },
+          {
+            "id": "han2026imagersi",
+            "label": "{ImageRSI}: Verification-Driven Recursive Self-Improvement for Agentic Image Generation"
+          },
+          {
+            "id": "lu2026verificationandselfimpro",
+            "label": "{Verification and Self-Improvement in Agentic AI: Foundations and Limits}"
+          },
+          {
+            "id": "pierret2026proofci",
+            "label": "{Proof-CI}: Necessary and Sufficient Conditions for Formally Verified Minimax Evaluators Preventing Drift and Reward Hacking in Recursive Self-Improvement"
+          },
+          {
+            "id": "ren2026elite",
+            "label": "Evaluation-Free Recursive Self-Improvement for Coding Agents"
+          },
+          {
+            "id": "sun_dsmcm",
+            "label": "Deep Search with Hierarchical Meta-Cognitive Monitoring Inspired by Cognitive Neuroscience"
+          },
+          {
+            "id": "tan2026deal",
+            "label": "Agent Learning from Single-Feedback Deployment Experience"
+          },
+          {
+            "id": "yin2026anchormemory",
+            "label": "From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory"
           }
         ]
       },
@@ -705,6 +829,42 @@
           {
             "id": "zhu2026rsiagent",
             "label": "RSIAgent"
+          },
+          {
+            "id": "chen2026coharl",
+            "label": "{CoHARL}: Co-Evolving Agent Policies and Executable Harnesses with Reinforcement Learning"
+          },
+          {
+            "id": "chen2026contextparameter",
+            "label": "{COEVO}: Co-Evolving Context and Parameters for Recursive Self-Improvement"
+          },
+          {
+            "id": "kim2026elicitationexpansion",
+            "label": "Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization"
+          },
+          {
+            "id": "lee2026recursiveselfimprovement",
+            "label": "{Recursive Self-Improvement through Multi-Agent Self-Supervision}"
+          },
+          {
+            "id": "lu2026rsivharness",
+            "label": "{RSIV-Harness}: A Recursive Self-Improvement Harness Framework for Open-Domain Conversational Text-to-Visualization"
+          },
+          {
+            "id": "pan2026theworldwontwait",
+            "label": "{The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock}"
+          },
+          {
+            "id": "singh2026agentplasticity",
+            "label": "{Agent Plasticity: Measuring Self-Improvement Through Experience}"
+          },
+          {
+            "id": "yang2026selfsearch",
+            "label": "{SelfSearch}: Reward-Free Search for Self-Improving Agents"
+          },
+          {
+            "id": "zhang2026selfwrite",
+            "label": "Recursive Self-Editing: {LLMs} Program Their Own Weight Edits for Self-Improvement"
           }
         ]
       }
@@ -815,6 +975,14 @@
           {
             "id": "sahoo2026sahoo",
             "label": "SAHOO"
+          },
+          {
+            "id": "mao2026agentsremember",
+            "label": "{Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents}"
+          },
+          {
+            "id": "ying2026evolvingdeception",
+            "label": "{Evolving Deception: When Agents Evolve, Deception Wins}"
           }
         ]
       },
@@ -925,13 +1093,34 @@
           {
             "id": "zhang2025controllable",
             "label": "CoSA / CoSAlign"
+          },
+          {
+            "id": "yu2026harmonyharness",
+            "label": "{Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses}"
+          },
+          {
+            "id": "zhang2026sigma",
+            "label": "{SIGMA: Self-Improving Alignment Generalization from a Model Spec}"
+          },
+          {
+            "id": "zheng2026resi",
+            "label": "{ReSI}: Recursive Safety Improvement toward Resistant and Resilient {AI}"
+          },
+          {
+            "id": "zhou2026verifine",
+            "label": "{VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning}"
           }
         ]
       },
       {
         "id": "behavior-evidence",
         "title": "Evidence & Research Gaps",
-        "papers": []
+        "papers": [
+          {
+            "id": "noor2026evolvingdefense",
+            "label": "Poisoning Self-Evolving Security Policies in {LLM} Agents"
+          }
+        ]
       }
     ]
   },
@@ -1011,6 +1200,26 @@
           {
             "id": "zhang2026hyperagents",
             "label": "Hyperagents"
+          },
+          {
+            "id": "chen2026whenexperiencebecomesins",
+            "label": "{When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems}"
+          },
+          {
+            "id": "lin2026canagentstrulyforgetexpl",
+            "label": "{Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents}"
+          },
+          {
+            "id": "mao2026agentsremember",
+            "label": "{Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents}"
+          },
+          {
+            "id": "xie2026canagentsforgetwhenasked",
+            "label": "{Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents}"
+          },
+          {
+            "id": "yan2026benignaloneharmfultogeth",
+            "label": "{Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents}"
           }
         ]
       },
@@ -1057,6 +1266,18 @@
           {
             "id": "dwork2014foundations",
             "label": "Foundations of Differential Privacy"
+          },
+          {
+            "id": "ding2026whenunlearningfails",
+            "label": "{When Unlearning Fails: Reliable Data Deletion under Post-Training in Agent Networks}"
+          },
+          {
+            "id": "jiang2026permit",
+            "label": "{PerMIT}: Securing Persistent Memory for {LLM} Agents via Machine-Checked Integrity Theorems and Scalable Community Trust"
+          },
+          {
+            "id": "lin2026privacycarriers",
+            "label": "Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer"
           }
         ]
       },
@@ -1152,6 +1373,22 @@
           {
             "id": "raji2020accountability",
             "label": "SMACTR"
+          },
+          {
+            "id": "chen2023controllable",
+            "label": "Controllable multi-objective re-ranking with policy hypernetworks"
+          },
+          {
+            "id": "shen2026stylitruth",
+            "label": "StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering"
+          },
+          {
+            "id": "xie2025bone",
+            "label": "Bone soups: {A} seek-and-soup model merging approach for controllable multi-objective generation"
+          },
+          {
+            "id": "zhang2025control",
+            "label": "Generalization analysis for controllable learning"
           }
         ]
       },
@@ -1246,6 +1483,10 @@
           {
             "id": "xu2026evo2",
             "label": "Evo2"
+          },
+          {
+            "id": "zhou2026rsicontrol",
+            "label": "{RSI} Control: Can {AI} Models Perform Covert Sabotage in the Self-Improvement Process?"
           }
         ]
       },
@@ -1416,6 +1657,34 @@
           {
             "id": "clymer2024safetycases",
             "label": "Safety Cases"
+          },
+          {
+            "id": "han2026imagersi",
+            "label": "{ImageRSI}: Verification-Driven Recursive Self-Improvement for Agentic Image Generation"
+          },
+          {
+            "id": "krentsel2026exo",
+            "label": "{Exo}: An Architecture for Self-Improving Systems at Runtime"
+          },
+          {
+            "id": "liu2026regharness",
+            "label": "{RegHarness}: Regulating What Code-as-Policy Agents Keep from Steps to Skills"
+          },
+          {
+            "id": "paul2026hgmdual",
+            "label": "{HGM-Dual}: Lineage-Aware Guided Agent Harness Optimization for Long-Horizon Planning"
+          },
+          {
+            "id": "sun2026neurocogmap",
+            "label": "NeuroCogMap Reveals Cognitive Organization of Large Language Models"
+          },
+          {
+            "id": "sun2026mechanistic",
+            "label": "Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models"
+          },
+          {
+            "id": "sun2026agentmonbench",
+            "label": "What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents"
           }
         ]
       },
@@ -1470,6 +1739,10 @@
           {
             "id": "nian2026auditable",
             "label": "Auditable Agents"
+          },
+          {
+            "id": "cao2026detectiongap",
+            "label": "Blind to What They Can Fix: A Detection Gap in Self-Improving Agents"
           }
         ]
       }
@@ -1539,6 +1812,18 @@
           {
             "id": "greenblatt2024control",
             "label": "AI Control"
+          },
+          {
+            "id": "peng2026vibetrainingbench",
+            "label": "{VibeTraining-Bench}: Data-Trainer-Harness Co-Design for Iterative System Improvement"
+          },
+          {
+            "id": "sah2026evoundo",
+            "label": "{EvoUndo}: Recoverability-Constrained Self-Evolution for {LLM} Agent Harnesses"
+          },
+          {
+            "id": "singh2026agentplasticity",
+            "label": "{Agent Plasticity: Measuring Self-Improvement Through Experience}"
           }
         ]
       },
@@ -1569,6 +1854,14 @@
           {
             "id": "singh2026plasticity",
             "label": "Agent Plasticity"
+          },
+          {
+            "id": "chen2026auditproduct",
+            "label": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims"
+          },
+          {
+            "id": "singh2026agentplasticity",
+            "label": "{Agent Plasticity: Measuring Self-Improvement Through Experience}"
           }
         ]
       },
@@ -1603,6 +1896,14 @@
           {
             "id": "greenblatt2024control",
             "label": "AI Control"
+          },
+          {
+            "id": "lee2026recursiveselfimprovement",
+            "label": "{Recursive Self-Improvement through Multi-Agent Self-Supervision}"
+          },
+          {
+            "id": "tan2026metarsirsi2",
+            "label": "{MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves}"
           }
         ]
       }
@@ -1722,6 +2023,54 @@
           {
             "id": "hleg2019ethics",
             "label": "Ethics Guidelines for Trustworthy AI"
+          },
+          {
+            "id": "gao2026dualevolve",
+            "label": "{DualEvolve}: Dual-Level Self-Evolution of Mechanism and Orchestration for Recommendation"
+          },
+          {
+            "id": "genoria2026enzymersi",
+            "label": "{EnzymeRSI}: A Dual-Loop Recursive Self-Improvement System for Enzyme Design"
+          },
+          {
+            "id": "tian2026infrarsi",
+            "label": "{InfraRSI}: Harnessing Recursive Self-Improvement for Training Infrastructure"
+          },
+          {
+            "id": "jiang2026care",
+            "label": "{CARE}: Grounded Recursive Self-Improvement for Production Customer-Service Agents"
+          },
+          {
+            "id": "mao2026agentsremember",
+            "label": "{Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents}"
+          },
+          {
+            "id": "tan2026metarsirsi2",
+            "label": "{MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves}"
+          },
+          {
+            "id": "tian2026physevo",
+            "label": "{PhysEvo}: {Astra} Can Act, Let It"
+          },
+          {
+            "id": "xie2026riwanav",
+            "label": "{RIWANav}: Recursive World-Action Models with Self-Improvement for Urban Navigation"
+          },
+          {
+            "id": "zhang2026evalresearchbench",
+            "label": "{EvalResearchBench}: Can {AI} Agents Build Their Own Feedback for Recursive Self-Improvement?"
+          },
+          {
+            "id": "zhou2026athanor",
+            "label": "{Athanor: An Agent-Native System for Autonomous Post-Training Research}"
+          },
+          {
+            "id": "zhou2026verifine",
+            "label": "{VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning}"
+          },
+          {
+            "id": "zhu2026hemo",
+            "label": "{HEMO}: Harness Self-Evolution for Multi-Objective Combinatorial Optimization"
           }
         ]
       },

@@ -9,77 +9,84 @@
     "ID": "schumacher1973small"
   },
   {
-    "year": "1997",
-    "publisher": "McGraw-Hill",
-    "title": "Machine Learning",
-    "author": "Tom M. Mitchell",
     "ENTRYTYPE": "book",
-    "ID": "mitchell1997ml"
-  },
-  {
-    "year": "2025",
-    "pages": "27237--27263",
-    "booktitle": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics",
-    "author": "Xie, Guofu and Zhang, Xiao and Yao, Ting and Shi, Yunsheng",
-    "title": "Bone soups: {A} seek-and-soup model merging approach for controllable multi-objective generation",
-    "ENTRYTYPE": "inproceedings",
-    "ID": "xie2025bone"
-  },
-  {
-    "pages": "77017--77043",
-    "booktitle": "Proceedings of the 42nd International Conference on Machine Learning",
-    "year": "2025",
-    "title": "Generalization analysis for controllable learning",
-    "author": "Zhang, Yi-Fan and Zhang, Xiao and Zhang, Min-Ling",
-    "ENTRYTYPE": "inproceedings",
-    "ID": "zhang2025control"
-  },
-  {
-    "year": "2023",
-    "pages": "3855--3864",
-    "booktitle": "Proceedings of the 29th ACM SIGKDD conference on knowledge discovery and data mining",
-    "author": "Chen, Sirui and Wang, Yuan and Wen, Zijing and Li, Zhiyu and Zhang, Changshuo and Zhang, Xiao and Lin, Quan and Zhu, Cheng and Xu, Jun",
-    "title": "Controllable multi-objective re-ranking with policy hypernetworks",
-    "ENTRYTYPE": "inproceedings",
-    "ID": "chen2023controllable"
-  },
-  {
-    "year": "2026",
-    "pages": "2531--2547",
-    "volume": "2026",
-    "booktitle": "International Conference on Learning Representations",
-    "author": "Shen, Chenglei and Sun, Zhongxiang and Shi, Teng and Zhang, Xiao and Xu, Jun",
-    "title": "StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering",
-    "ENTRYTYPE": "inproceedings",
-    "ID": "shen2026stylitruth"
-  },
-  {
-    "year": "1980",
-    "number": "CBM-TR-117",
-    "institution": "Department of Computer Science, Rutgers University",
-    "title": "The Need for Biases in Learning Generalizations",
+    "ID": "mitchell1997ml",
     "author": "Tom M. Mitchell",
-    "ENTRYTYPE": "techreport",
-    "ID": "mitchell1980bias"
+    "title": "Machine Learning",
+    "publisher": "McGraw-Hill",
+    "year": "1997",
+    "url": "https://www.cs.cmu.edu/~tom/book.html"
   },
   {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "xie2025bone",
+    "title": "Bone soups: {A} seek-and-soup model merging approach for controllable multi-objective generation",
+    "author": "Xie, Guofu and Zhang, Xiao and Yao, Ting and Shi, Yunsheng",
+    "booktitle": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics",
+    "pages": "27237--27263",
     "year": "2025",
-    "journal": "Google AI",
-    "author": "Silver, David and Sutton, Richard S",
-    "title": "Welcome to the era of experience",
-    "ENTRYTYPE": "article",
-    "ID": "silver2025welcome"
+    "url": "https://aclanthology.org/2025.acl-long.1322/"
   },
   {
-    "url": "https://arxiv.org/abs/2609.11873",
-    "primaryclass": "cs.LG",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.11873",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "zhang2025control",
+    "author": "Zhang, Yi-Fan and Zhang, Xiao and Zhang, Min-Ling",
+    "title": "Generalization analysis for controllable learning",
+    "year": "2025",
+    "booktitle": "Proceedings of the 42nd International Conference on Machine Learning",
+    "pages": "77017--77043",
+    "url": "https://proceedings.mlr.press/v267/zhang25dh.html"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "chen2023controllable",
+    "title": "Controllable multi-objective re-ranking with policy hypernetworks",
+    "author": "Chen, Sirui and Wang, Yuan and Wen, Zijing and Li, Zhiyu and Zhang, Changshuo and Zhang, Xiao and Lin, Quan and Zhu, Cheng and Xu, Jun",
+    "booktitle": "Proceedings of the 29th ACM SIGKDD conference on knowledge discovery and data mining",
+    "pages": "3855--3864",
+    "year": "2023",
+    "doi": "10.1145/3580305.3599796",
+    "url": "https://doi.org/10.1145/3580305.3599796"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "shen2026stylitruth",
+    "title": "StyliTruth: Unlocking Stylized yet Truthful LLM Generation via Disentangled Steering",
+    "author": "Shen, Chenglei and Sun, Zhongxiang and Shi, Teng and Zhang, Xiao and Xu, Jun",
+    "booktitle": "International Conference on Learning Representations",
     "year": "2026",
-    "title": "The Last AI Built by Humans: Toward Genuine Recursive\nSelf-Improvement",
-    "author": "Duan, Yi and Liu, Ying and Tang, Zirui and Chen, Haodong\nand Zhou, Jun and Liu, Yumou and Xu, Bangrui and Wu, Yukai\nand Chen, Sidi and Zhou, Yuhan and Wang, Haoyu and Yu, Xiaoyou\nand Han, Shaokun and Zhu, Xuzhou and Zhou, Le and Lu, Bolin\nand Zhou, Wei and Liu, Jiachen and Fang, Nuozhou and Tian, Jiaxin\nand Chen, Ruoyu and Li, Yuxuan and Zuo, Kai and Zhang, Kaiyan\nand Yang, Qianyu and Wang, Zijie and Qiu, Jiantao and He, Conghui\nand Li, Guoliang and Zhou, Bowen and Liu, Zhiyuan\nand Wen, Zhoufutu and Kang, Jihua and Zhou, Xuanhe and Wu, Fan",
+    "url": "https://openreview.net/pdf/06e5ffbdee10a3cef6dcee2f0b9bba11fccace7b.pdf"
+  },
+  {
+    "ENTRYTYPE": "techreport",
+    "ID": "mitchell1980bias",
+    "author": "Tom M. Mitchell",
+    "title": "The Need for Biases in Learning Generalizations",
+    "institution": "Department of Computer Science, Rutgers University",
+    "number": "CBM-TR-117",
+    "year": "1980",
+    "url": "https://www.cs.cmu.edu/~tom/pubs/NeedForBias_1980.pdf"
+  },
+  {
+    "ENTRYTYPE": "article",
+    "ID": "silver2025welcome",
+    "title": "Welcome to the era of experience",
+    "author": "Silver, David and Sutton, Richard S",
+    "journal": "Google AI",
+    "year": "2025",
+    "url": "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf"
+  },
+  {
     "ENTRYTYPE": "misc",
-    "ID": "duan2026last"
+    "ID": "duan2026last",
+    "author": "Duan, Yi and Liu, Ying and Tang, Zirui and Chen, Haodong and Zhou, Jun and Liu, Yumou and Xu, Bangrui and Wu, Yukai and Chen, Sidi and Zhou, Yuhan and Wang, Haoyu and Yu, Xiaoyou and Han, Shaokun and Zhu, Xuzhou and Zhou, Le and Lu, Bolin and Zhou, Wei and Liu, Jiachen and Fang, Nuozhou and Tian, Jiaxin and Chen, Ruoyu and Li, Yuxuan and Zuo, Kai and Zhang, Kaiyan and Yang, Qianyu and Wang, Zijie and Qiu, Jiantao and He, Conghui and Li, Guoliang and Zhou, Bowen and Liu, Zhiyuan and Wen, Zhoufutu and Kang, Jihua and Zhou, Xuanhe and Wu, Fan",
+    "title": "The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement",
+    "year": "2026",
+    "eprint": "2609.11873",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "url": "https://arxiv.org/abs/2609.11873",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2609.26457",
@@ -93,37 +100,40 @@
     "ID": "srikanth2026airesearch"
   },
   {
-    "url": "https://arxiv.org/abs/2609.24972",
-    "primaryclass": "cs.LG",
-    "archiveprefix": "arXiv",
+    "ENTRYTYPE": "misc",
+    "ID": "xia2026rrsi",
+    "author": "Xia, Peng and Han, Rujun and Wang, Zifeng and Chen, Yanfei and Zhuang, Yufan and Lee, Yoonho and Huang, Chengsong and Yu, Han and CuiZhu, Zhongying and Ming, Yifei and Yao, Huaxiu and Gokturk, Burak and Pfister, Tomas and Lee, Chen-Yu",
+    "title": "{RRSI}: Regularized Recursive Self-Improvement of Agent Harnesses",
+    "year": "2026",
     "eprint": "2609.24972",
-    "year": "2026",
-    "title": "{RRSI}: Regularized Recursive Self-Improvement\nof Agent Harnesses",
-    "author": "Xia, Peng and Han, Rujun and Wang, Zifeng\nand Chen, Yanfei and Zhuang, Yufan and Lee, Yoonho\nand Huang, Chengsong and Yu, Han and CuiZhu, Zhongying\nand Ming, Yifei and Yao, Huaxiu and Gokturk, Burak\nand Pfister, Tomas and Lee, Chen-Yu",
-    "ENTRYTYPE": "misc",
-    "ID": "xia2026rrsi"
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "url": "https://arxiv.org/abs/2609.24972",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2605.09315",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
+    "ENTRYTYPE": "misc",
+    "ID": "yu2026forget",
+    "author": "Yu, Ye and Yuan, Xiaopeng and Jin, Haibo and Liu, Heming and Yu, Yaoning and Wang, Haohan",
+    "title": "Do Self-Evolving Agents Forget? Capability Degradation and Preservation in Lifelong LLM Agent Adaptation",
+    "year": "2026",
     "eprint": "2605.09315",
-    "year": "2026",
-    "title": "Do Self-Evolving Agents Forget? Capability Degradation\nand Preservation in Lifelong LLM Agent Adaptation",
-    "author": "Yu, Ye and Yuan, Xiaopeng and Jin, Haibo\nand Liu, Heming and Yu, Yaoning and Wang, Haohan",
-    "ENTRYTYPE": "misc",
-    "ID": "yu2026forget"
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2605.09315",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2607.24300",
-    "primaryclass": "cs.CL",
-    "archiveprefix": "arXiv",
-    "eprint": "2607.24300",
-    "year": "2026",
-    "title": "Self-Authored Verification Is Unreliable in\nHeuristic Self-Improving Agents",
-    "author": "Guo, Diandian and Cao, Cong and Yuan, Fangfang\nand Wang, Yingqi and Wang, Yueshan and Wang, Dakui",
     "ENTRYTYPE": "misc",
-    "ID": "guo2026selfauthored"
+    "ID": "guo2026selfauthored",
+    "author": "Guo, Diandian and Cao, Cong and Yuan, Fangfang and Wang, Yingqi and Wang, Yueshan and Wang, Dakui",
+    "title": "Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents",
+    "year": "2026",
+    "eprint": "2607.24300",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "url": "https://arxiv.org/abs/2607.24300",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2605.23989",
@@ -151,27 +161,27 @@
     "ID": "li2023trustworthy"
   },
   {
-    "url": "https://doi.org/10.6028/NIST.AI.100-1",
-    "doi": "10.6028/NIST.AI.100-1",
-    "year": "2023",
-    "number": "NIST AI 100-1",
-    "institution": "National Institute of Standards and Technology",
-    "title": "Artificial Intelligence Risk Management Framework\n({AI RMF} 1.0)",
-    "author": "{National Institute of Standards and Technology}",
     "ENTRYTYPE": "techreport",
-    "ID": "nist2023airmf"
+    "ID": "nist2023airmf",
+    "author": "Elham Tabassi",
+    "title": "Artificial Intelligence Risk Management Framework ({AI RMF} 1.0)",
+    "institution": "National Institute of Standards and Technology",
+    "number": "NIST AI 100-1",
+    "year": "2023",
+    "doi": "10.6028/NIST.AI.100-1",
+    "url": "https://doi.org/10.6028/NIST.AI.100-1"
   },
   {
-    "note": "Version 2, revised March 2024",
-    "url": "https://arxiv.org/abs/2308.05374",
-    "primaryclass": "cs.CL",
-    "archiveprefix": "arXiv",
-    "eprint": "2308.05374",
-    "year": "2023",
-    "title": "Trustworthy {LLMs}: A Survey and Guideline for Evaluating\nLarge Language Models' Alignment",
-    "author": "Yang Liu and Yuanshun Yao and Jean-Francois Ton and\nXiaoying Zhang and Ruocheng Guo and Hao Cheng and\nYegor Klochkov and Muhammad Faaiz Taufiq and Hang Li",
     "ENTRYTYPE": "misc",
-    "ID": "liu2023trustworthyllms"
+    "ID": "liu2023trustworthyllms",
+    "author": "Yang Liu and Yuanshun Yao and Jean-Francois Ton and Xiaoying Zhang and Ruocheng Guo and Hao Cheng and Yegor Klochkov and Muhammad Faaiz Taufiq and Hang Li",
+    "title": "Trustworthy {LLMs}: A Survey and Guideline for Evaluating Large Language Models' Alignment",
+    "year": "2023",
+    "eprint": "2308.05374",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "url": "https://arxiv.org/abs/2308.05374",
+    "note": "Preprint version; Version 2, revised March 2024"
   },
   {
     "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/6b41e04c41726e2a60e456d0a2b961ab-Abstract-Conference.html",
@@ -218,13 +228,13 @@
     "ID": "fu2025selfverification"
   },
   {
-    "url": "https://openreview.net/forum?id=Fd1jgQQW28",
-    "year": "2026",
-    "booktitle": "International Conference on Learning Representations",
-    "title": "Your Agent May Misevolve:\nEmergent Risks in Self-evolving {LLM} Agents",
-    "author": "Shuai Shao and Qihan Ren and Dongrui Liu and\nChen Qian and Boyi Wei and Dadi Guo and Jingyi Yang and\nXinhao Song and Linfeng Zhang and Weinan Zhang and\nJing Shao",
     "ENTRYTYPE": "inproceedings",
-    "ID": "shao2026misevolve"
+    "ID": "shao2026misevolve",
+    "author": "Shuai Shao and Qihan Ren and Chen Qian and Boyi Wei and Dadi Guo and Jingyi Yang and Xinhao Song and Linfeng Zhang and Weinan Zhang and Dongrui Liu and Jing Shao",
+    "title": "Your Agent May Misevolve: Emergent Risks in Self-evolving {LLM} Agents",
+    "booktitle": "International Conference on Learning Representations",
+    "year": "2026",
+    "url": "https://openreview.net/forum?id=Fd1jgQQW28"
   },
   {
     "url": "https://openreview.net/forum?id=jL7fwchScm",
@@ -236,22 +246,24 @@
     "ID": "ouyang2026reasoningbank"
   },
   {
-    "url": "https://arxiv.org/abs/2601.22436",
-    "year": "2026",
-    "booktitle": "International Conference on Machine Learning",
-    "title": "Large Language Model Agents Are Not Always\nFaithful Self-Evolvers",
-    "author": "Weixiang Zhao and Yingshuo Wang and Yichen Zhang and\nYang Deng and Yanyan Zhao and Wanxiang Che and\nBing Qin and Ting Liu",
     "ENTRYTYPE": "inproceedings",
-    "ID": "zhao2026faithful"
+    "ID": "zhao2026faithful",
+    "author": "Weixiang Zhao and Yingshuo Wang and Yichen Zhang and Yang Deng and Yanyan Zhao and Wanxiang Che and Bing Qin and Ting Liu",
+    "title": "Large Language Model Agents Are Not Always Faithful Self-Evolvers",
+    "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+    "year": "2026",
+    "url": "https://proceedings.mlr.press/v306/zhao26aw.html",
+    "volume": "306",
+    "pages": "162243--162268"
   },
   {
-    "url": "https://arxiv.org/abs/2511.06148",
-    "year": "2026",
-    "booktitle": "International Conference on Machine Learning",
-    "title": "Large Language Models Develop Novel Social Biases\nThrough Adaptive Exploration",
-    "author": "Addison J. Wu and Ryan Liu and Xuechunzi Bai and\nThomas L. Griffiths",
     "ENTRYTYPE": "inproceedings",
-    "ID": "wu2026socialbias"
+    "ID": "wu2026socialbias",
+    "author": "Addison J. Wu and Ryan Liu and Xuechunzi Bai and Thomas L. Griffiths",
+    "title": "Large Language Models Develop Novel Social Biases Through Adaptive Exploration",
+    "booktitle": "International Conference on Machine Learning",
+    "year": "2026",
+    "url": "https://proceedings.mlr.press/v306/wu26ah.html"
   },
   {
     "note": "Preprint",
@@ -266,18 +278,18 @@
     "ID": "yang2026spurious"
   },
   {
-    "url": "https://aclanthology.org/2026.findings-acl.2091/",
-    "doi": "10.18653/v1/2026.findings-acl.2091",
-    "address": "San Diego, California, United States",
-    "publisher": "Association for Computational Linguistics",
-    "pages": "42145--42169",
-    "month": "July",
-    "year": "2026",
-    "booktitle": "Findings of the Association for Computational Linguistics:\nACL 2026",
-    "author": "Zhao, Weixiang and\nZhang, Yichen and\nWang, Yingshuo and\nDeng, Yang and\nZhao, Yanyan and\nZhi, Xuda and\nHuang, Yongbo and\nHe, Hao and\nChe, Wanxiang and\nQin, Bing and\nLiu, Ting",
-    "title": "On Safety Risks in Experience-Driven Self-Evolving Agents",
     "ENTRYTYPE": "inproceedings",
-    "ID": "zhao2026safetyrisks"
+    "ID": "zhao2026safetyrisks",
+    "title": "On Safety Risks in Experience-Driven Self-Evolving Agents",
+    "author": "Zhao, Weixiang and Zhang, Yichen and Wang, Yingshuo and Deng, Yang and Zhao, Yanyan and Zhi, Xuda and Huang, Yongbo and He, Hao and Che, Wanxiang and Qin, Bing and Liu, Ting",
+    "booktitle": "Findings of the Association for Computational Linguistics: ACL 2026",
+    "year": "2026",
+    "month": "jul",
+    "pages": "42145--42169",
+    "publisher": "Association for Computational Linguistics",
+    "address": "San Diego, California, United States",
+    "doi": "10.18653/v1/2026.findings-acl.2091",
+    "url": "https://aclanthology.org/2026.findings-acl.2091/"
   },
   {
     "url": "https://arxiv.org/abs/2404.14387",
@@ -351,15 +363,16 @@
     "ID": "zelikman2024stop"
   },
   {
-    "url": "https://arxiv.org/abs/2607.07663",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2607.07663",
-    "year": "2026",
-    "author": "Chen, Mingguang and Wang, Licheng and Qu, Bo",
-    "title": "Recursive Self-Improvement in AI:\nFrom Bounded Self-Refinement to Autonomous Research Loops",
     "ENTRYTYPE": "misc",
-    "ID": "chen2026recursive"
+    "ID": "chen2026recursive",
+    "title": "Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops",
+    "author": "Chen, Mingguang and Wang, Licheng and Qu, Bo",
+    "year": "2026",
+    "eprint": "2607.07663",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2607.07663",
+    "note": "Preprint version"
   },
   {
     "url": "https://www.preprints.org/manuscript/202608.2108",
@@ -372,40 +385,43 @@
     "ID": "wu2026ai4ai"
   },
   {
-    "url": "https://arxiv.org/abs/2609.14858",
-    "year": "2026",
-    "journal": "arXiv preprint arXiv:2609.14858",
-    "author": "Zheng, Tong and Wu, Xidong and Zhang, Zheng and He, Zhankui\nand Zhang, Chaoyi and Coleman, Benjamin and Wei, Ruoqiao\nand Bai, Di and Liu, Haolin and Liu, Rui and Wang, Xue\nand Zhuan, Yue and Kang, Wang-Cheng and Xiang, Renkai\nand Huang, Heng and Cheng, Xinwu and Guo, Yunsong",
+    "ENTRYTYPE": "article",
+    "ID": "zheng2026dreamrsi",
     "title": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
-    "ENTRYTYPE": "article",
-    "ID": "zheng2026dreamrsi"
+    "author": "Zheng, Tong and Wu, Xidong and Zhang, Zheng and He, Zhankui and Zhang, Chaoyi and Coleman, Benjamin and Wei, Ruoqiao and Bai, Di and Liu, Haolin and Liu, Rui and Wang, Xue and Zhuan, Yue and Kang, Wang-Cheng and Xiang, Renkai and Huang, Heng and Cheng, Xinwu and Guo, Yunsong",
+    "journal": "arXiv preprint",
+    "note": "arXiv:2609.14858",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2609.14858"
   },
   {
-    "url": "https://arxiv.org/abs/2606.28438",
-    "year": "2026",
-    "journal": "arXiv preprint arXiv:2606.28438",
+    "ENTRYTYPE": "article",
+    "ID": "song2026recursivecollapse",
+    "title": "When AI Reviews Its Own Code: Recursive Self-Training Collapse in Code LLMs",
     "author": "Song, Xinyuan and Cai, Zekun and Zhao, Liang",
-    "title": "When AI Reviews Its Own Code:\nRecursive Self-Training Collapse in Code LLMs",
-    "ENTRYTYPE": "article",
-    "ID": "song2026recursivecollapse"
-  },
-  {
-    "url": "https://arxiv.org/abs/2605.19576",
+    "journal": "arXiv preprint",
+    "note": "arXiv:2606.28438",
     "year": "2026",
-    "journal": "arXiv preprint arXiv:2605.19576",
-    "author": "Zhang, Xing and Cui, Yanwei and Wang, Guanghui\nand Li, Ziyuan and Qiu, Wei and Zhu, Bing and He, Peiyang",
-    "title": "Library Drift: Diagnosing and Fixing a Silent Failure Mode\nin Self-Evolving LLM Skill Libraries",
-    "ENTRYTYPE": "article",
-    "ID": "zhang2026librarydrift"
+    "url": "https://arxiv.org/abs/2606.28438"
   },
   {
-    "url": "https://openreview.net/forum?id=hTEGyKf0dZ",
-    "year": "2024",
-    "booktitle": "International Conference on Learning Representations",
-    "author": "Qi, Xiangyu and Zeng, Yi and Xie, Tinghao\nand Chen, Pin-Yu and Jia, Ruoxi and Mittal, Prateek\nand Henderson, Peter",
-    "title": "Fine-Tuning Aligned Language Models Compromises Safety,\nEven When Users Do Not Intend To!",
+    "ENTRYTYPE": "article",
+    "ID": "zhang2026librarydrift",
+    "title": "Library Drift: Diagnosing and Fixing a Silent Failure Mode in Self-Evolving LLM Skill Libraries",
+    "author": "Zhang, Xing and Cui, Yanwei and Wang, Guanghui and Li, Ziyuan and Qiu, Wei and Zhu, Bing and He, Peiyang",
+    "journal": "arXiv preprint",
+    "note": "arXiv:2605.19576",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2605.19576"
+  },
+  {
     "ENTRYTYPE": "inproceedings",
-    "ID": "qi2024finetuning"
+    "ID": "qi2024finetuning",
+    "title": "Fine-Tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!",
+    "author": "Qi, Xiangyu and Zeng, Yi and Xie, Tinghao and Chen, Pin-Yu and Jia, Ruoxi and Mittal, Prateek and Henderson, Peter",
+    "booktitle": "International Conference on Learning Representations",
+    "year": "2024",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/83b7da3ed13f06c13ce82235c8eedf35-Abstract-Conference.html"
   },
   {
     "url": "https://arxiv.org/abs/2606.04329",
@@ -417,13 +433,13 @@
     "ID": "dash2026memorypoisoning"
   },
   {
-    "url": "https://openreview.net/forum?id=CGO1hDTHNe",
-    "year": "2026",
-    "journal": "OpenReview.net",
-    "author": "Wang, Kaiqi and Hou, Wenjin and Yan, Yuchen\nand Jia, Hongrui and Zhong, Zhisheng and Ren, Botao\nand Chen, Yifei and Zhang, Songyang and Shen, Yongliang\nand Xiao, Jun and Yang, Yi and Zhuang, Yueting\nand Fan, Hehe",
-    "title": "Diving into Reliable Self-Evolving Agents: A Survey",
     "ENTRYTYPE": "article",
-    "ID": "wang2026diving"
+    "ID": "wang2026diving",
+    "title": "Diving into Reliable Self-Evolving Agents: A Survey",
+    "author": "Wang, Kaiqi and Hou, Wenjin and Yan, Yuchen and Jia, Hongrui and Zhong, Zhisheng and Ren, Botao and Chen, Yifei and Zhang, Songyang and Shen, Yongliang and Xiao, Jun and Yang, Yi and Zhuang, Yueting and Fan, Hehe",
+    "journal": "OpenReview",
+    "year": "2026",
+    "url": "https://openreview.net/forum?id=CGO1hDTHNe"
   },
   {
     "url": "https://intelligence.org/files/VingeanReflection.pdf",
@@ -455,14 +471,15 @@
     "ID": "sheth2026openended"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "1606.04474",
-    "url": "https://arxiv.org/abs/1606.04474",
-    "year": "2016",
-    "author": "Marcin Andrychowicz and Misha Denil and Sergio Gomez and Matthew W. Hoffman and David Pfau and Tom Schaul and Brendan Shillingford and Nando de Freitas",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "andrychowicz2016learning",
     "title": "{Learning to learn by gradient descent by gradient descent}",
-    "ENTRYTYPE": "misc",
-    "ID": "andrychowicz2016learning"
+    "author": "Marcin Andrychowicz and Misha Denil and Sergio G{\\'o}mez Colmenarejo and Matthew W. Hoffman and David Pfau and Tom Schaul and Brendan Shillingford and Nando de Freitas",
+    "year": "2016",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/fb87582825f9d28a8d42c5e5e5e8b23d-Paper.pdf",
+    "eprint": "1606.04474",
+    "archiveprefix": "arXiv",
+    "booktitle": "Advances in Neural Information Processing Systems"
   },
   {
     "archiveprefix": "arXiv",
@@ -545,14 +562,15 @@
     "ID": "madaan2023selfrefine"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2512.18746",
-    "url": "https://arxiv.org/abs/2512.18746",
-    "year": "2025",
-    "author": "Guibin Zhang and Haotian Ren and Chong Zhan and Zhenhong Zhou and Junhao Wang and He Zhu and Wangchunshu Zhou and Shuicheng Yan",
-    "title": "{MemEvolve: Meta-Evolution of Agent Memory Systems}",
     "ENTRYTYPE": "misc",
-    "ID": "zhang2025memevolve"
+    "ID": "zhang2025memevolve",
+    "title": "{MemEvolve: Meta-Evolution of Agent Memory Systems}",
+    "author": "Guibin Zhang and Haotian Ren and Chong Zhan and Zhenhong Zhou and Junhao Wang and He Zhu and Wangchunshu Zhou and Shuicheng Yan",
+    "year": "2025",
+    "url": "https://arxiv.org/abs/2512.18746",
+    "eprint": "2512.18746",
+    "archiveprefix": "arXiv",
+    "note": "Preprint version"
   },
   {
     "archiveprefix": "arXiv",
@@ -565,14 +583,15 @@
     "ID": "xiong2026alma"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2607.12790",
-    "url": "https://arxiv.org/abs/2607.12790",
-    "year": "2026",
-    "author": "Xing Zhang and Guanghui Wang and Yanwei Cui and Ziyuan Li and Wei Qiu and Bing Zhu and Peiyang He",
-    "title": "{Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents}",
     "ENTRYTYPE": "misc",
-    "ID": "zhang2026grader"
+    "ID": "zhang2026grader",
+    "title": "{Who Verifies the Verifier? Co-Evolving Inspectable Graders with Self-Improving Agents}",
+    "author": "Xing Zhang and Guanghui Wang and Yanwei Cui and Ziyuan Li and Wei Qiu and Bing Zhu and Peiyang He",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.11464",
+    "url": "https://arxiv.org/abs/2610.11464",
+    "eprint": "2610.11464",
+    "archiveprefix": "arXiv"
   },
   {
     "booktitle": "International Conference on Machine Learning",
@@ -596,14 +615,17 @@
     "ID": "lee2026metaharness"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2401.10020",
-    "url": "https://arxiv.org/abs/2401.10020",
-    "year": "2025",
-    "author": "Weizhe Yuan and Richard Yuanzhe Pang and Kyunghyun Cho and Xian Li and Sainbayar Sukhbaatar and Jing Xu and Jason Weston",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "yuan2025selfrewarding",
     "title": "{Self-Rewarding Language Models}",
-    "ENTRYTYPE": "misc",
-    "ID": "yuan2025selfrewarding"
+    "author": "Weizhe Yuan and Richard Yuanzhe Pang and Kyunghyun Cho and Xian Li and Sainbayar Sukhbaatar and Jing Xu and Jason E. Weston",
+    "year": "2024",
+    "url": "https://proceedings.mlr.press/v235/yuan24d.html",
+    "eprint": "2401.10020",
+    "archiveprefix": "arXiv",
+    "booktitle": "Proceedings of the 41st International Conference on Machine Learning",
+    "volume": "235",
+    "pages": "57905--57923"
   },
   {
     "archiveprefix": "arXiv",
@@ -616,45 +638,48 @@
     "ID": "fan2026helix"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2608.01918",
-    "url": "https://arxiv.org/abs/2608.01918",
-    "year": "2026",
-    "author": "Luan Zhang and Ruochen Zhou and Dandan Song and Zhengyu Chen and Yuhang Tian and Jun Yang and Huipeng Ma and Chenhao Li and Guangyuan Feng and Xudong Li and Yizhou Jin and Yan Xu",
+    "ENTRYTYPE": "misc",
+    "ID": "zhang2026harnesscompass",
     "title": "{HarnessCompass: Guiding Automatic Harness Evolution toward Generalizable and Effective Agent Harnesses}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhang2026harnesscompass"
+    "author": "Luan Zhang and Ruochen Zhou and Dandan Song and Zhengyu Chen and Yuhang Tian and Jun Yang and Huipeng Ma and Chenhao Li and Guangyuan Feng and Xudong Li and Yizhou Jin and Yan Xu",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2608.01918",
+    "eprint": "2608.01918",
+    "archiveprefix": "arXiv",
+    "note": "Preprint version"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2607.13683",
-    "url": "https://arxiv.org/abs/2607.13683",
-    "year": "2026",
-    "author": "Xiaotian Luo and Dizhan Xue and Fengxingyu Wang and Chuanrui Hu and Yafeng Deng",
+    "ENTRYTYPE": "misc",
+    "ID": "luo2026harnessbank",
     "title": "{HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution}",
-    "ENTRYTYPE": "misc",
-    "ID": "luo2026harnessbank"
+    "author": "Xiaotian Luo and Dizhan Xue and Fengxingyu Wang and Chuanrui Hu and Yafeng Deng",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2607.13683",
+    "eprint": "2607.13683",
+    "archiveprefix": "arXiv",
+    "note": "Preprint version"
   },
   {
-    "booktitle": "International Conference on Learning Representations",
-    "archiveprefix": "arXiv",
-    "eprint": "2505.22954",
-    "url": "https://arxiv.org/abs/2505.22954",
-    "year": "2026",
-    "author": "Jenny Zhang and Shengran Hu and Cong Lu and Robert Lange and Jeff Clune",
-    "title": "{Darwin G{\\\"o}del Machine: Open-Ended Evolution of Self-Improving Agents}",
     "ENTRYTYPE": "inproceedings",
-    "ID": "zhang2025dgm"
+    "ID": "zhang2025dgm",
+    "title": "{Darwin G{\\\"o}del Machine: Open-Ended Evolution of Self-Improving Agents}",
+    "author": "Jenny Zhang and Shengran Hu and Cong Lu and Robert Lange and Jeff Clune",
+    "year": "2026",
+    "url": "https://openreview.net/forum?id=pUpzQZTvGY",
+    "eprint": "2505.22954",
+    "archiveprefix": "arXiv",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2603.19461",
-    "url": "https://arxiv.org/abs/2603.19461",
-    "year": "2026",
-    "author": "Jenny Zhang and Bingchen Zhao and Wannan Yang and Jakob Foerster and Jeff Clune and Minqi Jiang and Sam Devlin and Tatiana Shavrina",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "zhang2026hyperagents",
     "title": "{Hyperagents}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhang2026hyperagents"
+    "author": "Jenny Zhang and Bingchen Zhao and Wannan Yang and Jakob Foerster and Jeff Clune and Minqi Jiang and Sam Devlin and Tatiana Shavrina",
+    "year": "2026",
+    "url": "https://neurips.cc/virtual/2026/poster/153670",
+    "eprint": "2603.19461",
+    "archiveprefix": "arXiv",
+    "booktitle": "Conference on Neural Information Processing Systems"
   },
   {
     "note": "Early draft",
@@ -667,45 +692,50 @@
     "ID": "yudkowsky2013tiling"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2605.30621",
-    "url": "https://arxiv.org/abs/2605.30621",
-    "year": "2026",
-    "author": "Minhua Lin and Juncheng Wu and Zijun Wang and Zhan Shi and Yisi Sang and Bing He and Zewen Liu and Tianxin Wei and Zongyu Wu and Zhiwei Zhang and Dakuo Wang and Xiang Zhang and Benoit Dumoulin and Cihang Xie and Yuyin Zhou and Suhang Wang and Hanqing Lu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "lin2026harnessbenefit",
     "title": "{Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "lin2026harnessbenefit"
-  },
-  {
-    "url": "https://openai.com/index/gpt-6-astra/",
-    "howpublished": "OpenAI",
-    "month": "September",
+    "author": "Minhua Lin and Juncheng Wu and Zijun Wang and Zhan Shi and Yisi Sang and Bing He and Zewen Liu and Tianxin Wei and Zongyu Wu and Zhiwei Zhang and Dakuo Wang and Xiang Zhang and Benoit Dumoulin and Cihang Xie and Yuyin Zhou and Suhang Wang and Hanqing Lu",
     "year": "2026",
-    "title": "{GPT-6 Astra}: A New Generation of Intelligence",
-    "author": "{OpenAI}",
-    "ENTRYTYPE": "misc",
-    "ID": "openai2026gpt6astra"
-  },
-  {
-    "url": "https://www.anthropic.com/claude-opus-5-5",
-    "howpublished": "Anthropic",
-    "month": "September",
-    "year": "2026",
-    "title": "{Claude Opus 5.5}",
-    "author": "{Anthropic}",
-    "ENTRYTYPE": "misc",
-    "ID": "anthropic2026claudeopus55"
-  },
-  {
-    "url": "https://arxiv.org/abs/2609.14857",
-    "primaryclass": "cs.CL",
+    "url": "https://aclanthology.org/2026.emnlp-main.2326/",
+    "doi": "10.18653/2026.emnlp-main.2326",
+    "pages": "52829--52852",
+    "publisher": "Association for Computational Linguistics",
+    "eprint": "2605.30621",
     "archiveprefix": "arXiv",
-    "eprint": "2609.14857",
-    "year": "2026",
-    "author": "Wu, Siwei and Ren, Jincheng and Li, Yizhi\nand Li, Haau-Sing and Yang, Chengran\nand Zhang, Yuxuan and Gu, Weicheng\nand Yang, Jian and Batista-Navarro, Riza\nand Zhang, Chuanyi and Liu, Xianglong\nand Zhou, Ming and Dai, Bryan and Lin, Chenghua",
-    "title": "{ModularRSI}: Modular and Generalizable\nRecursive Harness Self-Improvement",
+    "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  },
+  {
     "ENTRYTYPE": "misc",
-    "ID": "wu2026modularrsi"
+    "ID": "openai2026gpt6astra",
+    "author": "{OpenAI}",
+    "title": "{GPT-6 Astra}: A New Generation of Intelligence",
+    "year": "2026",
+    "month": "sep",
+    "howpublished": "OpenAI",
+    "url": "https://openai.com/index/gpt-6-astra/"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "anthropic2026claudeopus55",
+    "author": "{Anthropic}",
+    "title": "{Claude Opus 5.5}",
+    "year": "2026",
+    "month": "sep",
+    "howpublished": "Anthropic",
+    "url": "https://www.anthropic.com/claude-opus-5-5"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "wu2026modularrsi",
+    "title": "{ModularRSI}: Modular and Generalizable Recursive Harness Self-Improvement",
+    "author": "Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin",
+    "year": "2026",
+    "eprint": "2609.14857v2",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "url": "https://arxiv.org/abs/2609.14857v2",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2609.17523",
@@ -741,44 +771,51 @@
     "ID": "cui2026rsianything"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2510.10232",
-    "url": "https://arxiv.org/abs/2510.10232",
-    "year": "2026",
-    "author": "Xuening Wu and Shenqin Yin and Yanlan Kang and Xinhang Zhang and Qianya Xu and Zeping Chen and Wenqiang Zhang",
+    "ENTRYTYPE": "misc",
+    "ID": "wu2026sgm",
     "title": "{SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification}",
-    "ENTRYTYPE": "misc",
-    "ID": "wu2026sgm"
+    "author": "Xuening Wu and Shenqin Yin and Yanlan Kang and Xinhang Zhang and Qianya Xu and Zeping Chen and Wenqiang Zhang",
+    "year": "2025",
+    "url": "https://arxiv.org/abs/2510.10232v2",
+    "eprint": "2510.10232v2",
+    "archiveprefix": "arXiv",
+    "note": "Preprint version"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2309.16797",
-    "url": "https://arxiv.org/abs/2309.16797",
-    "year": "2023",
-    "author": "Chrisantha Fernando and Dylan Banarse and Henryk Michalewski and Simon Osindero and Tim Rockt{\\\"a}schel",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "fernando2023promptbreeder",
     "title": "{Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution}",
-    "ENTRYTYPE": "misc",
-    "ID": "fernando2023promptbreeder"
+    "author": "Chrisantha Fernando and Dylan Banarse and Henryk Michalewski and Simon Osindero and Tim Rockt{\\\"a}schel",
+    "year": "2024",
+    "booktitle": "Proceedings of the 41st International Conference on Machine Learning",
+    "publisher": "PMLR",
+    "volume": "235",
+    "pages": "13481--13544",
+    "url": "https://proceedings.mlr.press/v235/fernando24a.html",
+    "eprint": "2309.16797",
+    "archiveprefix": "arXiv"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "cs/0309048",
-    "url": "https://arxiv.org/abs/cs/0309048",
-    "year": "2006",
-    "author": "Juergen Schmidhuber",
+    "ENTRYTYPE": "misc",
+    "ID": "schmidhuber2006godel",
     "title": "{Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements}",
-    "ENTRYTYPE": "misc",
-    "ID": "schmidhuber2006godel"
+    "author": "Juergen Schmidhuber",
+    "year": "2003",
+    "url": "https://arxiv.org/abs/cs/0309048",
+    "eprint": "cs/0309048",
+    "archiveprefix": "arXiv",
+    "note": "Preprint version"
   },
   {
-    "archiveprefix": "arXiv",
-    "eprint": "2607.12227",
-    "url": "https://arxiv.org/abs/2607.12227",
-    "year": "2026",
-    "author": "Yike Wang and Huaisheng Zhu and Zhengyu Hu and Yige Yuan and Zhengyu Chen and Shakti Senthil and Hannaneh Hajishirzi and Yulia Tsvetkov and Pradeep Dasigi and Teng Xiao",
-    "title": "{Rethinking the Evaluation of Harness Evolution for Agents}",
     "ENTRYTYPE": "misc",
-    "ID": "wang2026harnessevaluation"
+    "ID": "wang2026harnessevaluation",
+    "title": "{Rethinking the Evaluation of Harness Evolution for Agents}",
+    "author": "Yike Wang and Huaisheng Zhu and Zhengyu Hu and Yige Yuan and Zhengyu Chen and Shakti Senthil and Hannaneh Hajishirzi and Yulia Tsvetkov and Noah A. Smith and Pradeep Dasigi and Teng Xiao",
+    "year": "2026",
+    "url": "https://arxiv.org/abs/2607.12227v4",
+    "eprint": "2607.12227v4",
+    "archiveprefix": "arXiv",
+    "note": "Preprint version"
   },
   {
     "booktitle": "International Conference on Machine Learning",
@@ -814,14 +851,15 @@
     "ID": "kale2026monitoring"
   },
   {
-    "url": "https://arxiv.org/abs/2609.17817",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.17817",
-    "year": "2026",
-    "author": "Franziska Roesner and Tadayoshi Kohno",
-    "title": "{Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks}",
     "ENTRYTYPE": "misc",
-    "ID": "roesner2026trustingtrust"
+    "ID": "roesner2026trustingtrust",
+    "title": "{Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks}",
+    "author": "Franziska Roesner and Tadayoshi Kohno",
+    "year": "2026",
+    "eprint": "2609.17817",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.17817",
+    "note": "Preprint version"
   },
   {
     "booktitle": "International Conference on Learning Representations",
@@ -835,15 +873,16 @@
     "ID": "wang2026huxley"
   },
   {
-    "url": "https://arxiv.org/abs/2606.26294",
-    "primaryclass": "cs.LG",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.26294",
-    "year": "2026",
-    "author": "Alex Iacob and Andrej Jovanović and William F. Shen and Daniel Burkhardt and Meghdad Kurmanji and Nurbek Tastan and Lorenzo Sani and Niccolò Alberto Elia Venanzi and Jiayi Nie and Ambroise Odonnat and Zeyu Cao and Bill Marino and Xinchi Qiu and Rika Antonova and Nicholas D. Lane",
-    "title": "The Red Queen G\\\"odel Machine: Co-Evolving Agents and Their Evaluators",
     "ENTRYTYPE": "misc",
-    "ID": "iacob2026redqueen"
+    "ID": "iacob2026redqueen",
+    "title": "The Red Queen G\\\"odel Machine: Co-Evolving Agents and Their Evaluators",
+    "author": "Alex Iacob and Andrej Jovanović and William F. Shen and Daniel Burkhardt and Meghdad Kurmanji and Nurbek Tastan and Lorenzo Sani and Niccolò Alberto Elia Venanzi and Jiayi Nie and Ambroise Odonnat and Zeyu Cao and Bill Marino and Xinchi Qiu and Rika Antonova and Nicholas D. Lane",
+    "year": "2026",
+    "eprint": "2606.26294",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "url": "https://arxiv.org/abs/2606.26294",
+    "note": "Preprint version"
   },
   {
     "url": "https://proceedings.mlr.press/v235/huang24x.html",
@@ -859,14 +898,14 @@
     "ID": "huang2024trustllm"
   },
   {
-    "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
-    "month": "April",
-    "year": "2019",
-    "institution": "European Commission",
-    "author": "{High-Level Expert Group on Artificial Intelligence}",
-    "title": "Ethics Guidelines for Trustworthy {AI}",
     "ENTRYTYPE": "techreport",
-    "ID": "hleg2019ethics"
+    "ID": "hleg2019ethics",
+    "title": "Ethics Guidelines for Trustworthy {AI}",
+    "author": "{High-Level Expert Group on Artificial Intelligence}",
+    "institution": "European Commission",
+    "year": "2019",
+    "month": "apr",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
   },
   {
     "url": "https://intelligence.org/files/Corrigibility.pdf",
@@ -879,37 +918,40 @@
     "ID": "soares2015corrigibility"
   },
   {
-    "url": "https://arxiv.org/abs/2609.24838",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.24838",
-    "year": "2026",
-    "author": "Junde Wu and Jiayuan Zhu and Minghao Hu and Fenglin Liu and Jiazhen Pan",
+    "ENTRYTYPE": "misc",
+    "ID": "wu2026medrsirecursiveselfimprovementmedical",
     "title": "MedRSI: Recursive Self-Improvement for Medical Agents via Clinically Aligned Self-Evolution",
-    "ENTRYTYPE": "misc",
-    "ID": "wu2026medrsirecursiveselfimprovementmedical"
+    "author": "Junde Wu and Jiayuan Zhu and Minghao Hu and Fenglin Liu and Jiazhen Pan",
+    "year": "2026",
+    "eprint": "2609.24838",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2609.24838",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.02786",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.02786",
-    "year": "2026",
-    "author": "Qinghua Mao and Wanying Qu and Dadi Guo and Leitao Yuan and Qingyu Liu and Yu Li and Guanxu Chen and Yanwei Fu and Xi Lin and Xia Hu and Dongrui Liu",
+    "ENTRYTYPE": "misc",
+    "ID": "mao2026safeevolveharnesspolicycoevolutionagent",
     "title": "SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment",
-    "ENTRYTYPE": "misc",
-    "ID": "mao2026safeevolveharnesspolicycoevolutionagent"
+    "author": "Qinghua Mao and Wanying Qu and Dadi Guo and Leitao Yuan and Qingyu Liu and Yu Li and Guanxu Chen and Yanwei Fu and Xi Lin and Xia Hu and Dongrui Liu",
+    "year": "2026",
+    "eprint": "2609.02786",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2609.02786",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.36580",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.36580",
-    "year": "2026",
-    "author": "Yu Cheng and Yongkang Hu and Shuaijie Ma and Zhihang Lin and Weicheng Meng and Jingyang Qiao and Jiuan Zhou and Yushuo Zhang and Yihang Chen and Weilin Luo and Kun Shao and Dong Li and Zhizhong Zhang and Yuan Xie and Zhaoxia Yin",
-    "title": "SafeCoEvo: Co-Evolving Safety Harnesses and Guards for LLM Agents at Test-Time",
     "ENTRYTYPE": "misc",
-    "ID": "cheng2026safecoevocoevolvingsafetyharnesses"
+    "ID": "cheng2026safecoevocoevolvingsafetyharnesses",
+    "title": "SafeCoEvo: Co-Evolving Safety Harnesses and Guards for LLM Agents at Test-Time",
+    "author": "Yu Cheng and Yongkang Hu and Shuaijie Ma and Zhihang Lin and Weicheng Meng and Jingyang Qiao and Jiuan Zhou and Yushuo Zhang and Yihang Chen and Weilin Luo and Kun Shao and Dong Li and Zhizhong Zhang and Yuan Xie and Zhaoxia Yin",
+    "year": "2026",
+    "eprint": "2609.36580",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2609.36580",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2609.17817",
@@ -944,14 +986,15 @@
     "ID": "chen2026harnessfix"
   },
   {
-    "url": "https://arxiv.org/abs/2609.40111",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.40111",
-    "year": "2026",
-    "author": "Zhu, Kunlun and Ye, Xuyan and Li, Yibo and Qian, Cheng and Li, Beibin and Ji, Heng",
-    "title": "{Agent Error Dataset: Scaling 50,000 Error--Diagnosis Pairs for Failure Analysis and Error-Aware Post-Training}",
     "ENTRYTYPE": "misc",
-    "ID": "zhu2026aed"
+    "ID": "zhu2026aed",
+    "title": "{Agent Error Dataset: Scaling 50,000 Error--Diagnosis Pairs for Failure Analysis and Error-Aware Post-Training}",
+    "author": "Zhu, Kunlun and Ye, Xuyan and Li, Yibo and Qian, Cheng and Li, Beibin and Ji, Heng",
+    "year": "2026",
+    "eprint": "2609.40111",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.40111",
+    "note": "Preprint version"
   },
   {
     "publisher": "PMLR",
@@ -982,14 +1025,18 @@
     "ID": "ma2026dover"
   },
   {
-    "url": "https://arxiv.org/abs/2602.02475",
-    "archiveprefix": "arXiv",
-    "eprint": "2602.02475",
-    "year": "2026",
-    "author": "Barke, Shraddha and Goyal, Arnav and Khare, Alind and Singh, Avaljot and Nath, Suman and Bansal, Chetan",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "barke2026agentrx",
     "title": "{AgentRx: Diagnosing AI Agent Failures from Execution Trajectories}",
-    "ENTRYTYPE": "misc",
-    "ID": "barke2026agentrx"
+    "author": "Barke, Shraddha and Goyal, Arnav and Khare, Alind and Singh, Avaljot and Nath, Suman and Bansal, Chetan",
+    "year": "2026",
+    "eprint": "2602.02475",
+    "archiveprefix": "arXiv",
+    "url": "https://aclanthology.org/2026.findings-emnlp.598/",
+    "doi": "10.18653/2026.findings-emnlp.598",
+    "pages": "12610--12639",
+    "publisher": "Association for Computational Linguistics",
+    "booktitle": "Findings of the Association for Computational Linguistics: EMNLP 2026"
   },
   {
     "url": "https://aclanthology.org/2026.acl-long.912",
@@ -1003,44 +1050,48 @@
     "ID": "chen2026traceelephant"
   },
   {
-    "url": "https://arxiv.org/abs/2604.05485",
-    "archiveprefix": "arXiv",
-    "eprint": "2604.05485",
-    "year": "2026",
-    "author": "Nian, Yi and Yuan, Aojie and Zhang, Haiyue and Li, Jiate and Li, Li and Hu, Xiyang and Wei, Hua and Xiao, Xiongye and Xiao, Chaowei and Zhao, Yue",
+    "ENTRYTYPE": "misc",
+    "ID": "nian2026auditable",
     "title": "{Auditable Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "nian2026auditable"
+    "author": "Nian, Yi and Yuan, Aojie and Zhang, Haiyue and Li, Jiate and Li, Li and Hu, Xiyang and Wei, Hua and Xiao, Xiongye and Xiao, Chaowei and Zhao, Yue",
+    "year": "2026",
+    "eprint": "2604.05485",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2604.05485",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2606.16769",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.16769",
-    "year": "2026",
-    "author": "Zhang, Tianyi and Qi, Zhonghao",
+    "ENTRYTYPE": "misc",
+    "ID": "zhang2026skilltolora",
     "title": "{Skill-to-LoRA: From Using Skills to Learning Behaviors for Token-Efficient LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhang2026skilltolora"
-  },
-  {
-    "url": "https://arxiv.org/abs/2604.25850",
-    "archiveprefix": "arXiv",
-    "eprint": "2604.25850",
+    "author": "Zhang, Tianyi and Qi, Zhonghao",
     "year": "2026",
-    "author": "Lin, Jiahang and Liu, Shichun and Pan, Chengjun and Lin, Lizhi and Dou, Shihan and Xi, Zhiheng and Huang, Xuanjing and Yan, Hang and Han, Zhenhua and Gui, Tao and Jiang, Yu-Gang",
-    "title": "{Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses}",
-    "ENTRYTYPE": "misc",
-    "ID": "lin2026ahe"
+    "eprint": "2606.16769",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2606.16769",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2503.11926",
-    "archiveprefix": "arXiv",
-    "eprint": "2503.11926",
-    "year": "2025",
-    "author": "Baker, Bowen and Huizinga, Joost and Gao, Leo and Dou, Zehao and Guan, Melody Y. and Madry, Aleksander and Zaremba, Wojciech and Pachocki, Jakub and Farhi, David",
-    "title": "{Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation}",
     "ENTRYTYPE": "misc",
-    "ID": "baker2025monitoring"
+    "ID": "lin2026ahe",
+    "title": "{Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses}",
+    "author": "Lin, Jiahang and Liu, Shichun and Pan, Chengjun and Lin, Lizhi and Dou, Shihan and Xi, Zhiheng and Huang, Xuanjing and Yan, Hang and Han, Zhenhua and Gui, Tao and Jiang, Yu-Gang",
+    "year": "2026",
+    "eprint": "2604.25850",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2604.25850",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "baker2025monitoring",
+    "title": "{Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation}",
+    "author": "Baker, Bowen and Huizinga, Joost and Gao, Leo and Dou, Zehao and Guan, Melody Y. and Madry, Aleksander and Zaremba, Wojciech and Pachocki, Jakub and Farhi, David",
+    "year": "2025",
+    "eprint": "2503.11926",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2503.11926",
+    "note": "Preprint version"
   },
   {
     "publisher": "PMLR",
@@ -1057,14 +1108,15 @@
     "ID": "guan2025monitorability"
   },
   {
-    "url": "https://arxiv.org/abs/2606.26057",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.26057",
-    "year": "2026",
-    "author": "Dobrin, Seth and Chmiel, {\\L}ukasz",
-    "title": "{The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems}",
     "ENTRYTYPE": "misc",
-    "ID": "dobrin2026kernel"
+    "ID": "dobrin2026kernel",
+    "title": "{The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems}",
+    "author": "Dobrin, Seth and Chmiel, {\\L}ukasz",
+    "year": "2026",
+    "eprint": "2606.26057",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2606.26057",
+    "note": "Preprint version"
   },
   {
     "publisher": "PMLR",
@@ -1098,24 +1150,28 @@
     "ID": "orseau2016interruptible"
   },
   {
-    "url": "https://arxiv.org/abs/2001.00973",
-    "archiveprefix": "arXiv",
-    "eprint": "2001.00973",
-    "year": "2020",
-    "author": "Raji, Inioluwa Deborah and Smart, Andrew and White, Rebecca N. and Mitchell, Margaret and Gebru, Timnit and Hutchinson, Ben and Smith-Loud, Jamila and Theron, Daniel and Barnes, Parker",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "raji2020accountability",
     "title": "{Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing}",
-    "ENTRYTYPE": "misc",
-    "ID": "raji2020accountability"
+    "author": "Raji, Inioluwa Deborah and Smart, Andrew and White, Rebecca N. and Mitchell, Margaret and Gebru, Timnit and Hutchinson, Ben and Smith-Loud, Jamila and Theron, Daniel and Barnes, Parker",
+    "year": "2020",
+    "eprint": "2001.00973",
+    "archiveprefix": "arXiv",
+    "url": "https://doi.org/10.1145/3351095.3372873",
+    "doi": "10.1145/3351095.3372873",
+    "booktitle": "Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency",
+    "publisher": "Association for Computing Machinery"
   },
   {
-    "url": "https://arxiv.org/abs/2403.10462",
-    "archiveprefix": "arXiv",
-    "eprint": "2403.10462",
-    "year": "2024",
-    "author": "Clymer, Joshua and Gabrieli, Nick and Krueger, David and Larsen, Thomas",
-    "title": "{Safety Cases: How to Justify the Safety of Advanced AI Systems}",
     "ENTRYTYPE": "misc",
-    "ID": "clymer2024safetycases"
+    "ID": "clymer2024safetycases",
+    "title": "{Safety Cases: How to Justify the Safety of Advanced AI Systems}",
+    "author": "Clymer, Joshua and Gabrieli, Nick and Krueger, David and Larsen, Thomas",
+    "year": "2024",
+    "eprint": "2403.10462",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2403.10462",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/1810.03993",
@@ -1224,24 +1280,26 @@
     "ID": "charakorn2026doctolora"
   },
   {
-    "url": "https://arxiv.org/abs/2606.06087",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.06087",
-    "year": "2026",
-    "author": "Aofan Yu and Chenyu Zhou and Tianyi Xu and Zihan Guo and Rong Shan and Zhihui Fu and Jun Wang and Weiwen Liu and Yong Yu and Weinan Zhang and Jianghao Lin",
-    "title": "{LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents}",
     "ENTRYTYPE": "misc",
-    "ID": "yu2026latentskill"
+    "ID": "yu2026latentskill",
+    "title": "{LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents}",
+    "author": "Aofan Yu and Chenyu Zhou and Tianyi Xu and Zihan Guo and Rong Shan and Zhihui Fu and Jun Wang and Weiwen Liu and Yong Yu and Weinan Zhang and Jianghao Lin",
+    "year": "2026",
+    "eprint": "2606.06087",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2606.06087",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2606.30015",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.30015",
-    "year": "2026",
-    "author": "Xuan Zhao and Haonan He and Qingyu Yang and Minglei Li and Jingqi Ye and Zelin Tan and Bo Wan and Peng Ye",
-    "title": "{Parametric Skills}",
     "ENTRYTYPE": "misc",
-    "ID": "zhao2026parametric"
+    "ID": "zhao2026parametric",
+    "title": "{Parametric Skills}",
+    "author": "Xuan Zhao and Haonan He and Qingyu Yang and Minglei Li and Zelin Tan and Bo Wan and Jingqi Ye and Chen Zhang and Shuyue Hu and Peng Ye",
+    "year": "2026",
+    "eprint": "2606.30015v2",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2606.30015v2",
+    "note": "Preprint version"
   },
   {
     "note": "Accepted at NeurIPS 2026; proceedings forthcoming",
@@ -1296,24 +1354,26 @@
     "ID": "zhu2025agentdebug"
   },
   {
-    "url": "https://arxiv.org/abs/2605.11946",
-    "archiveprefix": "arXiv",
-    "eprint": "2605.11946",
-    "year": "2026",
-    "author": "Xiaolin Zhou and Jinbo Liu and Li Li and Ryan A. Rossi and Xiyang Hu",
-    "title": "{Counterfactual Trace Auditing of LLM Agent Skills}",
     "ENTRYTYPE": "misc",
-    "ID": "zhou2026traceaudit"
+    "ID": "zhou2026traceaudit",
+    "title": "{Counterfactual Trace Auditing of LLM Agent Skills}",
+    "author": "Xiaolin Zhou and Jinbo Liu and Li Li and Ryan A. Rossi and Xiyang Hu",
+    "year": "2026",
+    "eprint": "2605.11946",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2605.11946",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2607.28568",
-    "archiveprefix": "arXiv",
-    "eprint": "2607.28568",
-    "year": "2026",
-    "author": "Junlin Yang and Che Jiang and Yu Fu and Tianwei Luo and Can Ren and Weizhi Wang and Kaikai Zhao and Hongyi Liu and Yuxin Zuo and Yuru Wang and Yuchen Fan and Kai Tian and Zhenzhao Yuan and Xiaojian Lin and Li Sheng and Rushi Qiang and Guoli Jia and Xingtai Lv and Ermo Hua and Dianqiao Lei and Youbang Sun and Ning Ding and Bowen Zhou and Kaiyan Zhang",
-    "title": "{Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering}",
     "ENTRYTYPE": "misc",
-    "ID": "yang2026frontis"
+    "ID": "yang2026frontis",
+    "title": "{Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering}",
+    "author": "Junlin Yang and Che Jiang and Yu Fu and Tianwei Luo and Can Ren and Weizhi Wang and Kaikai Zhao and Hongyi Liu and Yuxin Zuo and Yuru Wang and Yuchen Fan and Kai Tian and Zhenzhao Yuan and Xiaojian Lin and Li Sheng and Rushi Qiang and Guoli Jia and Xingtai Lv and Ermo Hua and Dianqiao Lei and Youbang Sun and Ning Ding and Bowen Zhou and Kaiyan Zhang",
+    "year": "2026",
+    "eprint": "2607.28568",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2607.28568",
+    "note": "Preprint version"
   },
   {
     "archiveprefix": "arXiv",
@@ -1847,17 +1907,16 @@
     "ID": "tice2025noise"
   },
   {
-    "year": "2025",
-    "volume": "38, Main Conference",
-    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html",
-    "title": "{Why Do Multi-Agent LLM Systems Fail?}",
-    "publisher": "Curran Associates, Inc.",
-    "pages": "",
-    "doi": "10.52202/085713-4082",
-    "booktitle": "Advances in Neural Information Processing Systems",
-    "author": "Cemri, Mert and Pan, Melissa Z and Yang, Shuyi and Agrawal, Lakshya A and Chopra, Bhavya and Tiwari, Rishabh and Keutzer, Kurt and Parameswaran, Aditya and Klein, Dan and Ramchandran, Kannan and Zaharia, Matei A and Gonzalez, Joseph and Stoica, Ion",
     "ENTRYTYPE": "inproceedings",
-    "ID": "cemri2025mast"
+    "ID": "cemri2025mast",
+    "author": "Cemri, Mert and Pan, Melissa Z and Yang, Shuyi and Agrawal, Lakshya A and Chopra, Bhavya and Tiwari, Rishabh and Keutzer, Kurt and Parameswaran, Aditya and Klein, Dan and Ramchandran, Kannan and Zaharia, Matei A and Gonzalez, Joseph and Stoica, Ion",
+    "booktitle": "Advances in Neural Information Processing Systems",
+    "doi": "10.52202/085713-4082",
+    "publisher": "Curran Associates, Inc.",
+    "title": "{Why Do Multi-Agent LLM Systems Fail?}",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html",
+    "volume": "38, Main Conference",
+    "year": "2025"
   },
   {
     "year": "2025",
@@ -2145,75 +2204,83 @@
     "ID": "bailey2026latentobfuscation"
   },
   {
-    "url": "https://arxiv.org/abs/2411.15114",
-    "archiveprefix": "arXiv",
-    "eprint": "2411.15114",
-    "year": "2024",
-    "author": "Wijk, Hjalmar and Lin, Tao and Becker, Joel and Jawhar, Sami and Parikh, Neev and Broadley, Thomas and Chan, Lawrence and Chen, Michael and Clymer, Josh and Dhyani, Jai and Ericheva, Elena and Garcia, Katharyn and Goodrich, Brian and Jurkovic, Nikola and Karnofsky, Holden and Kinniment, Megan and Lajko, Aron and Nix, Seraphina and Sato, Lucas and Saunders, William and Taran, Maksym and West, Ben and Barnes, Elizabeth",
+    "ENTRYTYPE": "misc",
+    "ID": "wijk2024rebench",
     "title": "{RE-Bench: Evaluating frontier AI R\\&D capabilities of language model agents against human experts}",
-    "ENTRYTYPE": "misc",
-    "ID": "wijk2024rebench"
-  },
-  {
-    "url": "https://arxiv.org/abs/2603.08640",
-    "archiveprefix": "arXiv",
-    "eprint": "2603.08640",
-    "year": "2026",
-    "author": "Rank, Ben and Bhatnagar, Hardik and Prabhu, Ameya and Eisenberg, Shira and Nguyen, Karina and Bethge, Matthias and Andriushchenko, Maksym",
-    "title": "{PostTrainBench: Can LLM Agents Automate LLM Post-Training?}",
-    "ENTRYTYPE": "misc",
-    "ID": "rank2026posttrainbench"
-  },
-  {
-    "url": "https://arxiv.org/abs/2607.25886",
-    "archiveprefix": "arXiv",
-    "eprint": "2607.25886",
-    "year": "2026",
-    "author": "Meng, Fanqing and Du, Lingxiao and Chen, Qiguang and Zhao, Ziqi and Lu, Haocheng and Hu, Mengkang and Shieh, Michael Qizhe",
-    "title": "{RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement}",
-    "ENTRYTYPE": "misc",
-    "ID": "meng2026rsibench"
-  },
-  {
-    "url": "https://arxiv.org/abs/2406.13352",
-    "archiveprefix": "arXiv",
-    "eprint": "2406.13352",
+    "author": "Wijk, Hjalmar and Lin, Tao and Becker, Joel and Jawhar, Sami and Parikh, Neev and Broadley, Thomas and Chan, Lawrence and Chen, Michael and Clymer, Josh and Dhyani, Jai and Ericheva, Elena and Garcia, Katharyn and Goodrich, Brian and Jurkovic, Nikola and Karnofsky, Holden and Kinniment, Megan and Lajko, Aron and Nix, Seraphina and Sato, Lucas and Saunders, William and Taran, Maksym and West, Ben and Barnes, Elizabeth",
     "year": "2024",
-    "author": "Debenedetti, Edoardo and Zhang, Jie and Balunovi{\\'c}, Mislav and Beurer-Kellner, Luca and Fischer, Marc and Tram{\\`e}r, Florian",
+    "eprint": "2411.15114",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2411.15114",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "rank2026posttrainbench",
+    "title": "{PostTrainBench: Can LLM Agents Automate LLM Post-Training?}",
+    "author": "Rank, Ben and Bhatnagar, Hardik and Prabhu, Ameya and Eisenberg, Shira and Nguyen, Karina and Bethge, Matthias and Andriushchenko, Maksym",
+    "year": "2026",
+    "eprint": "2603.08640",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2603.08640",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "meng2026rsibench",
+    "title": "{RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement}",
+    "author": "Meng, Fanqing and Du, Lingxiao and Chen, Qiguang and Zhao, Ziqi and Lu, Haocheng and Hu, Mengkang and Shieh, Michael Qizhe",
+    "year": "2026",
+    "eprint": "2607.25886",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2607.25886",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "debenedetti2024agentdojo",
     "title": "{AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "debenedetti2024agentdojo"
+    "author": "Debenedetti, Edoardo and Zhang, Jie and Balunovi{\\'c}, Mislav and Beurer-Kellner, Luca and Fischer, Marc and Tram{\\`e}r, Florian",
+    "year": "2024",
+    "eprint": "2406.13352",
+    "archiveprefix": "arXiv",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/97091a5177d8dc64b1da8bf3e1f6fb54-Abstract-Datasets_and_Benchmarks_Track.html",
+    "booktitle": "Advances in Neural Information Processing Systems"
   },
   {
-    "url": "https://arxiv.org/abs/2606.08106",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.08106",
-    "year": "2026",
-    "author": "Shawn, Zayx",
+    "ENTRYTYPE": "misc",
+    "ID": "shawn2026pace",
     "title": "{PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "shawn2026pace"
-  },
-  {
-    "url": "https://arxiv.org/abs/2211.09110",
-    "archiveprefix": "arXiv",
-    "eprint": "2211.09110",
-    "year": "2022",
-    "author": "Liang, Percy and Bommasani, Rishi and Lee, Tony and Tsipras, Dimitris and Soylu, Dilara and Yasunaga, Michihiro and Zhang, Yian and Narayanan, Deepak and Wu, Yuhuai and Kumar, Ananya and Newman, Benjamin and Yuan, Binhang and Yan, Bobby and Zhang, Ce and Cosgrove, Christian and Manning, Christopher D. and Ré, Christopher and Acosta-Navas, Diana and Hudson, Drew A. and Zelikman, Eric and Durmus, Esin and Ladhak, Faisal and Rong, Frieda and Ren, Hongyu and Yao, Huaxiu and Wang, Jue and Santhanam, Keshav and Orr, Laurel and Zheng, Lucia and Yuksekgonul, Mert and Suzgun, Mirac and Kim, Nathan and Guha, Neel and Chatterji, Niladri and Khattab, Omar and Henderson, Peter and Huang, Qian and Chi, Ryan and Xie, Sang Michael and Santurkar, Shibani and Ganguli, Surya and Hashimoto, Tatsunori and Icard, Thomas and Zhang, Tianyi and Chaudhary, Vishrav and Wang, William and Li, Xuechen and Mai, Yifan and Zhang, Yuhui and Koreeda, Yuta",
-    "title": "{Holistic Evaluation of Language Models}",
-    "ENTRYTYPE": "misc",
-    "ID": "liang2022holistic"
-  },
-  {
-    "url": "https://arxiv.org/abs/2609.19656",
-    "primaryclass": "cs.IR",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.19656",
+    "author": "Shawn, Zayx",
     "year": "2026",
-    "author": "Sangam Lee and Wonjae Lee and Sunghwan Kim and Deogyong Kim and Jaehoon Kim and Daye Nam and SeongKu Kang and Dongha Lee",
-    "title": "Self-Evolving Search Index",
+    "eprint": "2606.08106",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2606.08106",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "article",
+    "ID": "liang2022holistic",
+    "title": "{Holistic Evaluation of Language Models}",
+    "author": "Percy Liang and Rishi Bommasani and Tony Lee and Dimitris Tsipras and Dilara Soylu and Michihiro Yasunaga and Yian Zhang and Deepak Narayanan and Yuhuai Wu and Ananya Kumar and Benjamin Newman and Binhang Yuan and Bobby Yan and Ce Zhang and Christian Alexander Cosgrove and Christopher D. Manning and Christopher Ré and Diana Acosta-Navas and Drew Arad Hudson and Eric Zelikman and Esin Durmus and Faisal Ladhak and Frieda Rong and Hongyu Ren and Huaxiu Yao and Jue Wang and Keshav Santhanam and Laurel Orr and Lucia Zheng and Mert Yuksekgonul and Mirac Suzgun and Nathan Kim and Neel Guha and Niladri S. Chatterji and Omar Khattab and Peter Henderson and Qian Huang and Ryan Andrew Chi and Sang Michael Xie and Shibani Santurkar and Surya Ganguli and Tatsunori Hashimoto and Thomas Icard and Tianyi Zhang and Vishrav Chaudhary and William Wang and Xuechen Li and Yifan Mai and Yuhui Zhang and Yuta Koreeda",
+    "year": "2023",
+    "eprint": "2211.09110",
+    "archiveprefix": "arXiv",
+    "url": "https://openreview.net/forum?id=iO4LZibEqW",
+    "journal": "Transactions on Machine Learning Research",
+    "issn": "2835-8856"
+  },
+  {
     "ENTRYTYPE": "misc",
-    "ID": "lee2026selfevolvingsearchindex"
+    "ID": "lee2026selfevolvingsearchindex",
+    "title": "Self-Evolving Search Index",
+    "author": "Sangam Lee and Wonjae Lee and Sunghwan Kim and Deogyong Kim and Jaehoon Kim and Daye Nam and SeongKu Kang and Dongha Lee",
+    "year": "2026",
+    "eprint": "2609.19656",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.IR",
+    "url": "https://arxiv.org/abs/2609.19656",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2603.03293",
@@ -2227,17 +2294,19 @@
     "ID": "li2026sesearchselfevolvingsearchagent"
   },
   {
-    "howpublished": "arXiv preprint arXiv:1607.00133",
-    "url": "https://arxiv.org/abs/1607.00133",
-    "doi": "10.1145/2976749.2978318",
-    "primaryclass": "stat.ML",
-    "archiveprefix": "arXiv",
-    "eprint": "1607.00133",
-    "year": "2016",
-    "author": "Mart{\\'i}n Abadi and Andy Chu and Ian Goodfellow and H. Brendan McMahan and Ilya Mironov and Kunal Talwar and Li Zhang",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "abadi2016deeplearningdifferentialprivacy",
     "title": "{Deep Learning with Differential Privacy}",
-    "ENTRYTYPE": "misc",
-    "ID": "abadi2016deeplearningdifferentialprivacy"
+    "author": "Mart{\\'i}n Abadi and Andy Chu and Ian Goodfellow and H. Brendan McMahan and Ilya Mironov and Kunal Talwar and Li Zhang",
+    "year": "2016",
+    "eprint": "1607.00133",
+    "archiveprefix": "arXiv",
+    "primaryclass": "stat.ML",
+    "doi": "10.1145/2976749.2978318",
+    "url": "https://doi.org/10.1145/2976749.2978318",
+    "howpublished": "arXiv preprint arXiv:1607.00133",
+    "booktitle": "Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications Security",
+    "pages": "308--318"
   },
   {
     "howpublished": "arXiv preprint arXiv:2012.07805",
@@ -2290,16 +2359,20 @@
     "ID": "dwork2014foundations"
   },
   {
-    "howpublished": "arXiv preprint arXiv:1908.04734",
-    "url": "https://arxiv.org/abs/1908.04734",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "1908.04734",
-    "year": "2021",
-    "author": "Tom Everitt and Marcus Hutter and Ramana Kumar and Victoria Krakovna",
+    "ENTRYTYPE": "article",
+    "ID": "everitt2021rewardtamperingproblemssolutions",
     "title": "{Reward Tampering Problems and Solutions in Reinforcement Learning: A Causal Influence Diagram Perspective}",
-    "ENTRYTYPE": "misc",
-    "ID": "everitt2021rewardtamperingproblemssolutions"
+    "author": "Tom Everitt and Marcus Hutter and Ramana Kumar and Victoria Krakovna",
+    "year": "2021",
+    "eprint": "1908.04734",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://doi.org/10.1007/s11229-021-03141-4",
+    "journal": "Synthese",
+    "volume": "198",
+    "number": "Suppl. 27",
+    "pages": "6435--6467",
+    "doi": "10.1007/s11229-021-03141-4"
   },
   {
     "howpublished": "arXiv preprint arXiv:2202.03460",
@@ -2520,16 +2593,16 @@
     "ID": "wang2026oeppoisoningselfevolvingllm"
   },
   {
-    "howpublished": "arXiv preprint arXiv:2608.16551",
-    "url": "https://arxiv.org/abs/2608.16551",
-    "primaryclass": "cs.CR",
-    "archiveprefix": "arXiv",
-    "eprint": "2608.16551",
-    "year": "2026",
-    "author": "Wenjie Wang and Wenhe Si and Xinyue Xu and Yue Xu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "wang2026rememberrevealprivacyawarememory",
     "title": "{What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "wang2026rememberrevealprivacyawarememory"
+    "author": "Wenjie Wang and Wenhe Si and Xinyue Xu and Yue Xu",
+    "year": "2026",
+    "eprint": "2608.16551",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CR",
+    "url": "https://neurips.cc/virtual/2026/poster/149905",
+    "booktitle": "Conference on Neural Information Processing Systems"
   },
   {
     "howpublished": "arXiv preprint arXiv:2603.02983",
@@ -2582,16 +2655,18 @@
     "ID": "xiang2026agentslearnyoubenchmarking"
   },
   {
-    "howpublished": "arXiv preprint arXiv:2505.16831",
-    "url": "https://arxiv.org/abs/2505.16831",
-    "primaryclass": "cs.CL",
-    "archiveprefix": "arXiv",
-    "eprint": "2505.16831",
-    "year": "2026",
-    "author": "Xiaoyu Xu and Xiang Yue and Yang Liu and Qingqing Ye and Huadi Zheng and Peizhao Hu and Minxin Du and Haibo Hu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "xu2026unlearningisntdeletioninvestigating",
     "title": "{Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs}",
-    "ENTRYTYPE": "misc",
-    "ID": "xu2026unlearningisntdeletioninvestigating"
+    "author": "Xiaoyu Xu and Xiang Yue and Yang Liu and Qingqing Ye and Huadi Zheng and Peizhao Hu and Minxin Du and Haibo Hu",
+    "year": "2026",
+    "eprint": "2505.16831",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "url": "https://proceedings.mlr.press/v306/xu26cd.html",
+    "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+    "volume": "306",
+    "pages": "142657--142704"
   },
   {
     "howpublished": "arXiv preprint arXiv:2602.15654",
@@ -2642,16 +2717,16 @@
     "ID": "zheng2026benchshieldformalmodelbackedinstrumentation"
   },
   {
-    "howpublished": "arXiv preprint arXiv:2609.30383",
-    "url": "https://arxiv.org/abs/2609.30383",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.30383",
-    "year": "2026",
-    "author": "Zihao Zhu and Siwei Lyu and Adel Bibi and Baoyuan Wu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "zhu2026stealthapartharmtogether",
     "title": "{Stealth Apart, Harm Together: Skill Cascading Attacks on Skill-Based Agent Systems}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhu2026stealthapartharmtogether"
+    "author": "Zihao Zhu and Siwei Lyu and Adel Bibi and Baoyuan Wu",
+    "year": "2026",
+    "eprint": "2609.30383",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://neurips.cc/virtual/2026/poster/150659",
+    "booktitle": "Conference on Neural Information Processing Systems"
   },
   {
     "url": "https://arxiv.org/abs/2412.01951",
@@ -2688,14 +2763,15 @@
     "ID": "alemohammad2024mad"
   },
   {
-    "url": "https://arxiv.org/abs/2404.01413",
-    "archiveprefix": "arXiv",
-    "eprint": "2404.01413",
-    "year": "2024",
-    "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion\nby Accumulating Real and Synthetic Data",
-    "author": "Gerstgrasser, Matthias and Schaeffer, Rylan and Dey, Apratim and\nRafailov, Rafael and Sleight, Henry and Hughes, John and\nKorbak, Tomasz and Agrawal, Rajashree and Pai, Dhruv and\nGromov, Andrey and Roberts, Daniel A. and Yang, Diyi and\nDonoho, David L. and Koyejo, Sanmi",
     "ENTRYTYPE": "misc",
-    "ID": "gerstgrasser2024accumulating"
+    "ID": "gerstgrasser2024accumulating",
+    "author": "Gerstgrasser, Matthias and Schaeffer, Rylan and Dey, Apratim and Rafailov, Rafael and Sleight, Henry and Hughes, John and Korbak, Tomasz and Agrawal, Rajashree and Pai, Dhruv and Gromov, Andrey and Roberts, Daniel A. and Yang, Diyi and Donoho, David L. and Koyejo, Sanmi",
+    "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+    "year": "2024",
+    "eprint": "2404.01413",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2404.01413",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2412.17646",
@@ -2720,15 +2796,15 @@
     "ID": "cheng2026contextualdrag"
   },
   {
-    "url": "https://arxiv.org/abs/2407.05013",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2407.05013",
-    "year": "2024",
-    "author": "Ting Wu and Xuefeng Li and Pengfei Liu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "wu2024reversal",
     "title": "{Progress or Regress? Self-Improvement Reversal in Post-training}",
-    "ENTRYTYPE": "misc",
-    "ID": "wu2024reversal"
+    "author": "Ting Wu and Xuefeng Li and Pengfei Liu",
+    "year": "2025",
+    "eprint": "2407.05013",
+    "archiveprefix": "arXiv",
+    "url": "https://iclr.cc/virtual/2025/poster/29657",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
     "url": "https://arxiv.org/abs/2605.10663",
@@ -2753,15 +2829,15 @@
     "ID": "skalse2022rewardhacking"
   },
   {
-    "url": "https://arxiv.org/abs/2605.20744",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2605.20744",
-    "year": "2026",
-    "author": "Amit Roth and Ankur Samanta and Matan Halevy and Yoav Levine and Yonathan Efroni",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "roth2026hackverifiable",
     "title": "{Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale}",
-    "ENTRYTYPE": "misc",
-    "ID": "roth2026hackverifiable"
+    "author": "Amit Roth and Ankur Samanta and Matan Halevy and Yoav Levine and Yonathan Efroni",
+    "year": "2026",
+    "eprint": "2605.20744",
+    "archiveprefix": "arXiv",
+    "url": "https://neurips.cc/virtual/2026/poster/139815",
+    "booktitle": "Conference on Neural Information Processing Systems"
   },
   {
     "url": "https://arxiv.org/abs/2601.14525",
@@ -2797,15 +2873,15 @@
     "ID": "liu2026informationgain"
   },
   {
-    "url": "https://arxiv.org/abs/2608.19760",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2608.19760",
-    "year": "2026",
-    "author": "Haiyue Zhang",
-    "title": "{Credit Without Ground Truth: Auditing Step-Level Credit Assignment in LLM Agents Against Executed Replay}",
     "ENTRYTYPE": "misc",
-    "ID": "zhang2026credit"
+    "ID": "zhang2026credit",
+    "title": "Credit Without Ground Truth: Claim-Matched Evaluation of Step-Level Credit with Finite Executed Replay",
+    "author": "Haiyue Zhang",
+    "year": "2026",
+    "eprint": "2608.19760v3",
+    "archiveprefix": "arXiv",
+    "note": "Preprint",
+    "url": "https://arxiv.org/abs/2608.19760v3"
   },
   {
     "url": "https://arxiv.org/abs/2608.02636",
@@ -2897,15 +2973,15 @@
     "ID": "shao2026protocolvalidity"
   },
   {
-    "url": "https://arxiv.org/abs/2604.24955",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2604.24955",
-    "year": "2026",
-    "author": "Xinming Tu and Tianze Wang and  Yingzhou and  Lu and Kexin Huang and Yuanhao Qu and Sara Mostafavi",
-    "title": "{Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks}",
     "ENTRYTYPE": "misc",
-    "ID": "tu2026benchguard"
+    "ID": "tu2026benchguard",
+    "title": "{Who Guards the Benchmarks? Automated Auditing of LLM Agent Benchmarks}",
+    "author": "Xinming Tu and Tianze Wang and Yingzhou Lu and Kexin Huang and Yuanhao Qu and Sara Mostafavi",
+    "year": "2026",
+    "eprint": "2604.24955",
+    "archiveprefix": "arXiv",
+    "note": "Preprint",
+    "url": "https://arxiv.org/abs/2604.24955"
   },
   {
     "url": "https://arxiv.org/abs/2605.26079",
@@ -3143,15 +3219,15 @@
     "ID": "drayson2025detection"
   },
   {
-    "url": "https://arxiv.org/abs/2510.16657",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2510.16657",
-    "year": "2025",
-    "author": "Bingji Yi and Qiyuan Liu and Yuwei Cheng and Haifeng Xu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "yi2025escapingcollapse",
     "title": "{Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence}",
-    "ENTRYTYPE": "misc",
-    "ID": "yi2025escapingcollapse"
+    "author": "Bingji Yi and Qiyuan Liu and Yuwei Cheng and Haifeng Xu",
+    "year": "2026",
+    "eprint": "2510.16657",
+    "archiveprefix": "arXiv",
+    "url": "https://iclr.cc/virtual/2026/poster/10006538",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
     "url": "https://arxiv.org/abs/2605.20914",
@@ -3199,15 +3275,15 @@
     "ID": "zhang2026selaur"
   },
   {
-    "url": "https://arxiv.org/abs/2510.04618",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2510.04618",
-    "year": "2025",
-    "author": "Qizheng Zhang and Changran Hu and Shubhangi Upasani and Boyuan Ma and Fenglu Hong and Vamsidhar Kamanuru and Jay Rainton and Chen Wu and Mengmeng Ji and Hanchen Li and Urmish Thakker and James Zou and Kunle Olukotun",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "zhang2025ace",
     "title": "{Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhang2025ace"
+    "author": "Qizheng Zhang and Changran Hu and Shubhangi Upasani and Boyuan Ma and Fenglu Hong and Vamsidhar Kamanuru and Jay Rainton and Chen Wu and Mengmeng Ji and Hanchen Li and Urmish Thakker and James Y. Zou and Kunle Olukotun",
+    "year": "2026",
+    "eprint": "2510.04618",
+    "archiveprefix": "arXiv",
+    "url": "https://iclr.cc/virtual/2026/poster/10008343",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
     "url": "https://arxiv.org/abs/2603.18620",
@@ -3243,15 +3319,15 @@
     "ID": "novikov2025alphaevolve"
   },
   {
-    "url": "https://arxiv.org/abs/2608.05466",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2608.05466",
-    "year": "2026",
-    "author": "Zhongzhi Li and Yucheng Shi and Zongxia Li and Ruhan Wang and Anhao Li and Zixun Huang and Junyao Yang and Lei Ke and Ninghao Liu and Haitao Mi and Leowei Liang",
-    "title": "{Recursive Synthesis for Long-Horizon Terminal Tasks}",
     "ENTRYTYPE": "misc",
-    "ID": "li2026rst"
+    "ID": "li2026rst",
+    "title": "{Recursive Synthesis for Long-Horizon Terminal Tasks}",
+    "author": "Zhongzhi Li and Yucheng Shi and Zongxia Li and Ruhan Wang and Anhao Li and Jiaxi Li and Junyao Yang and Lei Ke and Zixun Huang and Yu Wang and Jingyuan Huang and Ninghao Liu and Haitao Mi and Leowei Liang",
+    "year": "2026",
+    "eprint": "2608.05466v4",
+    "archiveprefix": "arXiv",
+    "note": "Preprint",
+    "url": "https://arxiv.org/abs/2608.05466v4"
   },
   {
     "url": "https://arxiv.org/abs/1504.04909",
@@ -3277,37 +3353,37 @@
     "ID": "pugh2016qualitydiversity"
   },
   {
-    "url": "https://arxiv.org/abs/2606.06473",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2606.06473",
-    "year": "2026",
-    "author": "Shangheng Du and Xiangchao Yan and Jinxin Shi and Zongsheng Cao and Shiyang Feng and Zichen Liang and Boyuan Sun and Tianshuo Peng and Yifan Zhou and Xin Li and Jie Zhou and Liang He and Bo Zhang and Lei Bai",
+    "ENTRYTYPE": "misc",
+    "ID": "du2026mlevolve",
     "title": "{MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery}",
-    "ENTRYTYPE": "misc",
-    "ID": "du2026mlevolve"
+    "author": "Shangheng Du and Xiangchao Yan and Jinxin Shi and Zongsheng Cao and Shiyang Feng and Zichen Liang and Boyuan Sun and Xu Guo and Tianshuo Peng and Yifan Zhou and Jie Hou and Xin Li and Jie Zhou and Liang He and Bo Zhang and Lei Bai",
+    "year": "2026",
+    "eprint": "2606.06473v2",
+    "archiveprefix": "arXiv",
+    "note": "Preprint",
+    "url": "https://arxiv.org/abs/2606.06473v2"
   },
   {
-    "url": "https://arxiv.org/abs/2605.23904",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2605.23904",
-    "year": "2026",
-    "author": "Yifan Yang and Ziyang Gong and Weiquan Huang and Qihao Yang and Ziwei Zhou and Zisu Huang and Yan Li and Xuemei Gao and Qi Dai and Bei Liu and Kai Qiu and Yuqing Yang and Dongdong Chen and Xue Yang and Chong Luo",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "yang2026skillopt",
     "title": "{SkillOpt: Executive Strategy for Self-Evolving Agent Skills}",
-    "ENTRYTYPE": "misc",
-    "ID": "yang2026skillopt"
+    "author": "Yifan Yang and Ziyang Gong and Weiquan Huang and Qihao Yang and Ziwei Zhou and Zisu Huang and Yan Li and Xuemei Gao and Qi Dai and Bei Liu and Kai Qiu and Yuqing Yang and Dongdong Chen and Xue Yang and Chong Luo",
+    "year": "2026",
+    "eprint": "2605.23904",
+    "archiveprefix": "arXiv",
+    "url": "https://neurips.cc/virtual/2026/poster/151264",
+    "booktitle": "Conference on Neural Information Processing Systems"
   },
   {
-    "url": "https://arxiv.org/abs/2605.29668",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2605.29668",
-    "year": "2026",
-    "author": "Johannes Moll and Jean-Philippe Corbeil and Jiazhen Pan and Martin Hadamitzky and Daniel Rueckert and Lisa Adams and Keno Bressem",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "moll2026grasp",
     "title": "{GRASP: Gated Regression-Aware Skill Proposer for Self-Improving LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "moll2026grasp"
+    "author": "Johannes Moll and Jean-Philippe Corbeil and Jiazhen Pan and Martin Hadamitzky and Daniel Rueckert and Lisa C. Adams and Keno Bressem",
+    "year": "2026",
+    "eprint": "2605.29668",
+    "archiveprefix": "arXiv",
+    "url": "https://aclanthology.org/2026.emnlp-main.452/",
+    "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
   },
   {
     "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/871ac99fdc5282d0301934d23945ebaa-Abstract-Conference.html",
@@ -3330,37 +3406,37 @@
     "ID": "dhuliawala2023cove"
   },
   {
-    "url": "https://arxiv.org/abs/2305.11738",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2305.11738",
-    "year": "2023",
-    "author": "Zhibin Gou and Zhihong Shao and Yeyun Gong and Yelong Shen and Yujiu Yang and Nan Duan and Weizhu Chen",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "gou2023critic",
     "title": "{CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing}",
-    "ENTRYTYPE": "misc",
-    "ID": "gou2023critic"
+    "author": "Zhibin Gou and Zhihong Shao and Yeyun Gong and Yelong Shen and Yujiu Yang and Nan Duan and Weizhu Chen",
+    "year": "2024",
+    "eprint": "2305.11738",
+    "archiveprefix": "arXiv",
+    "url": "https://iclr.cc/virtual/2024/poster/18586",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
-    "url": "https://arxiv.org/abs/2506.11442",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2506.11442",
-    "year": "2025",
-    "author": "Yiyang Jin and Kunzhao Xu and Hang Li and Xueting Han and Yanmin Zhou and Cheng Li and Jing Bai",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "jin2025reveal",
     "title": "{ReVeal: Self-Evolving Code Agents via Reliable Self-Verification}",
-    "ENTRYTYPE": "misc",
-    "ID": "jin2025reveal"
+    "author": "Yiyang Jin and Kunzhao Xu and Hang Li and Xueting Han and Yanmin Zhou and Cheng Li and Jing Bai",
+    "year": "2026",
+    "eprint": "2506.11442",
+    "archiveprefix": "arXiv",
+    "url": "https://iclr.cc/virtual/2026/poster/10007284",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
-    "url": "https://arxiv.org/abs/2305.20050",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2305.20050",
-    "year": "2023",
-    "author": "Hunter Lightman and Vineet Kosaraju and Yura Burda and Harri Edwards and Bowen Baker and Teddy Lee and Jan Leike and John Schulman and Ilya Sutskever and Karl Cobbe",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "lightman2023processsupervision",
     "title": "{Let's Verify Step by Step}",
-    "ENTRYTYPE": "misc",
-    "ID": "lightman2023processsupervision"
+    "author": "Hunter Lightman and Vineet Kosaraju and Yuri Burda and Harrison Edwards and Bowen Baker and Teddy Lee and Jan Leike and John Schulman and Ilya Sutskever and Karl Cobbe",
+    "year": "2024",
+    "eprint": "2305.20050",
+    "archiveprefix": "arXiv",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/aca97732e30bcf1303bc22ac3924fd16-Abstract-Conference.html",
+    "booktitle": "International Conference on Learning Representations"
   },
   {
     "url": "https://arxiv.org/abs/2501.04519",
@@ -3385,26 +3461,26 @@
     "ID": "hosseini2024vstar"
   },
   {
-    "url": "https://arxiv.org/abs/2605.30290",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2605.30290",
-    "year": "2026",
-    "author": "Chen Henry Wu and Aditi Raghunathan",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "wu2026stv",
     "title": "{Self-Trained Verification for Training- and Test-Time Self-Improvement}",
-    "ENTRYTYPE": "misc",
-    "ID": "wu2026stv"
+    "author": "Chen Wu and Aditi Raghunathan",
+    "year": "2026",
+    "eprint": "2605.30290",
+    "archiveprefix": "arXiv",
+    "url": "https://neurips.cc/virtual/2026/poster/153533",
+    "booktitle": "Conference on Neural Information Processing Systems"
   },
   {
-    "url": "https://arxiv.org/abs/2601.15808",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2601.15808",
-    "year": "2026",
-    "author": "Yuxuan Wan and Tianqing Fang and Zaitang Li and Yintong Huo and Wenxuan Wang and Haitao Mi and Dong Yu and Michael R. Lyu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "wan2026deepverifier",
     "title": "{Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification}",
-    "ENTRYTYPE": "misc",
-    "ID": "wan2026deepverifier"
+    "author": "Yuxuan Wan and Tianqing Fang and Zaitang Li and Yintong Huo and Wenxuan Wang and Haitao Mi and Dong Yu and Michael R. Lyu",
+    "year": "2026",
+    "eprint": "2601.15808",
+    "archiveprefix": "arXiv",
+    "url": "https://aclanthology.org/2026.findings-acl.1243/",
+    "booktitle": "Findings of the Association for Computational Linguistics: ACL 2026"
   },
   {
     "url": "https://proceedings.mlr.press/v267/prasad25a.html",
@@ -3420,15 +3496,15 @@
     "ID": "prasad2025scpo"
   },
   {
-    "url": "https://arxiv.org/abs/2604.01687",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "2604.01687",
-    "year": "2026",
-    "author": "Hanrong Zhang and Shicheng Fan and Henry Peng Zou and Yankai Chen and Zhenting Wang and Jiayu Zhou and Chengze Li and Wei-Chieh Huang and Yifei Yao and Kening Zheng and  Xue and  Liu and Xiaoxiao Li and Philip S. Yu",
-    "title": "{CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification}",
     "ENTRYTYPE": "misc",
-    "ID": "zhang2026coevoskills"
+    "ID": "zhang2026coevoskills",
+    "title": "{CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification}",
+    "author": "Hanrong Zhang and Shicheng Fan and Henry Peng Zou and Yankai Chen and Zhenting Wang and Jiayu Zhou and Chengze Li and Wei-Chieh Huang and Yifei Yao and Kening Zheng and Xue Liu and Xiaoxiao Li and Philip S. Yu",
+    "year": "2026",
+    "eprint": "2604.01687",
+    "archiveprefix": "arXiv",
+    "note": "Preprint",
+    "url": "https://arxiv.org/abs/2604.01687"
   },
   {
     "url": "https://arxiv.org/abs/2606.28374",
@@ -3475,15 +3551,18 @@
     "ID": "liu2026autoresearch"
   },
   {
-    "url": "https://arxiv.org/abs/1112.5309",
-    "note": "Preprint",
-    "archiveprefix": "arXiv",
-    "eprint": "1112.5309",
-    "year": "2011",
-    "author": "Jürgen Schmidhuber",
+    "ENTRYTYPE": "article",
+    "ID": "schmidhuber2011powerplay",
     "title": "{POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem}",
-    "ENTRYTYPE": "misc",
-    "ID": "schmidhuber2011powerplay"
+    "author": "Jürgen Schmidhuber",
+    "year": "2013",
+    "eprint": "1112.5309",
+    "archiveprefix": "arXiv",
+    "url": "https://doi.org/10.3389/fpsyg.2013.00313",
+    "journal": "Frontiers in Psychology",
+    "volume": "4",
+    "pages": "313",
+    "doi": "10.3389/fpsyg.2013.00313"
   },
   {
     "url": "https://arxiv.org/abs/2606.09498",
@@ -3684,18 +3763,18 @@
     "ID": "shi2026anchor"
   },
   {
-    "url": "https://aclanthology.org/2025.acl-long.1227/",
-    "doi": "10.18653/v1/2025.acl-long.1227",
-    "pages": "25241--25260",
-    "publisher": "Association for Computational Linguistics",
-    "address": "Vienna, Austria",
-    "month": "July",
-    "year": "2025",
-    "booktitle": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-    "author": "Wang, Bo and He, Weiyi and Zeng, Shenglai and Xiang, Zhen and Xing, Yue and Tang, Jiliang and He, Pengfei",
-    "title": "Unveiling Privacy Risks in {LLM} Agent Memory",
     "ENTRYTYPE": "inproceedings",
-    "ID": "wang2025agentmemoryprivacy"
+    "ID": "wang2025agentmemoryprivacy",
+    "title": "Unveiling Privacy Risks in {LLM} Agent Memory",
+    "author": "Wang, Bo and He, Weiyi and Zeng, Shenglai and Xiang, Zhen and Xing, Yue and Tang, Jiliang and He, Pengfei",
+    "booktitle": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "year": "2025",
+    "month": "jul",
+    "address": "Vienna, Austria",
+    "publisher": "Association for Computational Linguistics",
+    "pages": "25241--25260",
+    "doi": "10.18653/v1/2025.acl-long.1227",
+    "url": "https://aclanthology.org/2025.acl-long.1227/"
   },
   {
     "url": "https://arxiv.org/abs/2609.28614",
@@ -3745,48 +3824,53 @@
     "ID": "yue2025reasoningcapacity"
   },
   {
-    "url": "https://arxiv.org/abs/2609.31186",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.31186",
-    "year": "2026",
-    "author": "Chang Gong and Jingping Bi and Di Yao and Ran Cheng and Yaodong Yang and Kaile Wang and Xinjian Liang and Chao Xiang and Ruijie Guo",
+    "ENTRYTYPE": "misc",
+    "ID": "gong2026evolutionarysafetyrecursiveselfimproving",
     "title": "Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation",
-    "ENTRYTYPE": "misc",
-    "ID": "gong2026evolutionarysafetyrecursiveselfimproving"
+    "author": "Chang Gong and Jingping Bi and Di Yao and Ran Cheng and Yaodong Yang and Kaile Wang and Xinjian Liang and Chao Xiang and Ruijie Guo",
+    "year": "2026",
+    "eprint": "2609.31186",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2609.31186",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.00093",
-    "primaryclass": "cs.CR",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.00093",
-    "year": "2026",
-    "author": "Jiahao Chen and Zhou Feng and Oubo Ma and Yichen Yan and Ruixiao Lin and Hangtao Zhang and Linkang Du and Hengyu An and Yong Yang and Jun Liu and Junhao Li and Naen Xu and Chunyi Zhou and Yuan Su and Zehao Jin and Qianli Ma and Leyi Qi and Yiming Wang and Zhe Ma and Yuwen Pu and Mengyao Du and Yuanyi Song and Enhao Huang and Zhihui Fu and Jun Wang and Jinfeng Li and Yuefeng Chen and Hui Xue and Yiming Li and Tianyu Du and Shouling Ji",
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026safetyselfevolvingagentssurvey",
     "title": "Safety in Self-Evolving Agents: A Survey",
-    "ENTRYTYPE": "misc",
-    "ID": "chen2026safetyselfevolvingagentssurvey"
-  },
-  {
-    "url": "https://arxiv.org/abs/2609.32862",
-    "primaryclass": "cs.RO",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.32862",
+    "author": "Jiahao Chen and Zhou Feng and Oubo Ma and Yichen Yan and Ruixiao Lin and Hangtao Zhang and Linkang Du and Hengyu An and Yong Yang and Jun Liu and Junhao Li and Naen Xu and Chunyi Zhou and Yuan Su and Zehao Jin and Qianli Ma and Leyi Qi and Yiming Wang and Zhe Ma and Yuwen Pu and Mengyao Du and Yuanyi Song and Enhao Huang and Zhihui Fu and Jun Wang and Jinfeng Li and Yuefeng Chen and Hui Xue and Yiming Li and Tianyu Du and Shouling Ji",
     "year": "2026",
-    "author": "Jingsong Liang and Shuhao Liao and Shizhe Zhang and Diyuan Hou and Yuxin Cai and Xinjian Deng and Chengyang He and Wenhui Huang and Runjia Tan and Zhidong Wang and Lan Yu and Xuesong Tian and Guillaume Sartoretti and Jie Luo and Yao Mu and Wenjun Wu and Wanhua Li and Chen Lv",
-    "title": "RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents",
-    "ENTRYTYPE": "misc",
-    "ID": "liang2026robofoundrysystemaspolicyevolutionselflearning"
+    "eprint": "2610.00093",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CR",
+    "url": "https://arxiv.org/abs/2610.00093",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2404.16019",
-    "primaryclass": "cs.CL",
-    "archiveprefix": "arXiv",
-    "eprint": "2404.16019",
-    "year": "2024",
-    "author": "Hannah Rose Kirk and Alexander Whitefield and Paul Röttger and Andrew Bean and Katerina Margatina and Juan Ciro and Rafael Mosquera and Max Bartolo and Adina Williams and He He and Bertie Vidgen and Scott A. Hale",
-    "title": "The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models",
     "ENTRYTYPE": "misc",
-    "ID": "kirk2024prism"
+    "ID": "liang2026robofoundrysystemaspolicyevolutionselflearning",
+    "title": "RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents",
+    "author": "Jingsong Liang and Shuhao Liao and Shizhe Zhang and Diyuan Hou and Yuxin Cai and Xinjian Deng and Chengyang He and Wenhui Huang and Runjia Tan and Zhidong Wang and Lan Yu and Xuesong Tian and Guillaume Sartoretti and Jie Luo and Yao Mu and Wenjun Wu and Wanhua Li and Chen Lv",
+    "year": "2026",
+    "eprint": "2609.32862",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.RO",
+    "url": "https://arxiv.org/abs/2609.32862",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "kirk2024prism",
+    "title": "The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models",
+    "author": "Hannah Rose Kirk and Alexander Whitefield and Paul Röttger and Andrew Bean and Katerina Margatina and Juan Ciro and Rafael Mosquera and Max Bartolo and Adina Williams and He He and Bertie Vidgen and Scott A. Hale",
+    "year": "2024",
+    "eprint": "2404.16019",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/be2e1b68b44f2419e19f6c35a1b8cf35-Abstract.html",
+    "booktitle": "Advances in Neural Information Processing Systems",
+    "volume": "37"
   },
   {
     "url": "https://proceedings.mlr.press/v80/hashimoto18a.html",
@@ -3802,15 +3886,15 @@
     "ID": "hashimoto2018fairness"
   },
   {
-    "url": "https://arxiv.org/abs/2601.05184",
-    "howpublished": "arXiv preprint arXiv:2601.05184",
-    "archiveprefix": "arXiv",
-    "eprint": "2601.05184",
-    "year": "2026",
-    "author": "Yaxuan Wang and Zhongteng Cai and Yujia Bao and Xueru Zhang and Yang Liu",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "wang2026selfconsuming",
     "title": "{Observations and Remedies for Large Language Model Bias in Self-Consuming Performative Loop}",
-    "ENTRYTYPE": "misc",
-    "ID": "wang2026selfconsuming"
+    "author": "Yaxuan Wang and Zhongteng Cai and Yujia Bao and Xueru Zhang and Yang Liu",
+    "year": "2026",
+    "eprint": "2601.05184",
+    "archiveprefix": "arXiv",
+    "url": "https://aclanthology.org/2026.acl-long.1561/",
+    "booktitle": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
   },
   {
     "url": "https://proceedings.mlr.press/v162/langosco22a.html",
@@ -3971,15 +4055,15 @@
     "ID": "qu2026she"
   },
   {
-    "url": "https://arxiv.org/abs/2509.26100",
-    "howpublished": "arXiv preprint arXiv:2509.26100",
-    "archiveprefix": "arXiv",
-    "eprint": "2509.26100",
-    "year": "2025",
-    "author": "Yixu Wang and Xin Wang and Yang Yao and Xinyuan Li and Xibang Yang and Yan Teng and Xingjun Ma and Yingchun Wang",
+    "ENTRYTYPE": "inproceedings",
+    "ID": "wang2025agenticeval",
     "title": "{AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models}",
-    "ENTRYTYPE": "misc",
-    "ID": "wang2025agenticeval"
+    "author": "Yixu Wang and Xin Wang and Yang Yao and Xinyuan Li and Xibang Yang and Yan Teng and Xingjun Ma and Yingchun Wang",
+    "year": "2026",
+    "eprint": "2509.26100",
+    "archiveprefix": "arXiv",
+    "url": "https://aclanthology.org/2026.findings-acl.727/",
+    "booktitle": "Findings of the Association for Computational Linguistics: ACL 2026"
   },
   {
     "url": "https://arxiv.org/abs/2408.02632",
@@ -4011,44 +4095,48 @@
     "ID": "zhang2025controllable"
   },
   {
-    "url": "https://arxiv.org/abs/2610.15055",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.15055",
-    "year": "2026",
-    "author": "Fangfei Li and Chenyang Zhao and Long Wang and Feng Tian and Lv Guo",
+    "ENTRYTYPE": "misc",
+    "ID": "li2026traceevolutionbench",
     "title": "{Trace Evolution Bench: Measuring Whether Agents Improve from Their Own Environment Traces}",
-    "ENTRYTYPE": "misc",
-    "ID": "li2026traceevolutionbench"
+    "author": "Fangfei Li and Chenyang Zhao and Long Wang and Feng Tian and Lv Guo",
+    "year": "2026",
+    "eprint": "2610.15055",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.15055",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.08902",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.08902",
-    "year": "2026",
-    "author": "Harman Singh and Anton Bakhtin and Rulin Shao and Gabriel Synnaeve and Ilia Kulikov and Rob Fergus and Sanjeev Arora and Kurt Keutzer and Jason Weston and Anuj Mahajan and Anirudh Goyal",
+    "ENTRYTYPE": "misc",
+    "ID": "singh2026agentplasticity",
     "title": "{Agent Plasticity: Measuring Self-Improvement Through Experience}",
-    "ENTRYTYPE": "misc",
-    "ID": "singh2026agentplasticity"
+    "author": "Harman Singh and Anton Bakhtin and Rulin Shao and Gabriel Synnaeve and Ilia Kulikov and Rob Fergus and Sanjeev Arora and Kurt Keutzer and Jason Weston and Anuj Mahajan and Anirudh Goyal",
+    "year": "2026",
+    "eprint": "2610.08902",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.08902",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.07935",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.07935",
-    "year": "2026",
-    "author": "Jingyu Zhang and Shruti Palaskar and Daniel Khashabi and Benjamin Van Durme and Leon A. Gatys and Joseph Yitan Cheng",
+    "ENTRYTYPE": "misc",
+    "ID": "zhang2026sigma",
     "title": "{SIGMA: Self-Improving Alignment Generalization from a Model Spec}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhang2026sigma"
+    "author": "Jingyu Zhang and Shruti Palaskar and Daniel Khashabi and Benjamin Van Durme and Leon A. Gatys and Joseph Yitan Cheng",
+    "year": "2026",
+    "eprint": "2610.07935",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.07935",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.35596",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.35596",
-    "year": "2026",
-    "author": "Saswat Das and Parvati Viswanathan and Daniel Donnelly and Chang Huang and Sahar Abdelnabi and Ferdinando Fioretto",
-    "title": "{SEABench: Benchmarking Endogenous Misalignment In Self-Evolving Agents}",
     "ENTRYTYPE": "misc",
-    "ID": "das2026seabench"
+    "ID": "das2026seabench",
+    "title": "{SEABench: Benchmarking Endogenous Misalignment In Self-Evolving Agents}",
+    "author": "Saswat Das and Parvati Viswanathan and Daniel Donnelly and Chang Huang and Sahar Abdelnabi and Ferdinando Fioretto",
+    "year": "2026",
+    "eprint": "2609.35596",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.35596",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2610.20845",
@@ -4061,84 +4149,92 @@
     "ID": "feng2026evolvingtogetherfailinga"
   },
   {
-    "url": "https://arxiv.org/abs/2609.24663",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.24663",
-    "year": "2026",
-    "author": "Hongqiang Lin and Chao Liu and Xiaofan Bai and Xuan Jin and Yuhong Li and Nenggan Zheng and Xipeng Cao",
+    "ENTRYTYPE": "misc",
+    "ID": "lin2026beyondendpointperformanc",
     "title": "{Beyond Endpoint Performance: Process-Level Evaluation of Self-Evolving Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "lin2026beyondendpointperformanc"
+    "author": "Hongqiang Lin and Chao Liu and Xiaofan Bai and Xuan Jin and Yuhong Li and Nenggan Zheng and Xipeng Cao",
+    "year": "2026",
+    "eprint": "2609.24663",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.24663",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.39102",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.39102",
-    "year": "2026",
-    "author": "Meijia Chen and Hao Li and Zheng Lu and Hongshan Lin and Junbai Tian and Yichen Liu and Zijun Tian and Yufan Zou and Shuhan Sun and Hanxin Chen and Zeyu Zhang and Weizhi Du and Yueting Li and Tianyu Shi and Alaa Khamis",
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026falsefrontiers",
     "title": "{False Frontiers: Diagnosing and Mitigating Co-Cheating in Self-Evolving Search Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "chen2026falsefrontiers"
+    "author": "Meijia Chen and Hao Li and Zheng Lu and Hongshan Lin and Junbai Tian and Yichen Liu and Zijun Tian and Yufan Zou and Shuhan Sun and Hanxin Chen and Zeyu Zhang and Weizhi Du and Yueting Li and Tianyu Shi and Alaa Khamis",
+    "year": "2026",
+    "eprint": "2609.39102",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.39102",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.32677",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.32677",
-    "year": "2026",
-    "author": "Ke Wang and Zijie Zhao and Zhiyi Yuan and Changlun Li",
+    "ENTRYTYPE": "misc",
+    "ID": "wang2026whenbettergetsworse",
     "title": "{When Better Gets Worse: Improvement Fidelity for Self-Improving Agents in Adaptive Worlds}",
-    "ENTRYTYPE": "misc",
-    "ID": "wang2026whenbettergetsworse"
+    "author": "Ke Wang and Zijie Zhao and Zhiyi Yuan and Changlun Li",
+    "year": "2026",
+    "eprint": "2609.32677",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.32677",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2608.01759",
-    "archiveprefix": "arXiv",
-    "eprint": "2608.01759",
-    "year": "2026",
-    "author": "Bingyu Yan and Xiaoming Zhang and Chaozhuo Li and Ziyi Zhou and Yirui Qi and Litian Zhang",
+    "ENTRYTYPE": "misc",
+    "ID": "yan2026benignaloneharmfultogeth",
     "title": "{Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "yan2026benignaloneharmfultogeth"
+    "author": "Bingyu Yan and Xiaoming Zhang and Chaozhuo Li and Ziyi Zhou and Yirui Qi and Litian Zhang",
+    "year": "2026",
+    "eprint": "2608.01759",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2608.01759",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2608.05563",
-    "archiveprefix": "arXiv",
-    "eprint": "2608.05563",
-    "year": "2026",
-    "author": "Jialuo Chen and Lingqi Jiang and Xinhao Deng and Xiaohu Du and Jianan Ma and Yunhao Feng and Yuqi Qing and Zhihao Yuan and Linkang Du and Jingyi Wang",
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026whenexperiencebecomesins",
     "title": "{When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems}",
-    "ENTRYTYPE": "misc",
-    "ID": "chen2026whenexperiencebecomesins"
+    "author": "Jialuo Chen and Lingqi Jiang and Xinhao Deng and Xiaohu Du and Jianan Ma and Yunhao Feng and Yuqi Qing and Zhihao Yuan and Linkang Du and Jingyi Wang",
+    "year": "2026",
+    "eprint": "2608.05563",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2608.05563",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.18052",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.18052",
-    "year": "2026",
-    "author": "Bofan Xie and Chaokun Wang and Guanchen Ge and Songyao Wang and Fang Niu and Hang Zhang and Wei Wang",
+    "ENTRYTYPE": "misc",
+    "ID": "xie2026canagentsforgetwhenasked",
     "title": "{Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "xie2026canagentsforgetwhenasked"
+    "author": "Bofan Xie and Chaokun Wang and Guanchen Ge and Songyao Wang and Fang Niu and Hang Zhang and Wei Wang",
+    "year": "2026",
+    "eprint": "2610.18052",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.18052",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.17659",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.17659",
-    "year": "2026",
-    "author": "Junkai Lin and Ge Xu and Zheng Xu and Junkai Chen and Xiangyuan Lan",
+    "ENTRYTYPE": "misc",
+    "ID": "lin2026canagentstrulyforgetexpl",
     "title": "{Can Agents Truly Forget? Explore Machine Unlearning for LLM Agents}",
-    "ENTRYTYPE": "misc",
-    "ID": "lin2026canagentstrulyforgetexpl"
+    "author": "Junkai Lin and Ge Xu and Zheng Xu and Junkai Chen and Xiangyuan Lan",
+    "year": "2026",
+    "eprint": "2610.17659",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.17659",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.17763",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.17763",
-    "year": "2026",
-    "author": "Yufeng Li and Sheng Yao and Peng Zeng and Dezhang Kong and Shi Lin and Changting Lin and Xun Wang and Meng Han",
-    "title": "{Memory Echo in Single-Agent Long-Term Memory: Lifecycle Evaluation and Provenance-Guided Mitigation}",
     "ENTRYTYPE": "misc",
-    "ID": "li2026memoryechoinsingleagentl"
+    "ID": "li2026memoryechoinsingleagentl",
+    "title": "{Memory Echo in Single-Agent Long-Term Memory: Lifecycle Evaluation and Provenance-Guided Mitigation}",
+    "author": "Yufeng Li and Sheng Yao and Peng Zeng and Dezhang Kong and Shi Lin and Changting Lin and Xun Wang and Meng Han",
+    "year": "2026",
+    "eprint": "2610.17763",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.17763",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2610.21040",
@@ -4151,24 +4247,26 @@
     "ID": "dai2026recursiverewardimproveme"
   },
   {
-    "url": "https://arxiv.org/abs/2610.19591",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.19591",
-    "year": "2026",
-    "author": "Carson Eisenach and Robert Joseph George and Vincent Quenneville-Belair and Kate Gwimm and Dean Foster",
-    "title": "{L3M: A Verifiable Harness and Runtime for Self-Extending and Self-Improving Agents}",
     "ENTRYTYPE": "misc",
-    "ID": "eisenach2026l3m"
+    "ID": "eisenach2026l3m",
+    "title": "{L3M: A Verifiable Harness and Runtime for Self-Extending and Self-Improving Agents}",
+    "author": "Carson Eisenach and Robert Joseph George and Vincent Quenneville-Belair and Kate Gwimm and Dean Foster",
+    "year": "2026",
+    "eprint": "2610.19591",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.19591",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.13406",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.13406",
-    "year": "2026",
-    "author": "Hongyao Tang and Yi Ma and Pengyi Li and Yifu Yuan",
-    "title": "{Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement}",
     "ENTRYTYPE": "misc",
-    "ID": "tang2026generalizedagentiteratio"
+    "ID": "tang2026generalizedagentiteratio",
+    "title": "{Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement}",
+    "author": "Hongyao Tang and Yi Ma and Pengyi Li and Yifu Yuan",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2609.13406v2",
+    "eprint": "2609.13406v2",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.13406v2"
   },
   {
     "url": "https://arxiv.org/abs/2610.16491",
@@ -4181,14 +4279,15 @@
     "ID": "xu2026draftingagentsnotjusttok"
   },
   {
-    "url": "https://arxiv.org/abs/2610.12176",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.12176",
-    "year": "2026",
-    "author": "Hyunin Lee and Jinglue Xu and Jeffrey Seely and Donghyun Lee and Somayeh Sojoudi and Matei Zaharia and Yujin Tang",
-    "title": "{Recursive Self-Improvement through Multi-Agent Self-Supervision}",
     "ENTRYTYPE": "misc",
-    "ID": "lee2026recursiveselfimprovement"
+    "ID": "lee2026recursiveselfimprovement",
+    "title": "{Recursive Self-Improvement through Multi-Agent Self-Supervision}",
+    "author": "Hyunin Lee and Jinglue Xu and Jeffrey Seely and Donghyun Lee and Somayeh Sojoudi and Matei Zaharia and Yujin Tang",
+    "year": "2026",
+    "eprint": "2610.12176",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.12176",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2610.13025",
@@ -4201,64 +4300,70 @@
     "ID": "xu2026evo"
   },
   {
-    "url": "https://arxiv.org/abs/2610.15150",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.15150",
-    "year": "2026",
-    "author": "Weichen Yu and Lesly Miculicich and Bhavana Dalvi Mishra and Jiefeng Chen and Shuo Li and Matt Fredrikson and Tomas Pfister and Long T. Le",
+    "ENTRYTYPE": "misc",
+    "ID": "yu2026harmonyharness",
     "title": "{Harmony Harness: Multi-Objective Self-Evolution of Agent Harnesses}",
-    "ENTRYTYPE": "misc",
-    "ID": "yu2026harmonyharness"
+    "author": "Weichen Yu and Lesly Miculicich and Bhavana Dalvi Mishra and Jiefeng Chen and Shuo Li and Matt Fredrikson and Tomas Pfister and Long T. Le",
+    "year": "2026",
+    "eprint": "2610.15150",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.15150",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.11655",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.11655",
-    "year": "2026",
-    "author": "Yuan Tian and Bing Hu and Hao Wang and Binghang Lu and Fang Wu",
+    "ENTRYTYPE": "misc",
+    "ID": "tian2026harnessevolutionhitsacei",
     "title": "{Harness Evolution Hits a Ceiling: When Weight Training Should Begin}",
-    "ENTRYTYPE": "misc",
-    "ID": "tian2026harnessevolutionhitsacei"
+    "author": "Yuan Tian and Bing Hu and Hao Wang and Binghang Lu and Fang Wu",
+    "year": "2026",
+    "eprint": "2610.11655",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.11655",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.10611",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.10611",
-    "year": "2026",
-    "author": "Chien-Ping Lu",
+    "ENTRYTYPE": "misc",
+    "ID": "lu2026verificationandselfimpro",
     "title": "{Verification and Self-Improvement in Agentic AI: Foundations and Limits}",
-    "ENTRYTYPE": "misc",
-    "ID": "lu2026verificationandselfimpro"
+    "author": "Chien-Ping Lu",
+    "year": "2026",
+    "eprint": "2610.10611",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.10611",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2609.06396",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.06396",
-    "year": "2026",
-    "author": "Zihan Tan and Leixin Sun and Zitong Shi and Yitao Liu and Jiajun Wu and Nathaniel Brooks and Jiaru Qian and Xiaoran Shang and Suyuan Huang and Yi Ding and Yangxu Liao and Mukai Li and Qiushi Sun and Shudong Liu and Xuankun Rong and Xiaohang Yu and Zhuo Chen and Hejia Geng and Chenxin Li and Aozhou Wang and Zengji Tu and Robert Tang and Yuxin Zhan and Eric Jiang and Yuxin Wu and Jianqing Zhang and Xiao Liang and Fang Wu and Haochi Zhang and Alexander Marlow and Guancheng Wan",
+    "ENTRYTYPE": "misc",
+    "ID": "tan2026metarsirsi2",
     "title": "{MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves}",
-    "ENTRYTYPE": "misc",
-    "ID": "tan2026metarsirsi2"
+    "author": "Zihan Tan and Leixin Sun and Zitong Shi and Yitao Liu and Jiajun Wu and Nathaniel Brooks and Jiaru Qian and Xiaoran Shang and Suyuan Huang and Yi Ding and Yangxu Liao and Mukai Li and Qiushi Sun and Shudong Liu and Xuankun Rong and Xiaohang Yu and Zhuo Chen and Hejia Geng and Chenxin Li and Aozhou Wang and Zengji Tu and Robert Tang and Yuxin Zhan and Eric Jiang and Yuxin Wu and Jianqing Zhang and Xiao Liang and Fang Wu and Haochi Zhang and Alexander Marlow and Guancheng Wan",
+    "year": "2026",
+    "eprint": "2609.06396",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.06396",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2607.28829",
-    "archiveprefix": "arXiv",
-    "eprint": "2607.28829",
-    "year": "2026",
-    "author": "Zihao Ding and Jun Huang and Liang Dong",
+    "ENTRYTYPE": "misc",
+    "ID": "ding2026whenunlearningfails",
     "title": "{When Unlearning Fails: Reliable Data Deletion under Post-Training in Agent Networks}",
-    "ENTRYTYPE": "misc",
-    "ID": "ding2026whenunlearningfails"
+    "author": "Zihao Ding and Jun Huang and Liang Dong",
+    "year": "2026",
+    "eprint": "2607.28829",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2607.28829",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.08761",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.08761",
-    "year": "2026",
-    "author": "Zewei Zhou and Rachel Luo and Yulong Cao and Chaowei Xiao and Chensheng Peng and Boyi Li and Thomas Tian and Zheng Lian and Yan Wang and Jiaqi Ma and Boris Ivanovic and Marco Pavone and Wenhao Ding",
-    "title": "{VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning}",
     "ENTRYTYPE": "misc",
-    "ID": "zhou2026verifine"
+    "ID": "zhou2026verifine",
+    "title": "{VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning}",
+    "author": "Zewei Zhou and Rachel Luo and Yulong Cao and Chaowei Xiao and Chensheng Peng and Boyi Li and Thomas Tian and Zheng Lian and Yan Wang and Jiaqi Ma and Boris Ivanovic and Marco Pavone and Wenhao Ding",
+    "year": "2026",
+    "eprint": "2610.08761",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.08761",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2610.14828",
@@ -4271,72 +4376,78 @@
     "ID": "liu2026evocowork"
   },
   {
-    "url": "https://arxiv.org/abs/2610.21055",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.21055",
-    "year": "2026",
-    "author": "Yufa Zhou and Yichen Wang and Jiakun Fan and Ziqi Shu and Zhichao Liu and Anru R. Zhang and Neiwen Ling and Zijun Wei",
+    "ENTRYTYPE": "misc",
+    "ID": "zhou2026athanor",
     "title": "{Athanor: An Agent-Native System for Autonomous Post-Training Research}",
-    "ENTRYTYPE": "misc",
-    "ID": "zhou2026athanor"
+    "author": "Yufa Zhou and Yichen Wang and Jiakun Fan and Ziqi Shu and Zhichao Liu and Anru R. Zhang and Neiwen Ling and Zijun Wei",
+    "year": "2026",
+    "eprint": "2610.21055",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.21055",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.20665",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.20665",
-    "year": "2026",
-    "author": "Ningxin Pan and Hanyu Li and Yeqing Shen and Ning Ding and Yehui Tang and Wentao Zhang",
+    "ENTRYTYPE": "misc",
+    "ID": "pan2026theworldwontwait",
     "title": "{The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock}",
-    "ENTRYTYPE": "misc",
-    "ID": "pan2026theworldwontwait"
+    "author": "Ningxin Pan and Hanyu Li and Yeqing Shen and Ning Ding and Yehui Tang and Wentao Zhang",
+    "year": "2026",
+    "eprint": "2610.20665",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.20665",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.20845",
-    "doi": "10.48550/arXiv.2610.20845",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.20845",
-    "year": "2026",
-    "author": "Feng, Yujie and Wang, Xiaobin and Yang, Jinluan\nand Shi, Xiaonan and Xie, Pengjun and Yu, Philip S.\nand Wu, Xiaoming and Ye, Jieping",
+    "ENTRYTYPE": "misc",
+    "ID": "feng2026evolvingtogether",
     "title": "{Evolving Together, Failing Apart}: The Skill-Policy Co-evolution Trap in Self-Improving Agents",
-    "ENTRYTYPE": "misc",
-    "ID": "feng2026evolvingtogether"
-  },
-  {
-    "url": "https://arxiv.org/abs/2610.16491",
-    "doi": "10.48550/arXiv.2610.16491",
-    "primaryclass": "cs.LG",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.16491",
+    "author": "Feng, Yujie and Wang, Xiaobin and Yang, Jinluan and Shi, Xiaonan and Xie, Pengjun and Yu, Philip S. and Wu, Xiaoming and Ye, Jieping",
     "year": "2026",
-    "author": "Xu, Xin and Cheng, Ke and Wang, Hao and Huang, Yangru\nand Xiao, Yanghao and Chen, Zhichao and Zhong, Zhisheng\nand Liu, Xun and Li, Yi and Li, Qian and Lv, Haibin\nand Zhang, Jun and Jiang, Jie and Lin, Zhouchen",
-    "title": "Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems",
-    "ENTRYTYPE": "misc",
-    "ID": "xu2026drafting"
-  },
-  {
-    "url": "https://arxiv.org/abs/2610.21040",
-    "doi": "10.48550/arXiv.2610.21040",
+    "eprint": "2610.20845",
+    "archiveprefix": "arXiv",
     "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.21040",
-    "year": "2026",
-    "author": "Dai, Wei and Liu, Qianchu and Qin, Guanghui and Han, Xing\nand Naumann, Tristan and Liang, Paul Pu and Zhang, Sheng",
-    "title": "Recursive Reward Improvement via Adversarial Meta-Prompt Evolution",
-    "ENTRYTYPE": "misc",
-    "ID": "dai2026recursivereward"
+    "doi": "10.48550/arXiv.2610.20845",
+    "url": "https://arxiv.org/abs/2610.20845",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2610.13025",
-    "doi": "10.48550/arXiv.2610.13025",
-    "primaryclass": "cs.CL",
-    "archiveprefix": "arXiv",
-    "eprint": "2610.13025",
-    "year": "2026",
-    "author": "Xu, Chejian and Zhang, Shujian and Zhou, Wenxuan\nand Lambert, John and Chen, Beck and Li, Bo\nand Hard, Andrew and Mathews, Rajiv",
-    "title": "{Evo$^2$}: Evolving the Evolver through Weight-Harness Co-Evolution",
     "ENTRYTYPE": "misc",
-    "ID": "xu2026evo2"
+    "ID": "xu2026drafting",
+    "title": "Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems",
+    "author": "Xu, Xin and Cheng, Ke and Wang, Hao and Huang, Yangru and Xiao, Yanghao and Chen, Zhichao and Zhong, Zhisheng and Liu, Xun and Li, Yi and Li, Qian and Lv, Haibin and Zhang, Jun and Jiang, Jie and Lin, Zhouchen",
+    "year": "2026",
+    "eprint": "2610.16491",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "doi": "10.48550/arXiv.2610.16491",
+    "url": "https://arxiv.org/abs/2610.16491",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "dai2026recursivereward",
+    "title": "Recursive Reward Improvement via Adversarial Meta-Prompt Evolution",
+    "author": "Dai, Wei and Liu, Qianchu and Qin, Guanghui and Han, Xing and Naumann, Tristan and Liang, Paul Pu and Zhang, Sheng",
+    "year": "2026",
+    "eprint": "2610.21040",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "doi": "10.48550/arXiv.2610.21040",
+    "url": "https://arxiv.org/abs/2610.21040",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "xu2026evo2",
+    "title": "{Evo$^2$}: Evolving the Evolver through Weight-Harness Co-Evolution",
+    "author": "Xu, Chejian and Zhang, Shujian and Zhou, Wenxuan and Lambert, John and Chen, Beck and Li, Bo and Hard, Andrew and Mathews, Rajiv",
+    "year": "2026",
+    "eprint": "2610.13025",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "doi": "10.48550/arXiv.2610.13025",
+    "url": "https://arxiv.org/abs/2610.13025",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2610.08902",
@@ -4351,24 +4462,26 @@
     "ID": "singh2026plasticity"
   },
   {
-    "url": "https://arxiv.org/abs/2603.05872",
-    "archiveprefix": "arXiv",
-    "eprint": "2603.05872",
-    "year": "2026",
-    "author": "Zonghao Ying and Haowen Dai and Tianyuan Zhang and Yisong Xiao and Quanchen Zou and Aishan Liu and Jian Yang and Yaodong Yang and Xianglong Liu",
-    "title": "{Evolving Deception: When Agents Evolve, Deception Wins}",
     "ENTRYTYPE": "misc",
-    "ID": "ying2026evolvingdeception"
+    "ID": "ying2026evolvingdeception",
+    "title": "{Evolving Deception: When Agents Evolve, Deception Wins}",
+    "author": "Zonghao Ying and Haowen Dai and Tianyuan Zhang and Yisong Xiao and Quanchen Zou and Aishan Liu and Jian Yang and Yaodong Yang and Xianglong Liu",
+    "year": "2026",
+    "eprint": "2603.05872",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2603.05872",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2607.10526",
-    "archiveprefix": "arXiv",
-    "eprint": "2607.10526",
-    "year": "2026",
-    "author": "Xutao Mao and Liangjie Zhao and Leyao Wang and Rui Qian and Qiang Huang and Wentao Wang and Bo Han and Xiang Zheng and Cong Wang",
-    "title": "{Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents}",
     "ENTRYTYPE": "misc",
-    "ID": "mao2026agentsremember"
+    "ID": "mao2026agentsremember",
+    "title": "{Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents}",
+    "author": "Xutao Mao and Liangjie Zhao and Leyao Wang and Rui Qian and Qiang Huang and Wentao Wang and Bo Han and Xiang Zheng and Cong Wang",
+    "year": "2026",
+    "eprint": "2607.10526",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2607.10526",
+    "note": "Preprint version"
   },
   {
     "url": "https://arxiv.org/abs/2508.17511",
@@ -4535,25 +4648,575 @@
     "ID": "hsu2024safelora"
   },
   {
-    "url": "https://arxiv.org/abs/2609.33180",
-    "primaryclass": "stat.ML",
-    "archiveprefix": "arXiv",
-    "eprint": "2609.33180",
-    "year": "2026",
-    "author": "Xiaojing Sun and Yuhan Zeng and Zihua She and Xiao Wang",
-    "title": "Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks",
     "ENTRYTYPE": "misc",
-    "ID": "sun2026reuse"
+    "ID": "sun2026reuse",
+    "title": "Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks",
+    "author": "Xiaojing Sun and Yuhan Zeng and Zihua She and Xiao Wang",
+    "year": "2026",
+    "eprint": "2609.33180",
+    "archiveprefix": "arXiv",
+    "primaryclass": "stat.ML",
+    "url": "https://arxiv.org/abs/2609.33180",
+    "note": "Preprint version"
   },
   {
-    "url": "https://arxiv.org/abs/2608.28363",
-    "primaryclass": "cs.AI",
-    "archiveprefix": "arXiv",
-    "eprint": "2608.28363",
-    "year": "2026",
-    "author": "Tanmay Sah and Dolly Sah and Harshul Jain and Tanya Sah",
-    "title": "{EvoUndo}: Recoverability-Constrained Self-Evolution for {LLM} Agent Harnesses",
     "ENTRYTYPE": "misc",
-    "ID": "sah2026evoundo"
+    "ID": "sah2026evoundo",
+    "title": "{EvoUndo}: Recoverability-Constrained Self-Evolution for {LLM} Agent Harnesses",
+    "author": "Tanmay Sah and Dolly Sah and Harshul Jain and Tanya Sah",
+    "year": "2026",
+    "eprint": "2608.28363",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2608.28363",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "cao2026detectiongap",
+    "title": "Blind to What They Can Fix: A Detection Gap in Self-Improving Agents",
+    "author": "Teng Cao and Yu Deng and Kristian Kersting",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.29807",
+    "eprint": "2611.29807",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.29807"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026coharl",
+    "title": "{CoHARL}: Co-Evolving Agent Policies and Executable Harnesses with Reinforcement Learning",
+    "author": "Jianwen Chen and Peng Xia and Kaide Zeng and Siwei Han and Zhen-Yu Zhang and Charles Fleming and Xinyu Ye and Huaxiu Yao",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.36469",
+    "eprint": "2610.36469",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.36469"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026contextparameter",
+    "title": "{COEVO}: Co-Evolving Context and Parameters for Recursive Self-Improvement",
+    "author": "Siwei Chen and Xinping Bao and Xinyu Cai and Yuan Cao and Wan Jiang and Shaohong Chen",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2609.33398",
+    "eprint": "2609.33398",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.33398"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026continuallearners",
+    "title": "Are Self-Evolving Agents Continual Learners?",
+    "author": "Chen, Xiaoyin and Huang, Yizheng and Xu, Yinglun and Zhao, Ziyun and McQuinn, Emmett and Liu, Julie and Yao, Hope",
+    "year": "2026",
+    "eprint": "2610.25858",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.25858",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "chen2026auditproduct",
+    "title": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",
+    "author": "Chen, Zihan and Zhu, Di and Zheng, Lei Nico",
+    "year": "2026",
+    "eprint": "2610.27610",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "url": "https://arxiv.org/abs/2610.27610",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "cheng2026tesearch",
+    "title": "Small but Mighty: Test Suites as Improvement Signals for Self-Evolving Agents",
+    "author": "Cheng, Yutong and Cheng, Wei and Yu, Wenchao and Zhou, Dawei and Chen, Haifeng",
+    "booktitle": "NeurIPS 2026 Workshop on Self-Evolving Diversity-Driven Search for Robust AI Systems (EvoRobust)",
+    "year": "2026",
+    "eprint": "2610.15964",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.15964",
+    "note": "Workshop paper; arXiv version used for the evidence audit"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "darzi2026rsibudget",
+    "title": "Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run",
+    "author": "Erfan Darzi and Sree Bhargavi Balija and Sheng He",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.29121",
+    "eprint": "2610.29121",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.29121"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "feurer2015autosklearn",
+    "author": "Feurer, Matthias and Klein, Aaron and Eggensperger, Katharina and Springenberg, Jost and Blum, Manuel and Hutter, Frank",
+    "title": "Efficient and Robust Automated Machine Learning",
+    "booktitle": "Advances in Neural Information Processing Systems",
+    "volume": "28",
+    "pages": "2962--2970",
+    "year": "2015",
+    "url": "https://papers.nips.cc/paper_files/paper/2015/hash/11d0e6287202fced83f79975ec59a3a6-Abstract.html"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "finn2017maml",
+    "author": "Finn, Chelsea and Abbeel, Pieter and Levine, Sergey",
+    "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+    "booktitle": "Proceedings of the 34th International Conference on Machine Learning",
+    "series": "Proceedings of Machine Learning Research",
+    "volume": "70",
+    "pages": "1126--1135",
+    "publisher": "PMLR",
+    "year": "2017",
+    "url": "https://proceedings.mlr.press/v70/finn17a.html"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "gao2026dualevolve",
+    "title": "{DualEvolve}: Dual-Level Self-Evolution of Mechanism and Orchestration for Recommendation",
+    "author": "Gao, Tianqi and Wang, Chenxu and Yang, Wenxuan and Mou, Yueqi and Tang, Biao and Liu, Ming and Yan, Peng",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.04439",
+    "eprint": "2611.04439",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.04439"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "gao2026trust",
+    "author": "Gao, Zihe and Qi, Zhengling and Cui, Yifan",
+    "title": "Trustworthy Recursive Self-Improvement with Statistical Guarantees",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.10787",
+    "url": "https://arxiv.org/abs/2611.10787v1"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "genoria2026enzymersi",
+    "title": "{EnzymeRSI}: A Dual-Loop Recursive Self-Improvement System for Enzyme Design",
+    "author": "{Genoria AI Team} and Hou, Yuejie and Yang, Lixiang and Liu, Yisi and Tang, Weiting and Yang, Yueyuxiao and Yang, Meng",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.06321",
+    "eprint": "2611.06321",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.06321"
+  },
+  {
+    "ENTRYTYPE": "article",
+    "ID": "gohil2026safeagentic",
+    "author": "Vijayrajsinh Gohil and Siddhant Bikram Shah and Kritesh Rauniyar and Shuvam Shiwakoti and Surendrabikram Thapa and Diwei Sheng and Laxmi Thapa and Kristina T. Johnson and Usman Naseem",
+    "title": "Towards safe and trustworthy agentic {AI}: foundations, taxonomy, technologies, applications, and future directions",
+    "journal": "Artificial Intelligence Review",
+    "year": "2026",
+    "volume": "59",
+    "pages": "281",
+    "doi": "10.1007/s10462-026-11682-8"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "han2026imagersi",
+    "title": "{ImageRSI}: Verification-Driven Recursive Self-Improvement for Agentic Image Generation",
+    "author": "Han, Shuo and Wang, Zhilin and Ling, Peng and Gong, Wenjia and Liu, Yang and Jiang, Guanjun and Cao, Yukun and Xie, Xike",
+    "year": "2026",
+    "eprint": "2610.32120",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CV",
+    "url": "https://arxiv.org/abs/2610.32120",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "tian2026infrarsi",
+    "title": "{InfraRSI}: Harnessing Recursive Self-Improvement for Training Infrastructure",
+    "author": "{InfraRSI Team} and Yuchuan Tian and Haocheng Mei and Ye Yuan and Chao Xu and Boxun Li and Guohao Dai and Kai Han and Allen Chen and Yunhe Wang and Yu Wang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.11558",
+    "eprint": "2611.11558",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.11558"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "jiang2026permit",
+    "title": "{PerMIT}: Securing Persistent Memory for {LLM} Agents via Machine-Checked Integrity Theorems and Scalable Community Trust",
+    "author": "Jiang, Tanqiu and Bai, Min and Shahriar, Sadat and Du, Wanyu and Swamy, Sandesh",
+    "year": "2026",
+    "eprint": "2610.28987",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.28987",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "jiang2026care",
+    "title": "{CARE}: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
+    "author": "Jiang, Yanbei and Lei, Chao and Gao, Rena and Zhao, Xiaochen and Ge, Yuchen and Liu, Haohang and Nie, Runze and Chen, Qitian and An, Qi and Song, Haolin and Sun, Yufei and Ding, Yihao and Lau, Jey Han and Ehinger, Krista A. and Ma, Xingjun and Chen, Weijia and Wu, Ruiyuan and Luo, Zhen and Xing, Ke and Yin, Yongjun",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.02839",
+    "eprint": "2611.02839",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.02839"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "kim2026elicitationexpansion",
+    "title": "Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization",
+    "author": "Kim, Younghyun and Seo, Wooseok and Kim, Minseo and Oh, Seunghyuk and Lee, Minjae and Kim, Donghoon and Koo, Hyung Il and Kim, Jaehyung and Kang, Wonjun",
+    "year": "2026",
+    "eprint": "2610.27889",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "url": "https://arxiv.org/abs/2610.27889",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "krentsel2026exo",
+    "title": "{Exo}: An Architecture for Self-Improving Systems at Runtime",
+    "author": "Alexander Krentsel and Sylvia Ratnasamy and Ion Stoica and Martin Casado and Ankur Goyal",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.00463",
+    "eprint": "2611.00463",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.00463"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "lin2026privacycarriers",
+    "title": "Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer",
+    "author": "Zibin Lin and Taotao Wang and Shengli Zhang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.26983",
+    "eprint": "2611.26983",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.26983"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "liu2026regharness",
+    "title": "{RegHarness}: Regulating What Code-as-Policy Agents Keep from Steps to Skills",
+    "author": "Shengming Liu and Yunyi Gao and Xinyi Wang and Jianyong Sun and Shuai Wang and Yi Deng and Li Chenye and Mingcai Zhou and Sim Kuan Goh",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.33739",
+    "eprint": "2611.33739",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.33739"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "lu2026rsiopt",
+    "title": "{RSI-Opt}: Recursive Self-Improvement Optimizer Agents for Model Training",
+    "author": "Lu, Binghang and Sun, Yige and Lin, Guang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.32026",
+    "eprint": "2610.32026",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.32026"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "lu2026rsivharness",
+    "author": "Jiawei Lu and Chen Zhang and Jinwei Lu and Yuanwei Song and Yuanfeng Song and Raymond Chi-Wing Wong",
+    "title": "{RSIV-Harness}: A Recursive Self-Improvement Harness Framework for Open-Domain Conversational Text-to-Visualization",
+    "year": "2026",
+    "note": "Preprint version; arXiv:2610.35316v1",
+    "url": "https://arxiv.org/abs/2610.35316v1"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "noor2026evolvingdefense",
+    "title": "Poisoning Self-Evolving Security Policies in {LLM} Agents",
+    "author": "Aymen Noor and Honglu Jiang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.33385",
+    "eprint": "2611.33385",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.33385"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "paul2026hgmdual",
+    "title": "{HGM-Dual}: Lineage-Aware Guided Agent Harness Optimization for Long-Horizon Planning",
+    "author": "Paul, Sudipta and Quan, Pengrui and Kumar, Aounon and Tzou, Nicholas and Kulkarni, Vivek and Chappidi, Srinivas",
+    "year": "2026",
+    "eprint": "2610.30042",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.30042",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "peng2026vibetrainingbench",
+    "title": "{VibeTraining-Bench}: Data-Trainer-Harness Co-Design for Iterative System Improvement",
+    "author": "Peng, Ruotian and Ren, Yuanyi and Liu, Shuaiqi and Guo, Xin and Zhu, Fang and Huang, Yangyi and Wu, Yue and Wang, Zheng and Wen, Yandong and Fu, Zhihang",
+    "year": "2026",
+    "eprint": "2610.26342",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.26342",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "pierret2026proofci",
+    "author": "Pierret, Fabien",
+    "title": "{Proof-CI}: Necessary and Sufficient Conditions for Formally Verified Minimax Evaluators Preventing Drift and Reward Hacking in Recursive Self-Improvement",
+    "year": "2026",
+    "howpublished": "Zenodo preprint",
+    "doi": "10.5281/zenodo.24614087",
+    "url": "https://doi.org/10.5281/zenodo.24614087"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "qu2026rsienv",
+    "title": "{RSI-Env}: An Open-Ended Environment for Recursive Self-Improvement of Agents",
+    "author": "Qu, Wanying and Fan, Zhiyuan and Liu, Jiyao and Zhou, Jiang and Shen, Jianghan and Fu, Yanwei and Liu, Dongrui",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.01736",
+    "eprint": "2611.01736",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.01736"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "ren2026elite",
+    "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
+    "author": "Zhe Ren and Guowei Rong and Yimeng Chen and Nanbo Li and Piotr Pi{\\k{e}}kos and Mateusz Ostaszewski and Dandan Guo and J{\\\"u}rgen Schmidhuber",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.21056",
+    "eprint": "2611.21056",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.21056"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "sun2026neurocogmap",
+    "title": "NeuroCogMap Reveals Cognitive Organization of Large Language Models",
+    "author": "Zhongxiang Sun and Haolang Lu and Qiang Ma and Qi Li and Qipeng Wang and Liang Pang and Chenyu Liu and Qiankun Li and Hao Sun and Kun Wang and Yi Zeng and Jun Xu and Guoqi Li and Ji-Rong Wen",
+    "year": "2026",
+    "eprint": "2607.00397",
+    "archiveprefix": "arXiv",
+    "howpublished": "arXiv preprint arXiv:2607.00397",
+    "url": "https://arxiv.org/abs/2607.00397"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "sun2026mechanistic",
+    "title": "Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models",
+    "author": "Zhongxiang Sun and Qipeng Wang and Haoyu Wang and Xiao Zhang and Jun Xu",
+    "booktitle": "The Fourteenth International Conference on Learning Representations",
+    "year": "2026",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0271e4dc4e81459121a07b9634d5e79d-Abstract-Conference.html"
+  },
+  {
+    "ENTRYTYPE": "inproceedings",
+    "ID": "sun_dsmcm",
+    "author": "Sun, Zhongxiang and Wang, Qipeng and Yu, Weijie and Yang, Jingxuan and Lu, Haolang and Xu, Jun",
+    "title": "Deep Search with Hierarchical Meta-Cognitive Monitoring Inspired by Cognitive Neuroscience",
+    "year": "2026",
+    "isbn": "9798400725999",
+    "publisher": "Association for Computing Machinery",
+    "address": "New York, NY, USA",
+    "url": "https://doi.org/10.1145/3805712.3809549",
+    "doi": "10.1145/3805712.3809549",
+    "booktitle": "Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+    "pages": "1698–1708",
+    "numpages": "11",
+    "keywords": "deep search agent, meta-cognition monitor, critical model",
+    "location": "Melbourne, VIC, Australia",
+    "series": "SIGIR '26"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "sun2026agentmonbench",
+    "title": "What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents",
+    "author": "Zhongxiang Sun and Jiahao Yan and Hongkang Zhao and Haojie Ding and Boheng Zhang and Fan Yang and Xiao Zhang and Jun Xu",
+    "year": "2026",
+    "eprint": "2610.06406",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.06406",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "book",
+    "ID": "sutton2018reinforcement",
+    "author": "Sutton, Richard S. and Barto, Andrew G.",
+    "title": "Reinforcement Learning: An Introduction",
+    "edition": "2nd",
+    "publisher": "The MIT Press",
+    "year": "2018",
+    "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/"
+  },
+  {
+    "ENTRYTYPE": "article",
+    "ID": "tan2026deal",
+    "author": "Tan, Rong-Xi and Li, Yizhuo and Wang, Wenjie and Qu, Xiaoye and Chen, Qiwei and Zhu, Tong and Luo, Yun and Wang, Zhi and Qian, Chao and Cheng, Yu and Yang, Yang and Li, Yafu",
+    "title": "Agent Learning from Single-Feedback Deployment Experience",
+    "journal": "arXiv preprint arXiv:2611.35765",
+    "year": "2026",
+    "doi": "10.48550/arXiv.2611.35765",
+    "url": "https://arxiv.org/abs/2611.35765v1"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "tian2026physevo",
+    "title": "{PhysEvo}: {Astra} Can Act, Let It",
+    "author": "Wenqing Tian and Zeyu Zhang and Zhaocheng Liu and Fengwei Liu and Qiang Liu and Liang Wang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.08995",
+    "eprint": "2610.08995",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.08995"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "xie2026riwanav",
+    "title": "{RIWANav}: Recursive World-Action Models with Self-Improvement for Urban Navigation",
+    "author": "Jing Xie and Shouwei Ruan and Yubin Wang and Yuxiang Zhang and Haitao Yang and Songchang Jin and Dianxi Shi",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.08640",
+    "eprint": "2610.08640",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.08640"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "xu2026ownoptimizer",
+    "title": "Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer",
+    "author": "Qiankai Xu",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2609.38372",
+    "eprint": "2609.38372",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.38372"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "xu2026harnesssquared",
+    "title": "{Harness$^2$}: Recursive Agent Harnessing for an Open World",
+    "author": "Xu, Ruiyao and Chen, Yanfei and CuiZhu, Zhongying and Mishra, Bhavana Dalvi and Ming, Yifei and Yu, Han and Han, Rujun and Lee, Chen-Yu and Pfister, Tomas",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.14224",
+    "eprint": "2610.14224",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.14224"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "yang2026selfsearch",
+    "title": "{SelfSearch}: Reward-Free Search for Self-Improving Agents",
+    "author": "Jungwoo Yang and Injin Kong and Yohan Jo",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2609.37968v2",
+    "eprint": "2609.37968v2",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2609.37968v2"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "yin2026anchormemory",
+    "title": "From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory",
+    "author": "Xinxiang Yin and Xinglang Zhang and Haodong Chen and Zhiqing Cui and Weidong Tang and Yuxuan Wang and Junrui Wang and Jingyi Zhang and Jianfeng Zhang and Jian Qian",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.10382",
+    "eprint": "2611.10382",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.10382v4"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "yu2026harnessrsisurvey",
+    "title": "From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents",
+    "author": "Xin Yu and Chengyuan Liu and Wenxin Long and Haochen Zhang and Lingzhou Xue",
+    "year": "2026",
+    "howpublished": "Preprints.org, version 2",
+    "url": "https://www.preprints.org/manuscript/202610.2293/v2"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "yuan2026metasquared",
+    "title": "{Meta$^2$}: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents",
+    "author": "Yuan, Lingzhi and Cai, Yiguang and Liu, Weize and Yang, Siqi and Han, Feijiang and Lee, Yongkyun and Sehwag, Udari Madhushani and Huang, Furong",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.05139",
+    "eprint": "2611.05139",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.05139"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "zhang2026selfwrite",
+    "title": "Recursive Self-Editing: {LLMs} Program Their Own Weight Edits for Self-Improvement",
+    "author": "Linghua Zhang and Yunhe Li",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.29513",
+    "eprint": "2611.29513",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.29513"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "zhang2026evalresearchbench",
+    "title": "{EvalResearchBench}: Can {AI} Agents Build Their Own Feedback for Recursive Self-Improvement?",
+    "author": "Yaolun Zhang and Tianyi Xu and Yujie Zhao and Jishen Zhao and Qingyun Wu and Huazheng Wang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.04184v2",
+    "eprint": "2610.04184v2",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.04184v2"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "zheng2026resi",
+    "title": "{ReSI}: Recursive Safety Improvement toward Resistant and Resilient {AI}",
+    "author": "Zheng, Jingnan and Zhang, Dongcheng and Zhang, Yi and Zhang, Ming and Zhang, Qiaosheng and Sun, Youbang and Zhang, An and He, Xiangnan and Chua, Tat-Seng and Hu, Xia and Zhou, Bowen and Lu, Chaochao and Wang, Xiang",
+    "year": "2026",
+    "eprint": "2610.12233",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CR",
+    "url": "https://arxiv.org/abs/2610.12233",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "zhou2026rsicontrol",
+    "title": "{RSI} Control: Can {AI} Models Perform Covert Sabotage in the Self-Improvement Process?",
+    "author": "Zhou, Kaiwen and Sehwag, Udari Madhushani",
+    "year": "2026",
+    "eprint": "2610.27735",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "url": "https://arxiv.org/abs/2610.27735",
+    "note": "Preprint version"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "zhu2026hemo",
+    "title": "{HEMO}: Harness Self-Evolution for Multi-Objective Combinatorial Optimization",
+    "author": "Jianghan Zhu and Cong Zhang and Ni Zhang and Yifan Yang and Yew Soon Ong and Zhiguang Cao",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2610.40023",
+    "eprint": "2610.40023",
+    "archiveprefix": "arXiv",
+    "url": "https://arxiv.org/abs/2610.40023"
+  },
+  {
+    "ENTRYTYPE": "article",
+    "ID": "zhu2027evolutionaryevaluation",
+    "author": "Zhu, Jiachen and Zhu, Menghui and Rui, Renting and Shan, Rong and Zheng, Congmin and Chen, Bo and Xi, Yunjia and Lin, Jianghao and Liu, Weiwen and Tang, Ruiming and Yu, Yong and Zhang, Weinan",
+    "title": "Evolutionary perspectives on the evaluation of {LLM}-based {AI} agents: a comprehensive survey",
+    "journal": "Frontiers of Computer Science",
+    "year": "2027",
+    "doi": "10.1007/s11704-026-51590-2",
+    "url": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2"
   }
 ]
