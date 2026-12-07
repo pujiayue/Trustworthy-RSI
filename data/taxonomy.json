@@ -155,6 +155,10 @@
           {
             "id": "zhu2027evolutionaryevaluation",
             "label": "Evolutionary perspectives on the evaluation of {LLM}-based {AI} agents: a comprehensive survey"
+          },
+          {
+            "id": "liu2026whatimproves",
+            "label": "What Improves, Who Drives It"
           }
         ]
       },
@@ -865,6 +869,14 @@
           {
             "id": "zhang2026selfwrite",
             "label": "Recursive Self-Editing: {LLMs} Program Their Own Weight Edits for Self-Improvement"
+          },
+          {
+            "id": "surina2026waitinggodel",
+            "label": "Waiting for Gödel"
+          },
+          {
+            "id": "liu2026memrsi",
+            "label": "MemRSI"
           }
         ]
       }
@@ -1862,6 +1874,10 @@
           {
             "id": "singh2026agentplasticity",
             "label": "{Agent Plasticity: Measuring Self-Improvement Through Experience}"
+          },
+          {
+            "id": "liu2026memrsi",
+            "label": "MemRSI"
           }
         ]
       },
@@ -1904,6 +1920,10 @@
           {
             "id": "tan2026metarsirsi2",
             "label": "{MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves}"
+          },
+          {
+            "id": "surina2026waitinggodel",
+            "label": "Waiting for Gödel"
           }
         ]
       }

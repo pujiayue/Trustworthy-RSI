@@ -2,7 +2,7 @@
 
 [← Reading list](../README.md) · [BibTeX library](../bibliography/references.bib)
 
-462 references; 337 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
+465 references; 340 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
 
 ## Classified References
 
@@ -1133,6 +1133,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2602.07517](https://arxiv.org/abs/2602.07517)
 - **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
+<a id="liu2026memrsi"></a>
+### MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution
+
+- **Citation key:** `liu2026memrsi`
+- **Authors:** Litong Liu and Tianxin Wei and Yuanchen Bei and Sikai Cheng and Xuying Ning and Zihao Li and Zhining Liu and Jiaru Zou and Haonan Wang and Zhenrui Yue and Dongqi Fu and Jianhui Sun and Haixu Ma and Yao Zhang and Qifei Wang and Ruiyi Li and Serena Li and Xiangjun Fan and Bo Peng and Weiwei Li and Lizhu Zhang
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2611.36706
+- **arXiv:** 2611.36706
+- **Source:** [https://arxiv.org/abs/2611.36706](https://arxiv.org/abs/2611.36706)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="yuan2026metasquared"></a>
 ### Meta$^2$: Precomputing Reusable Knowledge for Online Harness Evolution in Long-Horizon Agents
 
@@ -2202,6 +2213,17 @@ and King, Irwin and Xu, Zenglin
 - **Source:** [https://arxiv.org/abs/2610.26342](https://arxiv.org/abs/2610.26342)
 - **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks)
 
+<a id="surina2026waitinggodel"></a>
+### Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
+
+- **Citation key:** `surina2026waitinggodel`
+- **Authors:** Anja Surina and Thomas Foster and Louis Kirsch and Edward Hughes
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.06167
+- **arXiv:** 2612.06167
+- **Source:** [https://arxiv.org/abs/2612.06167](https://arxiv.org/abs/2612.06167)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
+
 <a id="sun2026agentmonbench"></a>
 ### What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents
 
@@ -2211,6 +2233,17 @@ and King, Irwin and Xu, Zenglin
 - **arXiv:** 2610.06406
 - **Source:** [https://arxiv.org/abs/2610.06406](https://arxiv.org/abs/2610.06406)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
+<a id="liu2026whatimproves"></a>
+### What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement
+
+- **Citation key:** `liu2026whatimproves`
+- **Authors:** Zhaoxu Liu and Yuyuan Feng and Sihan Huang and Haocong Niu and Chaobin Yang and Yujing Zhang and Chang Yang and Wei Chen and Jiwei Zheng and Jiao Li and Zhihong Zhang and Xiao Huang and Xin Wang and Qinggang Zhang and Yi Chang
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2611.37168
+- **arXiv:** 2611.37168
+- **Source:** [https://arxiv.org/abs/2611.37168](https://arxiv.org/abs/2611.37168)
+- **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison)
 
 <a id="wang2026rememberrevealprivacyawarememory"></a>
 ### What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents

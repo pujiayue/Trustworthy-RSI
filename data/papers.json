@@ -5218,5 +5218,44 @@
     "year": "2027",
     "doi": "10.1007/s11704-026-51590-2",
     "url": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "surina2026waitinggodel",
+    "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+    "author": "Anja Surina and Thomas Foster and Louis Kirsch and Edward Hughes",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2612.06167",
+    "eprint": "2612.06167",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "doi": "10.48550/arXiv.2612.06167",
+    "url": "https://arxiv.org/abs/2612.06167"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "liu2026memrsi",
+    "title": "{MemRSI}: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "author": "Litong Liu and Tianxin Wei and Yuanchen Bei and Sikai Cheng and Xuying Ning and Zihao Li and Zhining Liu and Jiaru Zou and Haonan Wang and Zhenrui Yue and Dongqi Fu and Jianhui Sun and Haixu Ma and Yao Zhang and Qifei Wang and Ruiyi Li and Serena Li and Xiangjun Fan and Bo Peng and Weiwei Li and Lizhu Zhang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.36706",
+    "eprint": "2611.36706",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CL",
+    "doi": "10.48550/arXiv.2611.36706",
+    "url": "https://arxiv.org/abs/2611.36706"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "liu2026whatimproves",
+    "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
+    "author": "Zhaoxu Liu and Yuyuan Feng and Sihan Huang and Haocong Niu and Chaobin Yang and Yujing Zhang and Chang Yang and Wei Chen and Jiwei Zheng and Jiao Li and Zhihong Zhang and Xiao Huang and Xin Wang and Qinggang Zhang and Yi Chang",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2611.37168",
+    "eprint": "2611.37168",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "doi": "10.48550/arXiv.2611.37168",
+    "url": "https://arxiv.org/abs/2611.37168"
   }
 ]

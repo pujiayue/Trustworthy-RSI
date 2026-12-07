@@ -6,7 +6,7 @@
 
 **Foundations, Risks, Evaluation, Applications, and Open Challenges**
 
-[![Literature](https://img.shields.io/badge/Literature-337_classified_%C2%B7_462_references-0F7C73)](docs/PAPER_INDEX.md)
+[![Literature](https://img.shields.io/badge/Literature-340_classified_%C2%B7_465_references-0F7C73)](docs/PAPER_INDEX.md)
 [![BibTeX](https://img.shields.io/badge/References-BibTeX-213C60)](bibliography/references.bib)
 [![Contributions](https://img.shields.io/badge/Contributions-welcome-6A5ACD)](CONTRIBUTING.md)
 
@@ -22,7 +22,7 @@ Large-model systems increasingly turn experience into persistent changes to mode
 
 We examine four connected themes: **genuine and sustained improvement**; **behavior, alignment, and fairness**; **security, privacy, and data governance**; and **transparency and control**. The taxonomy follows the survey rather than grouping papers only by the component being optimized.
 
-The reading list contains **337 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **462 references** from the manuscript and the ongoing reading list; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
+The reading list contains **340 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **465 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
 
 <details>
 <summary>Explore the survey framework: themes, RSI process, and evidence</summary>
@@ -147,6 +147,7 @@ and Open Problems](https://www.preprints.org/manuscript/202608.2108). *2026 · P
 - [Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation](https://arxiv.org/abs/2609.31186). *2026* · [Reference](docs/PAPER_INDEX.md#gong2026evolutionarysafetyrecursiveselfimproving)
 - [From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents](https://www.preprints.org/manuscript/202610.2293/v2). *2026* · [Reference](docs/PAPER_INDEX.md#yu2026harnessrsisurvey)
 - [Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2). *2027 · Frontiers of Computer Science* · [Reference](docs/PAPER_INDEX.md#zhu2027evolutionaryevaluation)
+- **What Improves, Who Drives It** — [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026whatimproves)
 
 <a id="contributions"></a>
 ### 1.4 Contributions
@@ -366,6 +367,8 @@ Variance, Task Order, and Underspecification](https://arxiv.org/abs/2608.18066).
 - [Agent Plasticity: Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902). *2026* · [Reference](docs/PAPER_INDEX.md#singh2026agentplasticity)
 - [SelfSearch: Reward-Free Search for Self-Improving Agents](https://arxiv.org/abs/2609.37968v2). *2026* · [Reference](docs/PAPER_INDEX.md#yang2026selfsearch)
 - [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026selfwrite)
+- **Waiting for Gödel** — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167). *2026* · [Reference](docs/PAPER_INDEX.md#surina2026waitinggodel)
+- **MemRSI** — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026memrsi)
 
 [↑ Contents](#contents)
 
@@ -674,6 +677,7 @@ Benchmarks, longitudinal testing, and independent evidence for jointly assessing
 - **Agent Plasticity** — [Agent Plasticity: Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902). *2026* · [Reference](docs/PAPER_INDEX.md#singh2026plasticity)
 - [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610). *2026* · [Reference](docs/PAPER_INDEX.md#chen2026auditproduct)
 - [Agent Plasticity: Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902). *2026* · [Reference](docs/PAPER_INDEX.md#singh2026agentplasticity)
+- **MemRSI** — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026memrsi)
 
 <a id="eval-evidence"></a>
 ### 7.3 Independent Evidence/Joint Tests
@@ -687,6 +691,7 @@ Benchmarks, longitudinal testing, and independent evidence for jointly assessing
 - **AI Control** — [AI Control: Improving Safety Despite Intentional Subversion](https://proceedings.mlr.press/v235/greenblatt24a.html). *2024* · [Reference](docs/PAPER_INDEX.md#greenblatt2024control)
 - [Recursive Self-Improvement through Multi-Agent Self-Supervision](https://arxiv.org/abs/2610.12176). *2026* · [Reference](docs/PAPER_INDEX.md#lee2026recursiveselfimprovement)
 - [MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves](https://arxiv.org/abs/2609.06396). *2026* · [Reference](docs/PAPER_INDEX.md#tan2026metarsirsi2)
+- **Waiting for Gödel** — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167). *2026* · [Reference](docs/PAPER_INDEX.md#surina2026waitinggodel)
 
 [↑ Contents](#contents)
 
@@ -767,9 +772,8 @@ via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/202
 <a id="resources-and-maintenance"></a>
 ## Resources & Maintenance
 
-- [Literature updates](docs/LITERATURE_UPDATES.md): manuscript citation sync and subsequent additions.
 - [Full paper index](docs/PAPER_INDEX.md): titles, authors, supplied publication metadata, citation keys, and taxonomy placement.
-- [BibTeX library](bibliography/references.bib): the living catalog, including all cited references in the current manuscript.
+- [BibTeX library](bibliography/references.bib): the complete survey bibliography, excluding two template-testing entries.
 - [Machine-readable literature](data/papers.json) and [taxonomy](data/taxonomy.json).
 - [Contribution guide](CONTRIBUTING.md): propose a paper, fix metadata, or refine a taxonomy placement.
 - [Repository provenance](docs/PROVENANCE.md): source materials, figure selection, and verification boundaries.
@@ -785,4 +789,4 @@ Reference metadata follows the supplied survey bibliography and has not been ind
 
 ### Acknowledgments
 
-The repository presentation is inspired by [Awesome RSI](https://github.com/lobehub/awesome-rsi): an overview figure, navigable topic hierarchy, and linked literature list. The taxonomy and bibliography here build on our survey materials.
+The repository presentation is inspired by [Awesome RSI](https://github.com/lobehub/awesome-rsi): an overview figure, navigable topic hierarchy, and linked literature list. The taxonomy and bibliography here come from our survey materials.
