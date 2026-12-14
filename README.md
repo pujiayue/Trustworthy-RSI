@@ -6,7 +6,7 @@
 
 **Foundations, Risks, Evaluation, Applications, and Open Challenges**
 
-[![Literature](https://img.shields.io/badge/Literature-340_classified_%C2%B7_465_references-0F7C73)](docs/PAPER_INDEX.md)
+[![Literature](https://img.shields.io/badge/Literature-344_classified_%C2%B7_469_references-0F7C73)](docs/PAPER_INDEX.md)
 [![BibTeX](https://img.shields.io/badge/References-BibTeX-213C60)](bibliography/references.bib)
 [![Contributions](https://img.shields.io/badge/Contributions-welcome-6A5ACD)](CONTRIBUTING.md)
 
@@ -22,7 +22,7 @@ Large-model systems increasingly turn experience into persistent changes to mode
 
 We examine four connected themes: **genuine and sustained improvement**; **behavior, alignment, and fairness**; **security, privacy, and data governance**; and **transparency and control**. The taxonomy follows the survey rather than grouping papers only by the component being optimized.
 
-The reading list contains **340 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **465 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
+The reading list contains **344 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **469 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
 
 <details>
 <summary>Explore the survey framework: themes, RSI process, and evidence</summary>
@@ -331,6 +331,7 @@ in Recursive Synthetic Training](https://proceedings.neurips.cc/paper_files/pape
 - [Deep Search with Hierarchical Meta-Cognitive Monitoring Inspired by Cognitive Neuroscience](https://doi.org/10.1145/3805712.3809549). *2026* · [Reference](docs/PAPER_INDEX.md#sun_dsmcm)
 - [Agent Learning from Single-Feedback Deployment Experience](https://arxiv.org/abs/2611.35765v1). *2026 · arXiv* · [Reference](docs/PAPER_INDEX.md#tan2026deal)
 - [From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory](https://arxiv.org/abs/2611.10382v4). *2026* · [Reference](docs/PAPER_INDEX.md#yin2026anchormemory)
+- **Forth-and-Back** — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383). *2026* · [Reference](docs/PAPER_INDEX.md#li2026forthandback)
 
 <a id="validity-evidence"></a>
 ### 3.4 Evidence & Research Gaps
@@ -369,6 +370,7 @@ Variance, Task Order, and Underspecification](https://arxiv.org/abs/2608.18066).
 - [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026selfwrite)
 - **Waiting for Gödel** — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167). *2026* · [Reference](docs/PAPER_INDEX.md#surina2026waitinggodel)
 - **MemRSI** — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026memrsi)
+- **DejaVuBench** — [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/abs/2612.10884). *2026* · [Reference](docs/PAPER_INDEX.md#fan2026dejavubench)
 
 [↑ Contents](#contents)
 
@@ -485,6 +487,7 @@ via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/202
 - [Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents](https://arxiv.org/abs/2607.10526). *2026* · [Reference](docs/PAPER_INDEX.md#mao2026agentsremember)
 - [Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents](https://arxiv.org/abs/2610.18052). *2026* · [Reference](docs/PAPER_INDEX.md#xie2026canagentsforgetwhenasked)
 - [Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents](https://arxiv.org/abs/2608.01759). *2026* · [Reference](docs/PAPER_INDEX.md#yan2026benignaloneharmfultogeth)
+- **Learned Behavior as Ambient Authority** — [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857). *2026* · [Reference](docs/PAPER_INDEX.md#elyagoubi2026ambientauthority)
 
 <a id="security-safeguards"></a>
 ### 5.2 Safeguards Across S1–S4 & RI
@@ -502,6 +505,7 @@ via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/202
 - [When Unlearning Fails: Reliable Data Deletion under Post-Training in Agent Networks](https://arxiv.org/abs/2607.28829). *2026* · [Reference](docs/PAPER_INDEX.md#ding2026whenunlearningfails)
 - [PerMIT: Securing Persistent Memory for LLM Agents via Machine-Checked Integrity Theorems and Scalable Community Trust](https://arxiv.org/abs/2610.28987). *2026* · [Reference](docs/PAPER_INDEX.md#jiang2026permit)
 - [Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer](https://arxiv.org/abs/2611.26983). *2026* · [Reference](docs/PAPER_INDEX.md#lin2026privacycarriers)
+- **Learned Behavior as Ambient Authority** — [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857). *2026* · [Reference](docs/PAPER_INDEX.md#elyagoubi2026ambientauthority)
 
 <a id="security-evidence"></a>
 ### 5.3 Evidence, Gaps & Priorities
@@ -665,6 +669,7 @@ Benchmarks, longitudinal testing, and independent evidence for jointly assessing
 - [VibeTraining-Bench: Data-Trainer-Harness Co-Design for Iterative System Improvement](https://arxiv.org/abs/2610.26342). *2026* · [Reference](docs/PAPER_INDEX.md#peng2026vibetrainingbench)
 - [EvoUndo: Recoverability-Constrained Self-Evolution for LLM Agent Harnesses](https://arxiv.org/abs/2608.28363). *2026* · [Reference](docs/PAPER_INDEX.md#sah2026evoundo)
 - [Agent Plasticity: Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902). *2026* · [Reference](docs/PAPER_INDEX.md#singh2026agentplasticity)
+- **HER-Bench** — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](https://arxiv.org/abs/2612.09903). *2026* · [Reference](docs/PAPER_INDEX.md#li2026herbench)
 
 <a id="eval-longitudinal"></a>
 ### 7.2 Longitudinal Tests: S1–S4/RI
@@ -678,6 +683,8 @@ Benchmarks, longitudinal testing, and independent evidence for jointly assessing
 - [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610). *2026* · [Reference](docs/PAPER_INDEX.md#chen2026auditproduct)
 - [Agent Plasticity: Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902). *2026* · [Reference](docs/PAPER_INDEX.md#singh2026agentplasticity)
 - **MemRSI** — [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026memrsi)
+- **DejaVuBench** — [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/abs/2612.10884). *2026* · [Reference](docs/PAPER_INDEX.md#fan2026dejavubench)
+- **Forth-and-Back** — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383). *2026* · [Reference](docs/PAPER_INDEX.md#li2026forthandback)
 
 <a id="eval-evidence"></a>
 ### 7.3 Independent Evidence/Joint Tests
@@ -692,6 +699,7 @@ Benchmarks, longitudinal testing, and independent evidence for jointly assessing
 - [Recursive Self-Improvement through Multi-Agent Self-Supervision](https://arxiv.org/abs/2610.12176). *2026* · [Reference](docs/PAPER_INDEX.md#lee2026recursiveselfimprovement)
 - [MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves](https://arxiv.org/abs/2609.06396). *2026* · [Reference](docs/PAPER_INDEX.md#tan2026metarsirsi2)
 - **Waiting for Gödel** — [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167). *2026* · [Reference](docs/PAPER_INDEX.md#surina2026waitinggodel)
+- **HER-Bench** — [HER-Bench: Can Agents Build and Evolve a Research Agent Harness?](https://arxiv.org/abs/2612.09903). *2026* · [Reference](docs/PAPER_INDEX.md#li2026herbench)
 
 [↑ Contents](#contents)
 

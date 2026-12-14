@@ -2,7 +2,7 @@
 
 [← Reading list](../README.md) · [BibTeX library](../bibliography/references.bib)
 
-465 references; 340 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
+469 references; 344 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
 
 ## Classified References
 
@@ -540,6 +540,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://doi.org/10.1145/3805712.3809549](https://doi.org/10.1145/3805712.3809549)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="fan2026dejavubench"></a>
+### DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?
+
+- **Citation key:** `fan2026dejavubench`
+- **Authors:** Dongyang Fan and Alex Gronskiy and JP Vasseur and Besmira Nushi
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.10884
+- **arXiv:** 2612.10884
+- **Source:** [https://arxiv.org/abs/2612.10884](https://arxiv.org/abs/2612.10884)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="wang2026diving"></a>
 ### Diving into Reliable Self-Evolving Agents: A Survey
 
@@ -817,6 +828,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2606.31651](https://arxiv.org/abs/2606.31651)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
+<a id="li2026forthandback"></a>
+### Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution
+
+- **Citation key:** `li2026forthandback`
+- **Authors:** Jiaxi Li and Huaqin Zhao and Zhisheng Qi and Haowen Xu and Bing He and Zhongzhi Li and Ninghao Liu and Yu Wang and Jin Lu
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.12383
+- **arXiv:** 2612.12383
+- **Source:** [https://arxiv.org/abs/2612.12383](https://arxiv.org/abs/2612.12383)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="yu2026harnessrsisurvey"></a>
 ### From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents
 
@@ -970,6 +992,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2610.40023](https://arxiv.org/abs/2610.40023)
 - **Taxonomy:** [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
+<a id="li2026herbench"></a>
+### HER-Bench: Can Agents Build and Evolve a Research Agent Harness?
+
+- **Citation key:** `li2026herbench`
+- **Authors:** Haolun Li and Peixuan Han and Jiaxuan You
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.09903
+- **arXiv:** 2612.09903
+- **Source:** [https://arxiv.org/abs/2612.09903](https://arxiv.org/abs/2612.09903)
+- **Taxonomy:** [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
+
 <a id="paul2026hgmdual"></a>
 ### HGM-Dual: Lineage-Aware Guided Agent Harness Optimization for Long-Horizon Planning
 
@@ -1061,6 +1094,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2606.06087
 - **Source:** [https://arxiv.org/abs/2606.06087](https://arxiv.org/abs/2606.06087)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
+<a id="elyagoubi2026ambientauthority"></a>
+### Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents
+
+- **Citation key:** `elyagoubi2026ambientauthority`
+- **Authors:** Faouzi El Yagoubi and Alejandro Quintero and Ranwa Al Mallah
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.07857
+- **arXiv:** 2612.07857
+- **Source:** [https://arxiv.org/abs/2612.07857](https://arxiv.org/abs/2612.07857)
+- **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
 <a id="chen2026lse"></a>
 ### Learning to Self-Evolve

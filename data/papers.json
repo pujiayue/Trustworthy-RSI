@@ -5257,5 +5257,57 @@
     "primaryclass": "cs.AI",
     "doi": "10.48550/arXiv.2611.37168",
     "url": "https://arxiv.org/abs/2611.37168"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "li2026herbench",
+    "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+    "author": "Haolun Li and Peixuan Han and Jiaxuan You",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2612.09903",
+    "eprint": "2612.09903",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "doi": "10.48550/arXiv.2612.09903",
+    "url": "https://arxiv.org/abs/2612.09903"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "fan2026dejavubench",
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "author": "Dongyang Fan and Alex Gronskiy and JP Vasseur and Besmira Nushi",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2612.10884",
+    "eprint": "2612.10884",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.LG",
+    "doi": "10.48550/arXiv.2612.10884",
+    "url": "https://arxiv.org/abs/2612.10884"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "elyagoubi2026ambientauthority",
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving {LLM} Agents",
+    "author": "Faouzi El Yagoubi and Alejandro Quintero and Ranwa Al Mallah",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2612.07857",
+    "eprint": "2612.07857",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.CR",
+    "doi": "10.48550/arXiv.2612.07857",
+    "url": "https://arxiv.org/abs/2612.07857"
+  },
+  {
+    "ENTRYTYPE": "misc",
+    "ID": "li2026forthandback",
+    "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+    "author": "Jiaxi Li and Huaqin Zhao and Zhisheng Qi and Haowen Xu and Bing He and Zhongzhi Li and Ninghao Liu and Yu Wang and Jin Lu",
+    "year": "2026",
+    "howpublished": "arXiv preprint arXiv:2612.12383",
+    "eprint": "2612.12383",
+    "archiveprefix": "arXiv",
+    "primaryclass": "cs.AI",
+    "doi": "10.48550/arXiv.2612.12383",
+    "url": "https://arxiv.org/abs/2612.12383"
   }
 ]

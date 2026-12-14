@@ -747,6 +747,10 @@
           {
             "id": "yin2026anchormemory",
             "label": "From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory"
+          },
+          {
+            "id": "li2026forthandback",
+            "label": "Forth-and-Back"
           }
         ]
       },
@@ -877,6 +881,10 @@
           {
             "id": "liu2026memrsi",
             "label": "MemRSI"
+          },
+          {
+            "id": "fan2026dejavubench",
+            "label": "DejaVuBench"
           }
         ]
       }
@@ -1232,6 +1240,10 @@
           {
             "id": "yan2026benignaloneharmfultogeth",
             "label": "{Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents}"
+          },
+          {
+            "id": "elyagoubi2026ambientauthority",
+            "label": "Learned Behavior as Ambient Authority"
           }
         ]
       },
@@ -1290,6 +1302,10 @@
           {
             "id": "lin2026privacycarriers",
             "label": "Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer"
+          },
+          {
+            "id": "elyagoubi2026ambientauthority",
+            "label": "Learned Behavior as Ambient Authority"
           }
         ]
       },
@@ -1836,6 +1852,10 @@
           {
             "id": "singh2026agentplasticity",
             "label": "{Agent Plasticity: Measuring Self-Improvement Through Experience}"
+          },
+          {
+            "id": "li2026herbench",
+            "label": "HER-Bench"
           }
         ]
       },
@@ -1878,6 +1898,14 @@
           {
             "id": "liu2026memrsi",
             "label": "MemRSI"
+          },
+          {
+            "id": "fan2026dejavubench",
+            "label": "DejaVuBench"
+          },
+          {
+            "id": "li2026forthandback",
+            "label": "Forth-and-Back"
           }
         ]
       },
@@ -1924,6 +1952,10 @@
           {
             "id": "surina2026waitinggodel",
             "label": "Waiting for Gödel"
+          },
+          {
+            "id": "li2026herbench",
+            "label": "HER-Bench"
           }
         ]
       }
