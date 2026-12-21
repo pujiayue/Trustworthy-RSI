@@ -2,7 +2,7 @@
 
 [← Reading list](../README.md) · [BibTeX library](../bibliography/references.bib)
 
-469 references; 344 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
+475 references; 350 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
 
 ## Classified References
 
@@ -16,6 +16,17 @@
 - **DOI:** 10.1007/s11704-026-51590-2
 - **Source:** [https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51590-2)
 - **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison)
+
+<a id="schwalb2026memoryarchitectures"></a>
+### A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning
+
+- **Citation key:** `schwalb2026memoryarchitectures`
+- **Authors:** Raphael Schwalb and Duleesha Gunaratne and Lucas Cooper and Jeremia Yovinus and Leimin Tian and Dana Kulić and Madhawa Perera and Brandon Matthews and Kavindie Katuwandeniya
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.21549
+- **arXiv:** 2612.21549
+- **Source:** [https://arxiv.org/abs/2612.21549](https://arxiv.org/abs/2612.21549)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [6.4 Evidence & Research Gaps](../README.md#governance-evidence); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
 
 <a id="mayne2026positivefaithfulness"></a>
 ### A Positive Case for Faithfulness: LLM Self-Explanations Help Predict Model Behavior
@@ -405,6 +416,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Year:** 2026
 - **Source:** [https://www.anthropic.com/claude-opus-5-5](https://www.anthropic.com/claude-opus-5-5)
 - **Taxonomy:** [1.1 Motivation](../README.md#motivation)
+
+<a id="wei2026clover"></a>
+### CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering
+
+- **Citation key:** `wei2026clover`
+- **Authors:** Zhijian Wei and Guoyi Li and Xiaoliang Shi and Changhua Meng and Shuangjia Zheng and Jing Zhou
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.21750
+- **arXiv:** 2612.21750
+- **Source:** [https://arxiv.org/abs/2612.21750](https://arxiv.org/abs/2612.21750)
+- **Taxonomy:** [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards); [7.3 Independent Evidence/Joint Tests](../README.md#eval-evidence)
 
 <a id="wang2026dynamicrubric"></a>
 ### Co-Evolving LLM Evaluators and Policies via DynamicRubric
@@ -1661,6 +1683,17 @@ and Zhang, Qingfu and Liu, Hongbin and Meng, Gaofeng and Zhu, Fei
 - **Source:** [https://arxiv.org/abs/2610.27735](https://arxiv.org/abs/2610.27735)
 - **Taxonomy:** [6.2 Risks & Failures](../README.md#governance-risks)
 
+<a id="gu2026rsicompass"></a>
+### RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement
+
+- **Citation key:** `gu2026rsicompass`
+- **Authors:** Lucian Gu and Hugo Liu and Phoenix Yang and Qianjun Pan and Harold Liu and Daniel Zhao and Tong Li and Bob Ye and Cyrus Lin and Gilfoyle Xu and Yan Qiao and Orleans Ou and Kai Chen
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.18769
+- **arXiv:** 2612.18769
+- **Source:** [https://arxiv.org/abs/2612.18769](https://arxiv.org/abs/2612.18769)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.1 Evaluation Settings & Gaps](../README.md#eval-benchmarks); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="qu2026rsienv"></a>
 ### RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents
 
@@ -1749,6 +1782,17 @@ and Zhang, Qingfu and Liu, Hongbin and Meng, Gaofeng and Zhu, Fei
 - **arXiv:** 2603.06333
 - **Source:** [https://arxiv.org/abs/2603.06333](https://arxiv.org/abs/2603.06333)
 - **Taxonomy:** [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures)
+
+<a id="mao2026cohere"></a>
+### Scaling Unattended Evolution of Robot-Use Agents in the Real World
+
+- **Citation key:** `mao2026cohere`
+- **Authors:** Ting Mao and Bin Qiu and Kai Cheng and Hao Shi and Yiming Meng and Yanming Shao and Yao Mu and Ping Luo
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.27471
+- **arXiv:** 2612.27471
+- **Source:** [https://arxiv.org/abs/2612.27471](https://arxiv.org/abs/2612.27471)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="li2026sesearchselfevolvingsearchagent"></a>
 ### SE-Search: Self-Evolving Search Agent via Memory and Dense Reward
@@ -2131,6 +2175,17 @@ Julian McAuley and Pan Lu and Bill Howe
 - **Source:** [https://arxiv.org/abs/2610.20665](https://arxiv.org/abs/2610.20665)
 - **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
+<a id="zhang2026skillsec"></a>
+### Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence
+
+- **Citation key:** `zhang2026skillsec`
+- **Authors:** Wenzhe Zhang and Jiaxin Qi and Jiaying Li and Baisheng Lai and Jianqiang Huang
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.20695
+- **arXiv:** 2612.20695
+- **Source:** [https://arxiv.org/abs/2612.20695](https://arxiv.org/abs/2612.20695)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="si2026executiongrounded"></a>
 ### Towards Execution-Grounded Automated AI Research
 
@@ -2226,6 +2281,17 @@ and King, Irwin and Xu, Zenglin
 - **arXiv:** 2505.16831
 - **Source:** [https://proceedings.mlr.press/v306/xu26cd.html](https://proceedings.mlr.press/v306/xu26cd.html)
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks)
+
+<a id="cai2026vel"></a>
+### VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents
+
+- **Citation key:** `cai2026vel`
+- **Authors:** Zhengzhou Cai and Yuxin Chen and Siyue Hao and Ziang Ye and Zihan Wang and Zhiyuan Yao and Fan Wu and Qi Gu and Xiang Wang and An Zhang
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.18128
+- **arXiv:** 2612.18128
+- **Source:** [https://arxiv.org/abs/2612.18128](https://arxiv.org/abs/2612.18128)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence)
 
 <a id="lu2026verificationandselfimpro"></a>
 ### Verification and Self-Improvement in Agentic AI: Foundations and Limits

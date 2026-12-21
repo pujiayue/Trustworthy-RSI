@@ -4,6 +4,17 @@
 
 We look for credible new research on trustworthy RSI and persistent self-evolution each Monday. Updates to this catalog are distinct from citations in the manuscript and do not change the frozen evidence matrix.
 
+## 2026-12-21 · Weekly literature update
+
+Search window: December 11–21, 2026, including overlap for indexing delays. Six arXiv preprints were added to the public catalog. The manuscript citation snapshot and frozen evidence matrix are unchanged.
+
+- [RSI-Compass](https://arxiv.org/abs/2612.18769) (December 11; Chapters 3 and 7; self-improvement and RSI evaluation): The suite distinguishes static research ability from improvement across rounds and reports negative transfer under some target-model and environment changes.
+- [VEL](https://arxiv.org/abs/2612.18128) (December 11; Chapter 3; related evidence, cross-episode learning): A progress-based training reward improves reuse of experience across attempts and transfers to held-out environments; it does not establish autonomous revision of the learning rule.
+- [Skill-SEC](https://arxiv.org/abs/2612.20695) (December 13; Chapters 3 and 7; persistent skill evolution, S2–S3): Task selection based on uncovered failures and an empirical stopping rule reduce the token cost of skill evolution at comparable benchmark performance.
+- [CLOVER](https://arxiv.org/abs/2612.21750) (December 14; Chapters 4 and 7; persistent model updates, S3–S4): A retained weight update improves held-out performance under misleading authority advice, while the reported gains from composing updates over multiple rounds are measured on development data.
+- [Controlled Memory Evaluation (HomeWiki)](https://arxiv.org/abs/2612.21549) (December 14; Chapters 3, 6 and 7; persistent memory, frozen successor evaluation): With the agent held fixed, graph and wiki memory improve success from 11.4% to about 50% in unseen ALFWorld rooms; the wiki is manually inspectable, but persistence of oversight across updates is not tested.
+- [COHERE](https://arxiv.org/abs/2612.27471) (December 16; Chapters 3 and 8; persistent skill and tool evolution): Five robots reuse skills and tools distilled from experience across 311 episodes; the result concerns persistent artifacts, not autonomous modification of the updater.
+
 ## 2026-12-14 · Weekly literature update
 
 Search window: December 4–14, 2026, including overlap for indexing delays. Four arXiv preprints were added to the public catalog. The manuscript citation snapshot and frozen evidence matrix are unchanged.
