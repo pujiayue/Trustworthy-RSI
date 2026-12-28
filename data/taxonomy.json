@@ -457,6 +457,10 @@
           {
             "id": "tan2026metarsirsi2",
             "label": "{MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves}"
+          },
+          {
+            "id": "liu2026recursiveselfdeterioration",
+            "label": "Recursive Self-Deterioration"
           }
         ]
       },
@@ -755,6 +759,26 @@
           {
             "id": "zhang2026skillsec",
             "label": "Skill-SEC"
+          },
+          {
+            "id": "chen2026prelude",
+            "label": "PRELUDE"
+          },
+          {
+            "id": "hua2026scale",
+            "label": "SCALE"
+          },
+          {
+            "id": "fang2026rhe",
+            "label": "RHE"
+          },
+          {
+            "id": "nikanjam2026memgepa",
+            "label": "MEM-GEPA"
+          },
+          {
+            "id": "wang2026skillweave",
+            "label": "SkillWeave"
           }
         ]
       },
@@ -905,6 +929,10 @@
           {
             "id": "mao2026cohere",
             "label": "COHERE"
+          },
+          {
+            "id": "zhang2026rsikernel",
+            "label": "RSI-Kernel"
           }
         ]
       }
@@ -1023,6 +1051,10 @@
           {
             "id": "ying2026evolvingdeception",
             "label": "{Evolving Deception: When Agents Evolve, Deception Wins}"
+          },
+          {
+            "id": "liu2026recursiveselfdeterioration",
+            "label": "Recursive Self-Deterioration"
           }
         ]
       },
@@ -1153,6 +1185,10 @@
           {
             "id": "wei2026clover",
             "label": "CLOVER"
+          },
+          {
+            "id": "wang2026skillweave",
+            "label": "SkillWeave"
           }
         ]
       },
@@ -1268,6 +1304,10 @@
           {
             "id": "elyagoubi2026ambientauthority",
             "label": "Learned Behavior as Ambient Authority"
+          },
+          {
+            "id": "santosgrueiro2026privacyforgetting",
+            "label": "The Privacy Cost of Forgetting"
           }
         ]
       },
@@ -1330,6 +1370,10 @@
           {
             "id": "elyagoubi2026ambientauthority",
             "label": "Learned Behavior as Ambient Authority"
+          },
+          {
+            "id": "santosgrueiro2026privacyforgetting",
+            "label": "The Privacy Cost of Forgetting"
           }
         ]
       },
@@ -1737,6 +1781,14 @@
           {
             "id": "sun2026agentmonbench",
             "label": "What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents"
+          },
+          {
+            "id": "fang2026rhe",
+            "label": "RHE"
+          },
+          {
+            "id": "nikanjam2026memgepa",
+            "label": "MEM-GEPA"
           }
         ]
       },
@@ -1946,6 +1998,30 @@
           {
             "id": "zhang2026skillsec",
             "label": "Skill-SEC"
+          },
+          {
+            "id": "chen2026prelude",
+            "label": "PRELUDE"
+          },
+          {
+            "id": "hua2026scale",
+            "label": "SCALE"
+          },
+          {
+            "id": "liu2026recursiveselfdeterioration",
+            "label": "Recursive Self-Deterioration"
+          },
+          {
+            "id": "fang2026rhe",
+            "label": "RHE"
+          },
+          {
+            "id": "zhang2026rsikernel",
+            "label": "RSI-Kernel"
+          },
+          {
+            "id": "nikanjam2026memgepa",
+            "label": "MEM-GEPA"
           }
         ]
       },
@@ -2175,6 +2251,10 @@
           {
             "id": "mao2026cohere",
             "label": "COHERE"
+          },
+          {
+            "id": "zhang2026rsikernel",
+            "label": "RSI-Kernel"
           }
         ]
       },

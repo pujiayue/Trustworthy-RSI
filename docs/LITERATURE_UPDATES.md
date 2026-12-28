@@ -4,6 +4,19 @@
 
 We look for credible new research on trustworthy RSI and persistent self-evolution each Monday. Updates to this catalog are distinct from citations in the manuscript and do not change the frozen evidence matrix.
 
+## 2026-12-28 · Weekly literature update
+
+Search window: December 18–28, 2026, including overlap for indexing delays. Eight arXiv preprints were added to the public catalog. The manuscript citation snapshot and frozen evidence matrix are unchanged.
+
+- [PRELUDE](https://arxiv.org/abs/2612.30693) (December 18; Chapters 3 and 7; parameter-level self-training, S3/RI): At matched compute, forward-looking update selection improves cumulative mathematical reasoning gains over iterative RFT and GRPO; the updater itself is fixed.
+- [SCALE](https://arxiv.org/abs/2612.32082) (December 19; Chapters 3 and 7; persistent skill-policy co-evolution, S2–S3): Optimizing skill selection for future policy improvement addresses diminishing gains over successive rounds across nine reported benchmarks.
+- [Recursive Self-Deterioration](https://arxiv.org/abs/2612.31822) (December 19; Chapters 3, 4 and 7; feedback-loop risks, RI): Theoretical and empirical results show that individually beneficial feedback mechanisms can jointly degrade a protected objective, highlighting the need to test interacting loops.
+- [RHE](https://arxiv.org/abs/2612.33053) (December 20; Chapters 3, 6 and 7; persistent harness evolution, S1–S2): Behavioral specifications learned from execution records guide reusable harness changes, with reported transfer from SWE-bench Verified to AppWorld.
+- [RSI-Kernel](https://arxiv.org/abs/2612.33075) (December 20; Chapters 3, 7 and 8; inherited optimizer policy, RI): An inherited search policy improves a held-out kernel task and reduces cost in a measured successor comparison; the evidence is domain-specific.
+- [The Privacy Cost of Forgetting](https://arxiv.org/abs/2612.39085) (December 23; Chapter 5; related evidence, persistent-memory privacy): Repeated-session experiments and formal analysis show that deletion alone need not reduce information disclosure; this is a memory-governance result, not a test of RSI.
+- [MEM-GEPA](https://arxiv.org/abs/2612.40020) (December 23; Chapters 3, 6 and 7; persistent optimization memory, S1–S2): Recording prior parent-child mutations and outcomes improves some test settings relative to GEPA, but gains vary by task and model.
+- [SkillWeave](https://arxiv.org/abs/2612.41207) (December 24; Chapters 3 and 4; persistent skill and knowledge evolution, S1–S2): Jointly updating skills, factual knowledge and applicability conditions from user feedback outperforms reported memory and skill-evolution baselines without weight updates.
+
 ## 2026-12-21 · Weekly literature update
 
 Search window: December 11–21, 2026, including overlap for indexing delays. Six arXiv preprints were added to the public catalog. The manuscript citation snapshot and frozen evidence matrix are unchanged.

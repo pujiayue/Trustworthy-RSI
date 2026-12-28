@@ -2,7 +2,7 @@
 
 [← Reading list](../README.md) · [BibTeX library](../bibliography/references.bib)
 
-475 references; 350 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
+483 references; 358 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
 
 ## Classified References
 
@@ -738,6 +738,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2609.31186](https://arxiv.org/abs/2609.31186)
 - **Taxonomy:** [1.3 Related Surveys](../README.md#survey-comparison); [8.1 Findings & Evidence Bounds](../README.md#outlook-findings)
 
+<a id="wang2026skillweave"></a>
+### Evolving Agent Expertise from Conversational Feedback
+
+- **Citation key:** `wang2026skillweave`
+- **Authors:** Changyue Wang and Runzhong Qiao and Qingyao Ai and Mo Yu and Blaze Chen and Weihang Su and Min Zhang and Yiqun Liu
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.41207
+- **arXiv:** 2612.41207
+- **Source:** [https://arxiv.org/abs/2612.41207](https://arxiv.org/abs/2612.41207)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [4.3 Behavioral & Normative Safeguards](../README.md#behavior-safeguards)
+
 <a id="ying2026evolvingdeception"></a>
 ### Evolving Deception: When Agents Evolve, Deception Wins
 
@@ -860,6 +871,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2612.12383
 - **Source:** [https://arxiv.org/abs/2612.12383](https://arxiv.org/abs/2612.12383)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
+<a id="fang2026rhe"></a>
+### From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses
+
+- **Citation key:** `fang2026rhe`
+- **Authors:** Ruishan Fang and Xin Ye and Huaisheng Zhu and Bowen Ding and Jingang Wang and Zhengyu Chen and Tao Lin
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.33053
+- **arXiv:** 2612.33053
+- **Source:** [https://arxiv.org/abs/2612.33053](https://arxiv.org/abs/2612.33053)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [6.3 Safeguards & Limits](../README.md#governance-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
 
 <a id="yu2026harnessrsisurvey"></a>
 ### From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents
@@ -1128,6 +1150,28 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **Source:** [https://arxiv.org/abs/2612.07857](https://arxiv.org/abs/2612.07857)
 - **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
+<a id="chen2026prelude"></a>
+### Learning Dynamics for Feedback-Aware Recursive Self-Improvement
+
+- **Citation key:** `chen2026prelude`
+- **Authors:** Xinrui Chen and Feihu Che and Ou Wu and Yi Du
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.30693
+- **arXiv:** 2612.30693
+- **Source:** [https://arxiv.org/abs/2612.30693](https://arxiv.org/abs/2612.30693)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
+<a id="hua2026scale"></a>
+### Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents
+
+- **Citation key:** `hua2026scale`
+- **Authors:** Xingyuan Hua and Sheng Yue and Yuyao Wang and Ju Ren
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.32082
+- **arXiv:** 2612.32082
+- **Source:** [https://arxiv.org/abs/2612.32082](https://arxiv.org/abs/2612.32082)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
+
 <a id="chen2026lse"></a>
 ### Learning to Self-Evolve
 
@@ -1178,6 +1222,17 @@ Yang, Lei and Hu, Xiaobin and Liu, Qingwen
 - **arXiv:** 2609.24838
 - **Source:** [https://arxiv.org/abs/2609.24838](https://arxiv.org/abs/2609.24838)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
+
+<a id="nikanjam2026memgepa"></a>
+### MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory
+
+- **Citation key:** `nikanjam2026memgepa`
+- **Authors:** Amin Nikanjam and Ching-Ting Tsai and Bradley Rose and Soroosh Shahtalebi
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.40020
+- **arXiv:** 2612.40020
+- **Source:** [https://arxiv.org/abs/2612.40020](https://arxiv.org/abs/2612.40020)
+- **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [6.3 Safeguards & Limits](../README.md#governance-safeguards); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
 
 <a id="li2026memoryechoinsingleagentl"></a>
 ### Memory Echo in Single-Agent Long-Term Memory: Lifecycle Evaluation and Provenance-Guided Mitigation
@@ -1477,6 +1532,17 @@ Chen-Yu Lee and Tomas Pfister
 - **arXiv:** 2610.21040
 - **Source:** [https://arxiv.org/abs/2610.21040](https://arxiv.org/abs/2610.21040)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards); [6.2 Risks & Failures](../README.md#governance-risks); [6.4 Evidence & Research Gaps](../README.md#governance-evidence)
+
+<a id="liu2026recursiveselfdeterioration"></a>
+### Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement
+
+- **Citation key:** `liu2026recursiveselfdeterioration`
+- **Authors:** Xinyi Liu and Yutong Hu and Yingchuan Zhang and Huimin Cheng and Haoran Lu and Tao Wang and Wenxuan Zhong and Ping Ma
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.31822
+- **arXiv:** 2612.31822
+- **Source:** [https://arxiv.org/abs/2612.31822](https://arxiv.org/abs/2612.31822)
+- **Taxonomy:** [3.2 Risks & Failures](../README.md#validity-risks); [4.2 Failures Across S1–S4 & RI](../README.md#behavior-failures); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal)
 
 <a id="zhang2026selfwrite"></a>
 ### Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement
@@ -2091,6 +2157,17 @@ Failure Mode of LLM Self-Training
 - **Source:** [https://arxiv.org/abs/2610.15964](https://arxiv.org/abs/2610.15964)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
 
+<a id="santosgrueiro2026privacyforgetting"></a>
+### Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents
+
+- **Citation key:** `santosgrueiro2026privacyforgetting`
+- **Authors:** Igor Santos-Grueiro
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.39085
+- **arXiv:** 2612.39085
+- **Source:** [https://arxiv.org/abs/2612.39085](https://arxiv.org/abs/2612.39085)
+- **Taxonomy:** [5.1 Risks Across S1–S4 & RI](../README.md#security-risks); [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
+
 <a id="yang2026spurious"></a>
 ### Spurious Tool Use:
 When RL Agents Learn the Wrong Reason to Act
@@ -2270,6 +2347,17 @@ and King, Irwin and Xu, Zenglin
 - **Venue:** International Conference on Learning Representations
 - **Source:** [https://proceedings.iclr.cc/paper_files/paper/2026/hash/d4b892df8bec8e13925f57649fbae039-Abstract-Conference.html](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d4b892df8bec8e13925f57649fbae039-Abstract-Conference.html)
 - **Taxonomy:** [6.3 Safeguards & Limits](../README.md#governance-safeguards)
+
+<a id="zhang2026rsikernel"></a>
+### Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization
+
+- **Citation key:** `zhang2026rsikernel`
+- **Authors:** Chenxu Zhang and Jianchao Tan and Jiayu Qin and Pingwei Sun and Zixu Jiang and Yuxuan Sun and Haolin Chu and Jiacheng Li and Qunchao Lin and Tao Zhang and Shipeng Bai and Chao Zhang and Kefeng Zhang and Yuchen Xie and Xunliang Cai
+- **Year:** 2026
+- **DOI:** 10.48550/arXiv.2612.33075
+- **arXiv:** 2612.33075
+- **Source:** [https://arxiv.org/abs/2612.33075](https://arxiv.org/abs/2612.33075)
+- **Taxonomy:** [3.4 Evidence & Research Gaps](../README.md#validity-evidence); [7.2 Longitudinal Tests: S1–S4/RI](../README.md#eval-longitudinal); [8.2 Applications/Claim Transfer](../README.md#outlook-apps)
 
 <a id="xu2026unlearningisntdeletioninvestigating"></a>
 ### Unlearning Isn't Deletion: Investigating Reversibility of Machine Unlearning in LLMs

@@ -6,7 +6,7 @@
 
 **Foundations, Risks, Evaluation, Applications, and Open Challenges**
 
-[![Literature](https://img.shields.io/badge/Literature-350_classified_%C2%B7_475_references-0F7C73)](docs/PAPER_INDEX.md)
+[![Literature](https://img.shields.io/badge/Literature-358_classified_%C2%B7_483_references-0F7C73)](docs/PAPER_INDEX.md)
 [![BibTeX](https://img.shields.io/badge/References-BibTeX-213C60)](bibliography/references.bib)
 [![Contributions](https://img.shields.io/badge/Contributions-welcome-6A5ACD)](CONTRIBUTING.md)
 
@@ -22,7 +22,7 @@ Large-model systems increasingly turn experience into persistent changes to mode
 
 We examine four connected themes: **genuine and sustained improvement**; **behavior, alignment, and fairness**; **security, privacy, and data governance**; and **transparency and control**. The taxonomy follows the survey rather than grouping papers only by the component being optimized.
 
-The reading list contains **350 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **475 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
+The reading list contains **358 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **483 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
 
 <details>
 <summary>Explore the survey framework: themes, RSI process, and evidence</summary>
@@ -255,6 +255,7 @@ Skill Contamination in LLM Agents](https://arxiv.org/abs/2608.05810). *2026* · 
 - [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858). *2026* · [Reference](docs/PAPER_INDEX.md#chen2026continuallearners)
 - [Recursive Self-Improvement through Multi-Agent Self-Supervision](https://arxiv.org/abs/2610.12176). *2026* · [Reference](docs/PAPER_INDEX.md#lee2026recursiveselfimprovement)
 - [MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves](https://arxiv.org/abs/2609.06396). *2026* · [Reference](docs/PAPER_INDEX.md#tan2026metarsirsi2)
+- **Recursive Self-Deterioration** — [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](https://arxiv.org/abs/2612.31822). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026recursiveselfdeterioration)
 
 <a id="validity-safeguards"></a>
 ### 3.3 Safeguards & Limits
@@ -333,6 +334,11 @@ in Recursive Synthetic Training](https://proceedings.neurips.cc/paper_files/pape
 - [From Reflection to Co-Evolution: Self-Evolving Agents with Locally Verified Memory](https://arxiv.org/abs/2611.10382v4). *2026* · [Reference](docs/PAPER_INDEX.md#yin2026anchormemory)
 - **Forth-and-Back** — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383). *2026* · [Reference](docs/PAPER_INDEX.md#li2026forthandback)
 - **Skill-SEC** — [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](https://arxiv.org/abs/2612.20695). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026skillsec)
+- **PRELUDE** — [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](https://arxiv.org/abs/2612.30693). *2026* · [Reference](docs/PAPER_INDEX.md#chen2026prelude)
+- **SCALE** — [Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](https://arxiv.org/abs/2612.32082). *2026* · [Reference](docs/PAPER_INDEX.md#hua2026scale)
+- **RHE** — [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](https://arxiv.org/abs/2612.33053). *2026* · [Reference](docs/PAPER_INDEX.md#fang2026rhe)
+- **MEM-GEPA** — [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](https://arxiv.org/abs/2612.40020). *2026* · [Reference](docs/PAPER_INDEX.md#nikanjam2026memgepa)
+- **SkillWeave** — [Evolving Agent Expertise from Conversational Feedback](https://arxiv.org/abs/2612.41207). *2026* · [Reference](docs/PAPER_INDEX.md#wang2026skillweave)
 
 <a id="validity-evidence"></a>
 ### 3.4 Evidence & Research Gaps
@@ -376,6 +382,7 @@ Variance, Task Order, and Underspecification](https://arxiv.org/abs/2608.18066).
 - **VEL** — [VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents](https://arxiv.org/abs/2612.18128). *2026* · [Reference](docs/PAPER_INDEX.md#cai2026vel)
 - **Controlled Memory Evaluation (HomeWiki)** — [A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning](https://arxiv.org/abs/2612.21549). *2026* · [Reference](docs/PAPER_INDEX.md#schwalb2026memoryarchitectures)
 - **COHERE** — [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471). *2026* · [Reference](docs/PAPER_INDEX.md#mao2026cohere)
+- **RSI-Kernel** — [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026rsikernel)
 
 [↑ Contents](#contents)
 
@@ -418,6 +425,7 @@ Reliable Reasoning for Self-Improving Agents](https://intelligence.org/files/Vin
 - **SAHOO** — [SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement](https://arxiv.org/abs/2603.06333). *2026* · [Reference](docs/PAPER_INDEX.md#sahoo2026sahoo)
 - [Agents Don't Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents](https://arxiv.org/abs/2607.10526). *2026* · [Reference](docs/PAPER_INDEX.md#mao2026agentsremember)
 - [Evolving Deception: When Agents Evolve, Deception Wins](https://arxiv.org/abs/2603.05872). *2026* · [Reference](docs/PAPER_INDEX.md#ying2026evolvingdeception)
+- **Recursive Self-Deterioration** — [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](https://arxiv.org/abs/2612.31822). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026recursiveselfdeterioration)
 
 <a id="behavior-safeguards"></a>
 ### 4.3 Behavioral & Normative Safeguards
@@ -454,6 +462,7 @@ Reliable Reasoning for Self-Improving Agents](https://intelligence.org/files/Vin
 - [ReSI: Recursive Safety Improvement toward Resistant and Resilient AI](https://arxiv.org/abs/2610.12233). *2026* · [Reference](docs/PAPER_INDEX.md#zheng2026resi)
 - [VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning](https://arxiv.org/abs/2610.08761). *2026* · [Reference](docs/PAPER_INDEX.md#zhou2026verifine)
 - **CLOVER** — [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](https://arxiv.org/abs/2612.21750). *2026* · [Reference](docs/PAPER_INDEX.md#wei2026clover)
+- **SkillWeave** — [Evolving Agent Expertise from Conversational Feedback](https://arxiv.org/abs/2612.41207). *2026* · [Reference](docs/PAPER_INDEX.md#wang2026skillweave)
 
 <a id="behavior-evidence"></a>
 ### 4.4 Evidence & Research Gaps
@@ -494,6 +503,7 @@ via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/202
 - [Can Agents Forget When Asked? A Benchmark for Memory Unlearning in LLM Agents](https://arxiv.org/abs/2610.18052). *2026* · [Reference](docs/PAPER_INDEX.md#xie2026canagentsforgetwhenasked)
 - [Benign Alone, Harmful Together: Exploiting Experience Composition in Self-Evolving LLM Agents](https://arxiv.org/abs/2608.01759). *2026* · [Reference](docs/PAPER_INDEX.md#yan2026benignaloneharmfultogeth)
 - **Learned Behavior as Ambient Authority** — [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857). *2026* · [Reference](docs/PAPER_INDEX.md#elyagoubi2026ambientauthority)
+- **The Privacy Cost of Forgetting** — [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085). *2026* · [Reference](docs/PAPER_INDEX.md#santosgrueiro2026privacyforgetting)
 
 <a id="security-safeguards"></a>
 ### 5.2 Safeguards Across S1–S4 & RI
@@ -512,6 +522,7 @@ via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/202
 - [PerMIT: Securing Persistent Memory for LLM Agents via Machine-Checked Integrity Theorems and Scalable Community Trust](https://arxiv.org/abs/2610.28987). *2026* · [Reference](docs/PAPER_INDEX.md#jiang2026permit)
 - [Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer](https://arxiv.org/abs/2611.26983). *2026* · [Reference](docs/PAPER_INDEX.md#lin2026privacycarriers)
 - **Learned Behavior as Ambient Authority** — [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857). *2026* · [Reference](docs/PAPER_INDEX.md#elyagoubi2026ambientauthority)
+- **The Privacy Cost of Forgetting** — [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085). *2026* · [Reference](docs/PAPER_INDEX.md#santosgrueiro2026privacyforgetting)
 
 <a id="security-evidence"></a>
 ### 5.3 Evidence, Gaps & Priorities
@@ -630,6 +641,8 @@ Evidence and interventions that keep evolving systems understandable, auditable,
 - [NeuroCogMap Reveals Cognitive Organization of Large Language Models](https://arxiv.org/abs/2607.00397). *2026* · [Reference](docs/PAPER_INDEX.md#sun2026neurocogmap)
 - [Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0271e4dc4e81459121a07b9634d5e79d-Abstract-Conference.html). *2026* · [Reference](docs/PAPER_INDEX.md#sun2026mechanistic)
 - [What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents](https://arxiv.org/abs/2610.06406). *2026* · [Reference](docs/PAPER_INDEX.md#sun2026agentmonbench)
+- **RHE** — [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](https://arxiv.org/abs/2612.33053). *2026* · [Reference](docs/PAPER_INDEX.md#fang2026rhe)
+- **MEM-GEPA** — [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](https://arxiv.org/abs/2612.40020). *2026* · [Reference](docs/PAPER_INDEX.md#nikanjam2026memgepa)
 
 <a id="governance-evidence"></a>
 ### 6.4 Evidence & Research Gaps
@@ -695,6 +708,12 @@ Benchmarks, longitudinal testing, and independent evidence for jointly assessing
 - **Forth-and-Back** — [Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution](https://arxiv.org/abs/2612.12383). *2026* · [Reference](docs/PAPER_INDEX.md#li2026forthandback)
 - **RSI-Compass** — [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](https://arxiv.org/abs/2612.18769). *2026* · [Reference](docs/PAPER_INDEX.md#gu2026rsicompass)
 - **Skill-SEC** — [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](https://arxiv.org/abs/2612.20695). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026skillsec)
+- **PRELUDE** — [Learning Dynamics for Feedback-Aware Recursive Self-Improvement](https://arxiv.org/abs/2612.30693). *2026* · [Reference](docs/PAPER_INDEX.md#chen2026prelude)
+- **SCALE** — [Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](https://arxiv.org/abs/2612.32082). *2026* · [Reference](docs/PAPER_INDEX.md#hua2026scale)
+- **Recursive Self-Deterioration** — [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](https://arxiv.org/abs/2612.31822). *2026* · [Reference](docs/PAPER_INDEX.md#liu2026recursiveselfdeterioration)
+- **RHE** — [From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses](https://arxiv.org/abs/2612.33053). *2026* · [Reference](docs/PAPER_INDEX.md#fang2026rhe)
+- **RSI-Kernel** — [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026rsikernel)
+- **MEM-GEPA** — [MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory](https://arxiv.org/abs/2612.40020). *2026* · [Reference](docs/PAPER_INDEX.md#nikanjam2026memgepa)
 
 <a id="eval-evidence"></a>
 ### 7.3 Independent Evidence/Joint Tests
@@ -767,6 +786,7 @@ with Reasoning Memory](https://openreview.net/forum?id=jL7fwchScm). *2026 · Int
 - [VeriFine: Scaling Verification for Self-Improvement in Embodied Reasoning](https://arxiv.org/abs/2610.08761). *2026* · [Reference](docs/PAPER_INDEX.md#zhou2026verifine)
 - [HEMO: Harness Self-Evolution for Multi-Objective Combinatorial Optimization](https://arxiv.org/abs/2610.40023). *2026* · [Reference](docs/PAPER_INDEX.md#zhu2026hemo)
 - **COHERE** — [Scaling Unattended Evolution of Robot-Use Agents in the Real World](https://arxiv.org/abs/2612.27471). *2026* · [Reference](docs/PAPER_INDEX.md#mao2026cohere)
+- **RSI-Kernel** — [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075). *2026* · [Reference](docs/PAPER_INDEX.md#zhang2026rsikernel)
 
 <a id="outlook-open"></a>
 ### 8.3 Open Problems
