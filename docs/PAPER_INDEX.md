@@ -2,7 +2,7 @@
 
 [← Reading list](../README.md) · [BibTeX library](../bibliography/references.bib)
 
-483 references; 358 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
+484 references; 359 appear in the supplied taxonomy and 125 are additional bibliography entries. Publication metadata is reproduced from the supplied bibliography; classification is organizational rather than an evidence rating.
 
 ## Classified References
 
@@ -2535,6 +2535,16 @@ and Hu, Lingxiang and Xu, Lan and Zheng, Ning
 - **arXiv:** 2604.24955
 - **Source:** [https://arxiv.org/abs/2604.24955](https://arxiv.org/abs/2604.24955)
 - **Taxonomy:** [3.3 Safeguards & Limits](../README.md#validity-safeguards)
+
+<a id="wang2026mixua"></a>
+### Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction
+
+- **Citation key:** `wang2026mixua`
+- **Authors:** Yunzhe Wang and Mesut Erhan Unal and Sheng Zhang and Shabnam Ghadar and Peng Tang
+- **Year:** 2026
+- **arXiv:** 2611.10439
+- **Source:** [https://arxiv.org/abs/2611.10439](https://arxiv.org/abs/2611.10439)
+- **Taxonomy:** [5.2 Safeguards Across S1–S4 & RI](../README.md#security-safeguards)
 
 <a id="zhang2026grader"></a>
 ### Who Verifies the Verifier? Co-Evolving Inspectable Graders with Self-Improving Agents
