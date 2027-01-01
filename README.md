@@ -6,7 +6,7 @@
 
 **Foundations, Risks, Evaluation, Applications, and Open Challenges**
 
-[![Literature](https://img.shields.io/badge/Literature-358_classified_%C2%B7_483_references-0F7C73)](docs/PAPER_INDEX.md)
+[![Literature](https://img.shields.io/badge/Literature-359_classified_%C2%B7_484_references-0F7C73)](docs/PAPER_INDEX.md)
 [![BibTeX](https://img.shields.io/badge/References-BibTeX-213C60)](bibliography/references.bib)
 [![Contributions](https://img.shields.io/badge/Contributions-welcome-6A5ACD)](CONTRIBUTING.md)
 
@@ -22,7 +22,7 @@ Large-model systems increasingly turn experience into persistent changes to mode
 
 We examine four connected themes: **genuine and sustained improvement**; **behavior, alignment, and fairness**; **security, privacy, and data governance**; and **transparency and control**. The taxonomy follows the survey rather than grouping papers only by the component being optimized.
 
-The reading list contains **358 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **483 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
+The reading list contains **359 distinct references** across eight chapters. The [complete index](docs/PAPER_INDEX.md) and [BibTeX library](bibliography/references.bib) contain **484 references** from the survey and subsequent catalog updates; 125 have no placement in the supplied taxonomy. Papers may appear in multiple subsections.
 
 <details>
 <summary>Explore the survey framework: themes, RSI process, and evidence</summary>
@@ -523,6 +523,7 @@ via Query-Only Interaction](https://proceedings.neurips.cc/paper_files/paper/202
 - [Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer](https://arxiv.org/abs/2611.26983). *2026* · [Reference](docs/PAPER_INDEX.md#lin2026privacycarriers)
 - **Learned Behavior as Ambient Authority** — [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857). *2026* · [Reference](docs/PAPER_INDEX.md#elyagoubi2026ambientauthority)
 - **The Privacy Cost of Forgetting** — [Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085). *2026* · [Reference](docs/PAPER_INDEX.md#santosgrueiro2026privacyforgetting)
+- **MixUA** — [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439). *2026* · [Reference](docs/PAPER_INDEX.md#wang2026mixua)
 
 <a id="security-evidence"></a>
 ### 5.3 Evidence, Gaps & Priorities
